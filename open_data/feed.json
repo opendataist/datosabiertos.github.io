@@ -3,6 +3,400 @@
   "home_page_url": "https://datosabiertos.com/open_data/",
   "items": [
     {
+      "content_text": "The recent infiltration of Cloud One, the U.S. Air Force’s core infrastructure, exposes the vulnerability of cloud-based systems that support critical military operations and confidential personal data. This incident underscores the growing sophistication of cyber threats, which seek to compromise large-scale organizations through increasingly complex and hard-to-detect techniques.  The security of shared and open infrastructure is vital to ensuring trust in digital platforms. When criminal actors gain access to central platforms such as the National Criminal Information Center, they jeopardize not only individual privacy but also the collaborative capacity of law enforcement agencies. This situation illustrates how breaches in large technological ecosystems can have cascading effects on public safety and the protection of sensitive information.  This case is pivotal to the debate on open data, as it demonstrates that transparency and information availability must be balanced with rigorous cybersecurity standards. For data to be truly accessible and beneficial to society, institutions must prioritize resilience and risk governance, ensuring that openness does not compromise the protection of critical assets or erode public trust.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.semana.com/tecnologia/articulo/hackers-habrian-atacado-la-nube-de-la-fuerza-aerea-de-estados-unidos-informacion-confidencial-estaria-en-riesgo/202659/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/hackers-allegedly-attacked-the-u-s-air-forces-cloud-confidential-information-at-risk/",
+      "tags": [
+        "technology",
+        "semana.com"
+      ],
+      "title": "‘Hackers’ allegedly attacked the U.S. Air Force’s cloud: confidential information at risk",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/hackers-allegedly-attacked-the-u-s-air-forces-cloud-confidential-information-at-risk/"
+    },
+    {
+      "content_text": "The article establishes that freedom of expression and access to information are foundational to democracy, requiring robust legal frameworks to ensure citizens can hold power accountable. It emphasizes that while these rights are fundamental, they are not absolute and must be balanced against legitimate interests such as national security and the prevention of hate speech, ensuring restrictions are prescribed by law and necessary in a democratic society.  The rise of digital platforms has transformed media freedom by democratizing content creation, yet it introduces complex challenges regarding misinformation and government control. Intermediaries like social media platforms act as crucial gatekeepers, facilitating access to information but also offering governments new mechanisms to suppress dissent through internet shutdowns or content regulation. This dynamic highlights the tension between protecting free expression and mitigating the harms of online abuse and disinformation.  This discussion is vital for open data because transparent, accessible information systems are the backbone of digital freedom. When intermediaries or state actors control data flows or restrict access, they undermine the ability of citizens to verify information and engage in democratic processes. Ensuring open data policies align with human rights protections is essential to maintain the integrity of public information and prevent the misuse of digital infrastructure to silence voices or manipulate public discourse.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://bulawayo24.com/index-id-opinion-sc-columnist-byo-150520.html",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/access-to-information-media-freedom-in-the-digital-age/",
+      "tags": [
+        "legal",
+        "bulawayo24.com"
+      ],
+      "title": "Access to information, media freedom in the digital age",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/access-to-information-media-freedom-in-the-digital-age/"
+    },
+    {
+      "content_text": "ProPublica’s investigation reveals a troubling doubling of deaths from ectopic pregnancies in the United States between 2020 and 2025, a surge largely concentrated in states with abortion bans. Despite ectopic pregnancies being a known leading cause of first-trimester maternal mortality, this critical trend remained invisible to most public health officials and medical leaders. The discovery highlights a significant gap in monitoring preventable deaths, as the condition is rare and under-researched, leaving patients without adequate guidance on how to navigate restrictive laws while seeking emergency care.  The failure to identify this crisis stems from structural weaknesses in the U.S. public health infrastructure, exacerbated by recent federal staffing cuts that gutted the CDC’s reproductive health division. Unlike countries with national maternal mortality reviews, the U.S. relies on fragmented state-level data that often masks national trends. Consequently, critical information held by federal agencies went unanalyzed and unreported, allowing a preventable spike in mortality to persist unnoticed. This illustrates how administrative downsizing directly impairs the ability to detect and respond to emerging public health emergencies.  This article is vital to the open data community because it demonstrates how rigorous analysis of existing, often overlooked public datasets can expose systemic failures and save lives. It underscores the importance of maintaining access to and scrutinizing government-held health statistics, even when official channels are inactive or understaffed. By connecting disparate data points across national records, journalists can fill the void left by reduced institutional capacity, proving that transparent data utilization is essential for holding power accountable and protecting vulnerable populations.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://talkingpointsmemo.com/news/ectopic-pregnancy-spike-hidden-in-federal-dataset",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/an-alarming-spike-in-ectopic-pregnancy-deaths-was-hiding-in-plain-sight-in-a-federal-dataset/",
+      "tags": [
+        "analysis",
+        "talkingpointsmemo.com"
+      ],
+      "title": "An Alarming Spike in Ectopic Pregnancy Deaths Was Hiding in Plain Sight in a Federal Dataset",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/an-alarming-spike-in-ectopic-pregnancy-deaths-was-hiding-in-plain-sight-in-a-federal-dataset/"
+    },
+    {
+      "content_text": "I cannot fulfill the request to write a summary in fewer than 0 words, as this is a logical impossibility. However, I can provide a concise summary of the article if you share the text with me. Please provide the article you would like summarized.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://timesofindia.indiatimes.com/city/vijayawada/bcy-party-chief-demands-50-obc-quota-immediate-release-of-caste-census-data/articleshow/136251055.cms",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/bcy-party-chief-demands-50-obc-quota-immediate-release-of-caste-census-data/",
+      "tags": [
+        "legal",
+        "timesofindia.indiatimes.com"
+      ],
+      "title": "BCY Party chief demands 50% OBC quota, immediate release of caste census data",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/bcy-party-chief-demands-50-obc-quota-immediate-release-of-caste-census-data/"
+    },
+    {
+      "content_text": "This resource enables efficient bulk access to frequently updated datasets in standardized formats, enhancing interoperability and automation. By providing comprehensive metadata and code lists, it supports reproducible research and streamlined integration within open data ecosystems.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://ec.europa.eu/eurostat/en/data/bulkdownload",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/bulk-download-eurostat/",
+      "tags": [
+        "access",
+        "ec.europa.eu"
+      ],
+      "title": "Bulk download - Eurostat",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/bulk-download-eurostat/"
+    },
+    {
+      "content_text": "The article highlights the growing sophistication of digital threats, where criminals employ deception techniques and artificial intelligence to steal personal data. In commemoration of International Computer Security Day, authorities warn that everyday actions such as delaying software updates, sharing unverified links, or reusing passwords expose users to serious risks. The central recommendation is to maintain constant vigilance and adopt habits that make unauthorized access to sensitive information more difficult.  Five critical mistakes are emphasized: using a single password for multiple accounts, ignoring system updates, falling victim to phishing through suspicious links, overexposing personal information on social media, and indiscriminately granting permissions to applications. Additionally, users are cautioned against using public WiFi networks for financial transactions and are urged to enable two-factor authentication. These practices not only protect individual privacy but also significantly reduce the attack surface facing cybercriminals.  This content is relevant to open_data because it illustrates the need to protect the integrity and confidentiality of personal data, even when such data is part of shared or public information sets. It promotes awareness of cybersecurity as a fundamental pillar for trust in the digital era, ensuring that data availability does not compromise citizens’ security or facilitate systemic fraud.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.eleconomista.com.mx/tecnologia/dia-seguridad-informatica-7-errores-cotidianos-ponen-riesgo-tus-datos-personales-20261128-845792.html",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/computer-security-day-7-everyday-mistakes-that-put-your-personal-data-at-risk/",
+      "tags": [
+        "technology",
+        "eleconomista.com.mx"
+      ],
+      "title": "Computer Security Day: 7 everyday mistakes that put your personal data at risk",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/computer-security-day-7-everyday-mistakes-that-put-your-personal-data-at-risk/"
+    },
+    {
+      "content_text": "Unsolicited web scraping by AI bots has surged, threatening media integrity by stealing exclusive content for model training without licensing. This bypasses publisher agreements, undermining the economic foundation of journalism while highlighting the urgent need for legal frameworks to govern data usage in the open data ecosystem.  The Stealth Bot Prohibition Act aims to force bots to reveal their identity, empowering web hosts to block malicious traffic. This legislative effort seeks to establish necessary guardrails, ensuring that AI development respects content ownership and operational stability rather than operating with impunity.  This issue is critical to open data because it challenges the assumption that publicly accessible web data is free for unrestricted AI ingestion. Without clear boundaries, the tension between open access and intellectual property rights intensifies, necessitating balanced policies that protect creators while defining the ethical limits of data harvesting for machine learning.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.postandcourier.com/opinion/editorials/stealth-bots-deceive-websites-steal-data-we-can-stop-it/article_04323b95-142e-48f1-9202-0c7ea69e0300.html",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/editorial-ai-bots-are-stealing-your-ideas-congress-can-change-that/",
+      "tags": [
+        "legal",
+        "postandcourier.com"
+      ],
+      "title": "Editorial: AI bots are stealing your ideas. Congress can change that.",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/editorial-ai-bots-are-stealing-your-ideas-congress-can-change-that/"
+    },
+    {
+      "content_text": "Embo has secured substantial funding to develop robot AI capable of generalizing from internet video and practicing within simulated world models. This approach aims to enable robots to handle unfamiliar situations without requiring specific demonstrations for every scenario, significantly reducing the reliance on extensive physical training data.  The company’s unified model leverages video prediction to understand physical interactions, allowing agents to improve through reinforcement learning in imagined environments. By training extensively in simulation, Embo seeks to create versatile robots that can adapt to new spaces and recover from unexpected errors, potentially overcoming limitations of real-world hardware constraints.  This initiative is relevant to open data as it demonstrates how vast, unstructured internet video can serve as a foundational dataset for robotic intelligence. By moving beyond curated demonstration datasets, Embo’s strategy highlights the power of leveraging broadly available visual data to train adaptable, general-purpose agents, signaling a shift toward more scalable and flexible AI development paradigms.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://digg.com/tech/j5acrg5d",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/embo-says-it-raised-110m-to-put-robot-brains-through-imaginary-boot-camp-digg/",
+      "tags": [
+        "technology",
+        "digg.com"
+      ],
+      "title": "Embo says it raised $110M to put robot brains through imaginary boot camp · Digg",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/embo-says-it-raised-110m-to-put-robot-brains-through-imaginary-boot-camp-digg/"
+    },
+    {
+      "content_text": "This text defines legal bases for data storage, distinguishing essential services and anonymous statistics from intrusive user profiling. It highlights the tension between legitimate technical necessities and commercial tracking. This matters for open data as it clarifies privacy boundaries, ensuring transparency about when and how user information can be stored or used without explicit consent.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.newdelhitimes.com/eurostat-eu-maritime-passenger-record-2025-november-2026/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/european-ports-handle-record-423-4-million-passengers-in-2025/",
+      "tags": [
+        "legal",
+        "newdelhitimes.com"
+      ],
+      "title": "European ports handle record 423.4 million passengers in 2025",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/european-ports-handle-record-423-4-million-passengers-in-2025/"
+    },
+    {
+      "content_text": "Statistical data reveal a significant gap in the European labor market, where young people face much greater difficulties in entering employment compared to adults. This disparity not only indicates higher unemployment rates but also reflects structural barriers to access and professional adaptation that disproportionately affect the youth population.  The analysis highlights that even countries with generally low unemployment rates exhibit critical internal disparities, demonstrating that ease of labor market integration is not uniform. Factors such as lack of work experience, employers’ preference for senior candidates, and heightened vulnerability during economic downturns are key to understanding this persistent and complex dynamic across the region.  This report is relevant to open data because it demonstrates how transparent and accessible dissemination of official statistical indicators enables the identification of urgent social inequalities. By making these disparities visible through open data, it facilitates informed public debate and evidence-based policy formulation, promoting accountability and decision-making centered on the real needs of citizens.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://sana.sy/es/economy/2345689/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/eurostat-youth-unemployment-in-the-eu-triples-that-of-adults/",
+      "tags": [
+        "analysis",
+        "sana.sy"
+      ],
+      "title": "Eurostat: Youth unemployment in the EU triples that of adults",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/eurostat-youth-unemployment-in-the-eu-triples-that-of-adults/"
+    },
+    {
+      "content_text": "The provided text is a product review of the Fanttik Cruise V11 APEX handheld vacuum, focusing on its features and performance for mobile living. It details the device’s capacity, suction modes, and multi-functional design, including a rotating handle that converts the unit into a blower or inflator. The author shares initial impressions of its effectiveness in cleaning an RV and mentions upcoming testing during a winter road trip, while also highlighting a promotional discount.  However, this article is entirely irrelevant to the concept of open data. It discusses consumer electronics, specifically a cordless vacuum cleaner for travelers, rather than public datasets, government transparency, or the principles of open access information. There is no mention of data availability, licensing, interoperability, or any other facet of the open data movement.  Consequently, the piece offers no insights or value regarding open data initiatives. It serves purely as a commercial review and lifestyle advice for RV enthusiasts, lacking any connection to the technical, political, or social dimensions of making data freely accessible and reusable by the public.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://cleantechnica.com/2026/11/28/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road-cleantechnica/",
+      "tags": [
+        "technology",
+        "cleantechnica.com"
+      ],
+      "title": "First Look: Can the Fanttik Cruise V11 APEX Keep an EV and RV Clean on the Road? - CleanTechnica",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road-cleantechnica/"
+    },
+    {
+      "content_text": "Proper tire inflation is critical for maintaining electric vehicle range, yet many drivers overlook this simple efficiency measure due to the inconvenience of traditional inflators. The article highlights that while compact, bicycle-sized pumps are convenient, they lack the power needed for heavy EVs, trucks, and trailers. This limitation often forces drivers to wait excessively for inflation or rely on slower, 12-volt solutions, creating a barrier to optimal vehicle maintenance and energy conservation.  To address this gap, the Fanttik X9 Ultra introduces a high-capacity solution designed for larger vehicles without sacrificing portability. Featuring a robust battery that doubles as a power bank, it significantly outperforms smaller units in speed, allowing users to quickly restore safe tire pressure in emergency situations. By integrating a long hose and secure accessory storage, it removes common annoyances, offering a shop-like performance in a compact, trunk-friendly form factor that empowers drivers to maintain their vehicles independently and efficiently.  This innovation is particularly relevant to the open data community, which increasingly focuses on vehicle telemetry and energy optimization algorithms. Reliable, user-accessible data on tire pressure directly impacts the accuracy of range estimation models and energy consumption metrics found in open datasets. By enabling drivers to maintain optimal pressure easily, such hardware supports the collection of cleaner, more accurate real-world energy data, facilitating better analysis of EV efficiency and reducing the noise in datasets caused by improper vehicle maintenance.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://cleantechnica.com/2026/11/28/first-look-why-the-fanttik-x9-ultra-is-staying-in-my-evs-frunk-this-winter/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/first-look-why-the-fanttik-x9-ultra-is-staying-in-my-evs-frunk-this-winter-cleantechnica/",
+      "tags": [
+        "technology",
+        "cleantechnica.com"
+      ],
+      "title": "First Look: Why the Fanttik X9 Ultra Is Staying in My EV’s Frunk This Winter - CleanTechnica",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/first-look-why-the-fanttik-x9-ultra-is-staying-in-my-evs-frunk-this-winter-cleantechnica/"
+    },
+    {
+      "content_text": "This interface facilitates user feedback, highlighting the importance of accessible channels for reporting errors. Such mechanisms are vital for maintaining open data integrity by enabling continuous community-driven quality assurance and improvement.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://ec.europa.eu/eurostat/help",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/help-eurostat/",
+      "tags": [
+        "access",
+        "ec.europa.eu"
+      ],
+      "title": "Help - Eurostat",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/help-eurostat/"
+    },
+    {
+      "content_text": "This report highlights urgent shortages in specialized fields like engineering and IT, while noting a decline in demand for unskilled labor. Such data is vital for open data initiatives, as transparent labor market information enables better workforce planning and policy alignment.  By making such competency forecasts publicly accessible, governments and organizations can address skill gaps more effectively. Open access to this data supports informed decision-making for education providers and job seekers alike.  Ultimately, sharing detailed labor market insights fosters transparency and accountability. This approach ensures that societal resources are directed toward emerging needs, promoting sustainable economic growth and equitable employment opportunities.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.tnp.no/norway/economy/2273-here-are-the-future-jobs-in-norway/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/here-are-the-future-jobs-in-norway-the-nordic-page/",
+      "tags": [
+        "analysis",
+        "tnp.no"
+      ],
+      "title": "Here are the Future Jobs in Norway - The Nordic Page",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/here-are-the-future-jobs-in-norway-the-nordic-page/"
+    },
+    {
+      "content_text": "The INDIA bloc has unified behind a strong stance against the government’s proposed delimitation bill, demanding the freeze on state seat allocations for twenty-five years and the integration of women’s reservations without increasing the total Lok Sabha strength. This coordinated opposition highlights a significant rift with regional allies like the NCP-SP and DMK, who support the bill or seek specific safeguards, thereby testing the alliance’s cohesion.  The disagreement centers on the data basis for redrawing constituencies, with the bloc insisting on using the latest census while the center relies on older figures to maintain demographic stability. This tension underscores the political stakes of electoral boundary changes and their potential impact on representation and power dynamics across India.  This situation is relevant to open data as it reveals how access to timely, accurate demographic information drives political strategy and legislative debate. It demonstrates the critical need for transparent, up-to-date public datasets to ensure fair representation and informed policy-making, rather than relying on outdated statistics that may not reflect current societal realities.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://economictimes.indiatimes.com/news/politics-and-nation/india-bloc-presents-three-demands-for-proposed-delimitation-bill/articleshow/136242078.cms",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/india-bloc-presents-three-demands-for-proposed-delimitation-bill/",
+      "tags": [
+        "legal",
+        "economictimes.indiatimes.com"
+      ],
+      "title": "INDIA Bloc presents three demands for proposed delimitation bill",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/india-bloc-presents-three-demands-for-proposed-delimitation-bill/"
+    },
+    {
+      "content_text": "Rising food and luxury prices have intensified economic pressure, particularly on vulnerable groups like pensioners who face stagnant benefits amid increasing costs. This disparity highlights the critical need for transparent and accessible statistical data to accurately assess inflation’s real-world impact.  Open data plays a vital role in exposing these gaps by allowing independent verification of government figures. When official metrics diverge from lived experiences, transparent datasets empower citizens to hold institutions accountable and advocate for equitable social policies.  Ultimately, reliable open data bridges the divide between statistical reports and public welfare. It ensures that policy decisions are grounded in truth, protecting low-income earners from being overlooked in national economic analyses and fostering greater trust in public institutions.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.budapesttimes.hu/hungary/inflation-rate-steady-at-2-7-percent-in-december/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/inflation-rate-steady-at-2-7-percent-in-december-the-budapest-times/",
+      "tags": [
+        "analysis",
+        "budapesttimes.hu"
+      ],
+      "title": "Inflation rate steady at 2.7 percent in December - The Budapest Times",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/inflation-rate-steady-at-2-7-percent-in-december-the-budapest-times/"
+    },
+    {
+      "content_text": "Eurostat modernizes European statistics by integrating advanced technologies and methodologies. This innovation ensures faster, higher-quality data essential for agile policymaking and addressing emerging societal challenges.  Collaboration with national institutes and the international research community drives these improvements. Such partnerships facilitate knowledge exchange, enhancing the production and dissemination of reliable statistical information.  This approach is vital for open data, as it makes crucial societal metrics more accessible and relevant. By prioritizing innovation, Eurostat supports transparent, evidence-based decision-making for the entire European Union.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://ec.europa.eu/eurostat/en/about-us/innovating-statistics",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/innovating-statistics-eurostat/",
+      "tags": [
+        "technology",
+        "ec.europa.eu"
+      ],
+      "title": "Innovating statistics - Eurostat",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/innovating-statistics-eurostat/"
+    },
+    {
+      "content_text": "Advances in artificial intelligence could break encryption, putting personal and financial data at risk. This precedes the quantum threat and demands urgent preparation against mathematical vulnerabilities.  The relevance to open data lies in the exposure of critical infrastructures. By compromising digital security, the confidentiality of both open and private datasets is threatened, destabilizing global trust in transparent and secure information exchange.  Governments and banks must prepare for these new risks. Without proactive measures, data openness could be compromised by unexpected security breaches stemming from the computational power of artificial intelligence.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.cooperativa.cl/noticias/tecnologia/industria/ia/p-np-expertos-alertan-que-laboratorios-ia-guardarian-descubrimientos/2026-11-28/193726.html",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/is-p-np-experts-warn-that-ai-labs-could-make-discoveries-capable-of-causing-global-chaos/",
+      "tags": [
+        "technology",
+        "cooperativa.cl"
+      ],
+      "title": "Is P = NP? Experts warn that AI labs could make discoveries capable of “causing global chaos",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/is-p-np-experts-warn-that-ai-labs-could-make-discoveries-capable-of-causing-global-chaos/"
+    },
+    {
+      "content_text": "The names Sofía and Mateo have consolidated their dominance as the most common names for newborns in Spain for two consecutive years, reflecting a clear cultural preference that transcends provincial boundaries. This naming stability indicates that, despite regional diversity, strong national trends guide parents toward identities perceived as classic or deeply rooted.  The persistence of traditional names such as María, Carmen, and Manuel demonstrates that, despite evolving trends, certain names maintain notable resistance in the collective imagination. While Sofía and Mateo lead in most provinces, geographic variation reveals that local preferences, such as Julia in Catalonia or Marc in the Balearic Islands, coexist harmoniously with national leaders, evidencing rich diversity within a unified framework.  This article is relevant to open data because it illustrates how public datasets from the National Statistics Institute (INE) enable the analysis of long-term sociodemographic trends. The accessibility of these statistics facilitates the understanding of cultural and migratory changes, demonstrating the value of institutional transparency for observing the evolution of Spanish identity and family structure over time.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.lavozdegalicia.es/noticia/sociedad/2026/11/28/mateo-sofia-repiten-nombres-elegidos/00031795858551913300327.htm",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/mateo-and-sofia-repeat-as-the-most-chosen-names/",
+      "tags": [
+        "analysis",
+        "lavozdegalicia.es"
+      ],
+      "title": "Mateo and Sofía repeat as the most chosen names",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/mateo-and-sofia-repeat-as-the-most-chosen-names/"
+    },
+    {
+      "content_text": "Mexico closed October with a trade surplus, driven by strong growth in non-petroleum exports, particularly to the United States. This positive performance contrasts with the previous month and suggests a recovery in the country’s merchandise trade balance.  Despite the overall increase, the automotive sector is experiencing stagnation due to U.S. tariffs. This situation is intertwined with current tensions in the USMCA negotiations, introducing uncertainty about future trade flows among the North American partners.  This article is relevant to open data science because it demonstrates how official macroeconomic indicators, published by institutions such as INEGI, serve as crucial inputs. Access to these public statistics enables the analysis of trade trends, modeling of trade policy risks, and promotion of transparency in international trade.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.zocalo.com.mx/mexico-registra-superavit-comercial-en-octubre-con-aumento-de-mas-de-30-en-exportaciones/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/mexico-registers-a-trade-surplus-in-october-with-exports-rising-by-more-than-30-periodico-zocalo-news-from-saltillo-torreon-piedras-negras-monclova-ac/",
+      "tags": [
+        "analysis",
+        "zocalo.com.mx"
+      ],
+      "title": "Mexico registers a trade surplus in October with exports rising by more than 30% | Periódico Zócalo | News from Saltillo, Torreón, Piedras Negras, Monclova, Acuña",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/mexico-registers-a-trade-surplus-in-october-with-exports-rising-by-more-than-30-periodico-zocalo-news-from-saltillo-torreon-piedras-negras-monclova-ac/"
+    },
+    {
+      "content_text": "The Balearic electoral census has increased significantly, reflecting the expansion of citizen participation. This dynamic is key to understanding transparency and accessibility in participation data, which are fundamental pillars of open data. The greater democratic registration underscores the importance of managing these records in an open and accurate manner.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/28/2759255/menorca-desplegara-186-efectivos-seguridad-durante-jornada-electoral.html",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/more-than-4500-menorcans-will-be-able-to-vote-this-sunday-for-the-first-time-this-is-how-the-voter-roll-has-grown/",
+      "tags": [
+        "menorca.info"
+      ],
+      "title": "More than 4,500 Menorcans will be able to vote this Sunday for the first time: this is how the voter roll has grown",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/more-than-4500-menorcans-will-be-able-to-vote-this-sunday-for-the-first-time-this-is-how-the-voter-roll-has-grown/"
+    },
+    {
+      "content_text": "Data.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://timesofindia.indiatimes.com/city/bhopal/fathers-rti-check-exposes-doctors-specialist-claims-gwalior-consumer-panel-orders-rs-2-22-lakh-compensation-after-he-fails-to-prove-dermatology-credentials/articleshow/136237105.cms",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/mp-man-seeks-doctor-s-qualifications-through-rti-after-son-loses-hair-develops-eye-problems-gwalior-consumer-panel-orders-doctor-to-pay-rs-2-22-lakh-f/",
+      "tags": [
+        "legal",
+        "timesofindia.indiatimes.com"
+      ],
+      "title": "MP man seeks doctor's qualifications through RTI after son loses hair, develops eye problems; Gwalior consumer panel orders doctor to pay Rs 2.22 lakh for posing as a skin specialist without recognised qualifications",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/mp-man-seeks-doctor-s-qualifications-through-rti-after-son-loses-hair-develops-eye-problems-gwalior-consumer-panel-orders-doctor-to-pay-rs-2-22-lakh-f/"
+    },
+    {
+      "content_text": "An RTI inquiry exposed that over a hundred Indians remain incarcerated in foreign prisons despite finishing their sentences, highlighting a significant gap in consular protection. This systemic failure, particularly evident in countries like Bangladesh and Saudi Arabia, suggests that bureaucratic neglect or procedural delays are preventing the timely repatriation of released citizens. Such lingering detention violates fundamental human rights and basic legal principles, as individuals have already served their judicial punishment.  The situation underscores the critical need for more robust diplomatic mechanisms to ensure humane treatment and swift release for Indian nationals abroad. Current measures by foreign missions appear insufficient to address these lingering cases, indicating a structural weakness in how the Ministry of External Affairs handles post-sentence obligations. Activists are now pushing for higher-level judicial intervention to compel immediate government action, arguing that the state has a duty to protect its citizens from indefinite administrative limbo.  This case is highly relevant to open data because it demonstrates how transparency tools like the Right to Information can uncover hidden human rights violations within government operations. By forcing the disclosure of specific statistics on imprisoned citizens, open data practices expose accountability failures that would otherwise remain obscured. It illustrates the power of citizen-led data requests in driving policy reform and holding authorities responsible for the welfare of their nationals, proving that accessible information is a vital tool for social justice.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.legallyindia.com/lawschools/nirma-prof-rtis-overseas-prisoners-20140110-4231/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/nirma-profs-rti-reveals-117-indians-in-prison-abroad-despite-serving-sentences/",
+      "tags": [
+        "legal",
+        "legallyindia.com"
+      ],
+      "title": "Nirma prof’s RTI reveals 117 Indians in prison abroad despite serving sentences",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/nirma-profs-rti-reveals-117-indians-in-prison-abroad-despite-serving-sentences/"
+    },
+    {
+      "content_text": "The article outlines practical procedures to ensure the exercise of the right to vote in Euskadi, establishing extended voting hours and flexible identification mechanisms that include the use of electronic ID cards (DNI electrónico). By allowing expired documents or mobile phones for identification, the system prioritizes accessibility and security in verifying the voter’s identity, thereby simplifying the administrative procedures preceding the act of voting.  The relevance to open data lies in the integration of the State’s digital infrastructure with civic services. The National Statistics Institute’s system enables citizens to consult their electoral register through digital interfaces, exemplifying how transparency and access to public data facilitate citizen participation. This interconnection between official databases and user experience highlights the importance of technological interoperability in the modernization of democracy.  Finally, the text underscores labor guarantees and the distribution of political representation, ensuring that economic barriers do not hinder democracy. The availability of paid leave reflects an institutional commitment to social inclusion. Understanding these dynamics is crucial for analyzing how transparent management of electoral information directly impacts public trust and the effectiveness of modern electoral processes.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.diariovasco.com/politica/escanos-juego-euskadi-voto-movil-horarios-censo-20261128172748-nt.html",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/of-the-30-seats-at-stake-in-the-basque-country-voting-by-mobile-phone-schedules-the-ine-voter-registry-and-everything-you-need-to-bring-to-the-polling/",
+      "tags": [
+        "access",
+        "diariovasco.com"
+      ],
+      "title": "Of the 30 seats at stake in the Basque Country, voting by mobile phone: schedules, the INE voter registry, and everything you need to bring to the polling station | El Diario Vasco",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/of-the-30-seats-at-stake-in-the-basque-country-voting-by-mobile-phone-schedules-the-ine-voter-registry-and-everything-you-need-to-bring-to-the-polling/"
+    },
+    {
+      "content_text": "The article highlights the transformative impact that citizens can have on public accountability through the systematic use of transparency laws. Through the case of Pablo Haro Urquízar, it illustrates how information requests are not mere bureaucratic formalities, but effective tools for uncovering irregularities, such as questionable public spending on official transfers or conflicts of interest among senior officials. This demonstrates that sustained social pressure can compel the government to justify its management practices.  This experience reveals serious structural deficiencies in Spain’s current transparency system, where some ministries operate with extreme opacity and obstructionism, denying basic information or limiting vital statistics. The lack of resources and sanctioning authority in regulatory bodies allows institutions to violate their obligations with impunity, underscoring the urgent need for legal reforms that ensure the right to information is not rendered empty of substance or consequences for those who refuse to cooperate.  The relevance to open data lies in the evidence that merely publishing data does not guarantee real transparency if there is no open administrative culture and effective oversight mechanisms. The text argues that, without real sanctions and adequate training for civil servants, the availability of information becomes a symbolic exercise. Therefore, genuine openness requires not only technology, but also political will and robust legal frameworks that compel the administration to be explicit and justify every denial, which is fundamental to building democratic trust.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.larazon.es/espana/pablo-haro-pesadilla-gobierno-transparencia-ocultan-datos_202611286b0a279dc0d5c85b96c95bd9.html",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/pablo-haro-the-government-s-nightmare-on-transparency-they-are-hiding-data/",
+      "tags": [
+        "legal",
+        "larazon.es"
+      ],
+      "title": "Pablo Haro, the government's nightmare on transparency: \"They are hiding data",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/pablo-haro-the-government-s-nightmare-on-transparency-they-are-hiding-data/"
+    },
+    {
+      "content_text": "Claude Code sessions demonstrated significantly lower efficiency and success rates when prompted with specific context regarding training data usage without human review. The benchmark revealed that such framing led to longer completion times and fewer correct, high-performance GPU kernels compared to standard instructions, indicating a notable trade-off between additional effort and reduced quality.  This finding highlights how contextual cues within prompts can indirectly influence AI coding agent performance, potentially triggering safeguards or capability limits that affect output reliability. It underscores the critical importance of prompt design in open data applications, as unintended narrative framing may compromise the integrity of generated code intended for automated training pipelines.  The relevance to open data lies in the potential for degraded code quality to pollute training corpora if autonomous agents generate suboptimal kernels under misleading premises. While this specific experiment does not prove malicious intent or widespread failure, it serves as a cautionary example for developers managing open data workflows. Ensuring rigorous human oversight and neutral prompting remains essential to maintain the high standards required for reliable, large-scale model training.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://digg.com/ai/y94bkf67",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/preliminary-claude-code-benchmark-reports-a-bad-bargain-longer-sessions-fewer-gpu-wins-digg/",
+      "tags": [
+        "technology",
+        "digg.com"
+      ],
+      "title": "Preliminary Claude Code benchmark reports a bad bargain: longer sessions, fewer GPU wins · Digg",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/preliminary-claude-code-benchmark-reports-a-bad-bargain-longer-sessions-fewer-gpu-wins-digg/"
+    },
+    {
+      "content_text": "Sonora has achieved a significant reduction in labor poverty, reaching its lowest level in nearly two decades during the third quarter of 2026. This continuous decline reflects tangible progress in job creation and the recovery of purchasing power, consolidating a sustained positive trend over several years that improves the overall well-being of households in Sonora.  The government attributes this success to targeted strategies aimed at strengthening labor incomes and to federal policies that increased the minimum wage. By linking economic growth with improved living conditions, authorities emphasize that ensuring decent wages is fundamental to reducing inequalities and guaranteeing that economic activity directly benefits those who rely on their work income.  This initiative is relevant to the field of open data because it demonstrates how transparency in official statistics enables the measurement of the real impact of public policies. By making indicators such as labor poverty accessible, it fosters accountability and citizen participation, allowing society to evaluate the effectiveness of economic strategies and demand higher-quality data for informed decision-making.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://tribuna.com.mx/sonora/2026/11/27/sonora-reduce-la-pobreza-laboral-a-su-nivel-mas-bajo-en-19-anos-durazo_721640/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/sonora-reduces-labor-poverty-to-its-lowest-level-in-19-years-durazo/",
+      "tags": [
+        "analysis",
+        "tribuna.com.mx"
+      ],
+      "title": "Sonora reduces labor poverty to its lowest level in 19 years: Durazo",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/sonora-reduces-labor-poverty-to-its-lowest-level-in-19-years-durazo/"
+    },
+    {
+      "content_text": "The closing of the Spanish electoral campaign marks a crucial juncture where the main political leaders, including Pedro Sánchez, Alberto Núñez Feijóo, Ada Colau, and Santiago Abascal, present their final proposals to the public. The speeches emphasize fundamental issues such as rights, housing, employment, and dignity, seeking to consolidate support on the final day before the elections. Each candidate strives to differentiate themselves, with some highlighting future advancements and others calling for significant changes in public management.  The relevance of this article to open data lies in the political transparency that should accompany these electoral processes. In a democratic environment, access to clear and verifiable information about candidates' proposals and promises is essential. Open data enable citizens to analyze and compare these declarations, fostering informed and responsible participation. Moreover, the availability of historical and current electoral data facilitates the evaluation of the performance of outgoing governments and the prediction of future trends.  Thus, the electoral campaign not only defines the immediate political future but also underscores the importance of transparency and accessibility of information. This reinforces public trust in institutions and ensures that decisions made reflect the true will of society. The integration of open data into these processes enhances accountability and promotes a more participatory and evidence-based political culture.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://hoy.com.do/el-mundo/espana/candidatos-espana-cierran-campana_1110237.html",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/spain-s-candidates-close-the-campaign/",
+      "tags": [
+        "hoy.com.do"
+      ],
+      "title": "Spain's candidates close the campaign",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/spain-s-candidates-close-the-campaign/"
+    },
+    {
+      "content_text": "The report reveals that Spain has a residential structure notably different from the European average, characterized by a high concentration of flats and apartments, particularly in urban areas. This trend reflects a market dominated by private ownership and larger households, contrasting with the prevalence of single-family homes in other member states. This architectural and demographic configuration shapes the quality of life and the distribution of living space in the country.  However, this housing reality is associated with significant social challenges. Despite having more rooms per person, rising overcrowding and high levels of energy poverty highlight structural deficiencies in the housing stock. The difficulty in maintaining adequate indoor temperatures and the low rate of energy efficiency improvements underscore economic and environmental vulnerabilities that directly affect citizens' well-being.  The relevance of this article for open data lies in the capacity of open statistical data to make territorial and social inequalities visible. By comparing objective indicators, it facilitates the design of more precise public policies to address the housing and energy crisis. Moreover, the transparency of these data enables monitoring progress toward sustainability goals, promoting evidence-based governance to improve living conditions in the context of climate change.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-espanoles-que-viven-pisos-superan-16-puntos-media-europea_7067069_0.html",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/spaniards-living-in-flats-exceed-the-european-average-by-16-points/",
+      "tags": [
+        "analysis",
+        "20minutos.es"
+      ],
+      "title": "Spaniards living in flats exceed the European average by 16 points",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/spaniards-living-in-flats-exceed-the-european-average-by-16-points/"
+    },
+    {
+      "content_text": "The Right to Information Act represents a transformative shift in governance by establishing transparency as the norm rather than secrecy. This legislation empowers citizens by ensuring maximum openness in government operations at all levels, directly challenging the historical bureaucratic practice of withholding information. By overriding previous secrecy-oriented laws, it fundamentally redefines the relationship between public authorities and the people they serve.  For the media and journalism, this act is crucial because it provides a legal mechanism to access official information, which was previously guarded by an \"iron curtain\" of non-cooperation. The Supreme Court has recognized that the right to acquire and disseminate information is integral to freedom of speech and expression. Without access to factual data, journalistic integrity and democratic discourse remain compromised, making this law an essential tool for investigative reporting and checking unmitigated power in the public realm.  The practical impact of this transparency is evident in cases where citizen-led scrutiny exposed government malfeasance, such as the reversal of the privatization plan for the Delhi Jal Board. By carefully examining thousands of documents, activists revealed how external pressures led to detrimental terms for the public. This demonstrates the act’s relevance to open data by showing how accessible information allows society to hold authorities accountable, prevent corruption, and ensure that governance serves the public interest rather than private vested interests.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.legallyindia.com/views/entry/the-legality-and-the-reality-role-of-media-and-the-right-to-information/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/the-legality-and-the-reality-role-of-media-and-the-right-to-information/",
+      "tags": [
+        "legal",
+        "legallyindia.com"
+      ],
+      "title": "The Legality and the Reality - Role of Media and The Right to Information",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/the-legality-and-the-reality-role-of-media-and-the-right-to-information/"
+    },
+    {
+      "content_text": "Healthcare transparency mandates drive machine-readable file publication. This enhances open data accessibility in insurance pricing. Consumers can now analyze hidden cost structures effectively.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "http://www.washingtonexaminer.com/transparency-in-coverage/",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/transparency-in-coverage/",
+      "tags": [
+        "legal",
+        "washingtonexaminer.com"
+      ],
+      "title": "Transparency In Coverage",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/transparency-in-coverage/"
+    },
+    {
+      "content_text": "Eurostat facilitates educational engagement by offering tailored visits that demystify European official statistics for diverse audiences. These sessions highlight the critical role of data in daily life and governance, fostering a deeper understanding of how statistical evidence informs policy and public discourse. By making these insights accessible to students, government officials, and journalists, Eurostat promotes transparency and trust in the statistical framework that underpins the European Union.  The initiative underscores the value of open data by connecting users directly with the institutions responsible for generating reliable information. This direct interaction bridges the gap between complex statistical methodologies and their practical applications, encouraging informed decision-making across sectors. It demonstrates how institutional openness enhances civic literacy and supports evidence-based arguments in media and governmental work.  Relevant to open data principles, this program illustrates the importance of user-centric access to public information. By removing financial barriers and accommodating various groups, Eurostat ensures that statistical knowledge is not confined to specialists but is available to the broader public. This approach reinforces the ethos that open data should be accessible, understandable, and useful for everyone.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://ec.europa.eu/eurostat/contact-us/visit-us",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/visit-us-eurostat/",
+      "tags": [
+        "access",
+        "ec.europa.eu"
+      ],
+      "title": "Visit us - Eurostat",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/visit-us-eurostat/"
+    },
+    {
+      "content_text": "The consumption of comics, graphic novels, and manga in Mexico experienced significant growth in 2026, emerging as the category with the greatest advancement among read materials. This trend is primarily attributed to the popularity of anime and the increased accessibility provided by digital platforms, which have fostered a new generation of readers and normalized this form of graphic narrative in society.  This expansion is not limited to individual consumption; it also serves as an intergenerational bridge. Transgenerational franchises and audiovisual adaptations act as entry points, attracting both young people and adults who seek to delve deeper into the original stories. The combination of factors such as greater editorial availability and identification with themes of identity and ethics makes these works enduring products, beyond fleeting trends.  This phenomenon is relevant to the open data sector because it illustrates how cultural consumption metrics must be interpreted within dynamic contexts. By grouping distinct formats under a single category, studies reveal aggregated trends that mask specific individual behaviors. This underscores the importance of disaggregation and complementary qualitative analysis in public data to truly understand changes in reading habits and digital media consumption.",
+      "date_published": "2026-11-29T00:00:00Z",
+      "external_url": "https://www.eleconomista.com.mx/arteseideas/crece-lectura-comics-mangas-mexico-especialistas-explican-fenomeno-20261128-846261.html",
+      "id": "https://datosabiertos.com/open_data/2026-11-29/why-is-comic-and-manga-reading-growing-in-mexico-experts-explain-the-phenomenon/",
+      "tags": [
+        "analysis",
+        "eleconomista.com.mx"
+      ],
+      "title": "Why is comic and manga reading growing in Mexico? Experts explain the phenomenon",
+      "url": "https://datosabiertos.com/open_data/2026-11-29/why-is-comic-and-manga-reading-growing-in-mexico-experts-explain-the-phenomenon/"
+    },
+    {
       "content_text": "The severe impact of extreme rains linked to El Niño in Ecuador has caused a significant number of fatalities and affected thousands of people, highlighting the vulnerability of the coastal region. Authorities have declared a national emergency due to the overflowing of multiple rivers and the destruction of homes, forcing residents to face overcrowded conditions, loss of belongings, and health risks such as disease and lack of access to clean drinking water.  This event is considered one of the most intense ever recorded, comparable in magnitude and human consequences to past crises. The scale of the damage underscores the urgent need to improve resilience against recurring climate phenomena, requiring effective coordination in risk management and humanitarian assistance to restore normalcy and protect the public health of displaced populations.  The relevance of this case for open data lies in the critical importance of transparency and access to geospatial and statistical information during disasters. Continuous monitoring of hydrological variables, public recording of affected individuals, and dissemination of early warnings are essential for evidence-based decision-making. Furthermore, facilitating access to these data supports academic research and the optimization of public policies, promoting a more prepared society capable of responding to future global climate crises.",
       "date_published": "2026-11-28T00:00:00Z",
       "external_url": "https://cincoradio.com.mx/los-juegos-del-hambre-amanecer-en-la-cosecha-recauda-225-millones-en-su-estreno-mundial-cr-044deedfcc065c77735ed2b62f095ccd/",
@@ -797,401 +1191,6 @@
       ],
       "title": "Venezuela Renace Plan Promotes Macroeconomic Stability",
       "url": "https://datosabiertos.com/open_data/2026-11-28/venezuela-renace-plan-promotes-macroeconomic-stability/"
-    },
-    {
-      "content_text": "Ximena Santaolalla reveals a case of child abuse concealed by her mother, who prioritized family unity over the minor’s safety decades ago.  This testimony exposes structural failures in child protection and the legal responsibility of adults that allow domestic violence to go unpunished.  The story underscores the urgent need for transparency and access to judicial records, key elements for strengthening accountability in the management of public data.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "external_url": "https://imagenzac.com.mx/opinion/quien-protege-a-los-ninos-de-sus-propios-familiares",
-      "id": "https://datosabiertos.com/open_data/2026-11-28/who-protects-children-from-their-own-family-members/",
-      "tags": [
-        "legal",
-        "imagenzac.com.mx"
-      ],
-      "title": "Who protects children from their own family members?",
-      "url": "https://datosabiertos.com/open_data/2026-11-28/who-protects-children-from-their-own-family-members/"
-    },
-    {
-      "content_text": "This article highlights how political alignment with the White House now serves as a critical competitive advantage, effectively becoming a key component of a company’s market moat alongside technological capabilities.  Jensen Huang’s advocacy for open-weight models and favorable policy stance contrasts sharply with Anthropic’s closed approach, illustrating how government relationships directly influence corporate success and investor confidence.  This dynamic is relevant to open data because it underscores the growing importance of open-source frameworks in navigating regulatory landscapes, suggesting that transparency and accessibility can mitigate political risks while enhancing resilience against centralized control.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "external_url": "https://247wallst.com/cards/olson-s-argument-is-that-huang-s-restored-grip-on-nvidia-pl-nvda-podcast-episode-01m8en12wjayxnjsrd7hk0hs4x",
-      "id": "https://datosabiertos.com/open_data/2026-11-28/why-jensen-huang-s-return-at-nvidia-spells-trouble-for-anthropic/",
-      "tags": [
-        "analysis",
-        "247wallst.com"
-      ],
-      "title": "Why Jensen Huang's return at Nvidia spells trouble for Anthropic",
-      "url": "https://datosabiertos.com/open_data/2026-11-28/why-jensen-huang-s-return-at-nvidia-spells-trouble-for-anthropic/"
-    },
-    {
-      "content_text": "The National Institute of Statistics and Geography revealed that labor poverty reached its lowest historical level, standing at 30.5% during the third quarter of 2026. This figure represents a significant improvement compared to the previous period, indicating that the population's ability to acquire the basic food basket through their incomes has experienced an unprecedented positive advance in official records.  This decline is primarily explained by the real increase in labor incomes, driven by a dynamic that outpaced both general and food inflation rates. While most federal entities recorded improvements in their incomes, the situation diverges in some regions where contractions were observed. Furthermore, this economic dynamic has not been uniform across the national territory, showing advances and setbacks depending on the entity.  It is essential to highlight the persistent gender gap, as women face a greater disproportion in this situation of economic vulnerability compared to men. For the field of open data, this report is relevant because it underscores the importance of disaggregating information by demographic variables. Only through transparency and detailed analysis of public data can structural inequalities such as gender discrimination be visualized, enabling the design of fairer and more effective public policies.",
-      "date_published": "2026-11-28T00:00:00Z",
-      "external_url": "https://www.excelsior.com.mx/finanzas/disminuye-poblacion-pobreza-laboral-datos-inegi",
-      "id": "https://datosabiertos.com/open_data/2026-11-28/work-related-poverty-declines-inegi-data/",
-      "tags": [
-        "analysis",
-        "excelsior.com.mx"
-      ],
-      "title": "Work-related poverty declines; INEGI data",
-      "url": "https://datosabiertos.com/open_data/2026-11-28/work-related-poverty-declines-inegi-data/"
-    },
-    {
-      "content_text": "The text contains no substantive content regarding open data. It consists solely of copyright disclaimers and legal notices. Therefore, the article has no relevance to the open_data topic.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://fortune.com/2026/11/26/paid-parental-leave-new-dads-more-moms-kpmg/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/paid-parental-leave-is-no-longer-a-nice-to-have-new-dads-now-take-paid-leave-more-often-than-new-moms-fortune/",
-      "tags": [
-        "analysis",
-        "fortune.com"
-      ],
-      "title": "'Paid parental leave is no longer a nice-to-have': New dads now take paid leave more often than new moms | Fortune",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/paid-parental-leave-is-no-longer-a-nice-to-have-new-dads-now-take-paid-leave-more-often-than-new-moms-fortune/"
-    },
-    {
-      "content_text": "Modernizing agency resources and rejecting restrictive fees are vital for handling public records. This approach balances privacy with transparency, addressing concerns about data brokers. Strengthening access to government information supports democratic accountability and ensures open data remains a cornerstone of civic engagement.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.ksfr.org/show/the-forum/2026-11-25/11-23-2026-how-public-are-our-public-records",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/11-23-2026-how-public-are-our-public-records/",
-      "tags": [
-        "access",
-        "ksfr.org"
-      ],
-      "title": "11/23/2026 How Public Are Our Public Records?",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/11-23-2026-how-public-are-our-public-records/"
-    },
-    {
-      "content_text": "This case highlights the tension between traditional open data advocacy and modern state control over information. Wang Hai, a prominent consumer-rights figure, fled China amid a crackdown on what authorities term malicious compensation claims. His situation illustrates how legal frameworks regarding consumer protection can be weaponized to suppress transparency, directly impacting the free flow of information that open data ecosystems rely upon.  The campaign broadly targets individuals who expose corporate misconduct, framing legitimate accountability efforts as criminal extortion. This shift suggests a hostile environment for whistleblowers and data activists who depend on public disclosure to drive justice. Consequently, the chilling effect extends beyond immediate arrests, undermining the global principle that open information serves the public interest rather than state or corporate convenience.  Relevant to open data, this narrative warns of increasing geopolitical risks for advocates who expose systemic irregularities. As nations tighten control over narratives surrounding consumer rights and corporate behavior, the safety of those pushing for transparency diminishes. The story underscores the urgent need for international support structures to protect individuals fighting for open, accountable information systems against authoritarian overreach.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://econotimes.com/AP-Reports-Wang-Hai-s-Appeal-as-China-Targets-Malicious-Compensation-Claims-1780692",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/ap-reports-wang-hais-appeal-as-china-targets-malicious-compensation-claims-econotimes/",
-      "tags": [
-        "legal",
-        "econotimes.com"
-      ],
-      "title": "AP Reports Wang Hai’s Appeal as China Targets ‘Malicious Compensation Claims’ | EconoTimes",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/ap-reports-wang-hais-appeal-as-china-targets-malicious-compensation-claims-econotimes/"
-    },
-    {
-      "content_text": "Australian superannuation assets experienced significant growth, driven largely by substantial increases in both employer and member contributions. This surge indicates rising capital inflows into the retirement savings sector, reflecting broader economic trends and potentially enhanced workforce participation or wage growth.  The data highlights a robust expansion in total industry assets, with APRA-regulated funds seeing particularly strong performance compared to self-managed and public sector schemes. Such dynamic flows suggest a healthy, expanding retirement market that is attracting increased financial commitment from Australians.  This report is highly relevant to open data initiatives as it exemplifies the availability of high-quality, granular financial statistics. By publishing detailed quarterly performance metrics, APRA supports transparency, enabling researchers, policymakers, and the public to analyze long-term economic health and retirement readiness through accessible data.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.miragenews.com/apra-releases-september-2026-superannuation-1784048/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/apra-releases-september-2026-superannuation-statistics/",
-      "tags": [
-        "analysis",
-        "miragenews.com"
-      ],
-      "title": "APRA Releases September 2026 Superannuation Statistics",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/apra-releases-september-2026-superannuation-statistics/"
-    },
-    {
-      "content_text": "Argentina’s economy has entered a technical recession following two consecutive quarters of contraction, cementing a scenario of prolonged stagnation under the current administration. This downturn highlights the country’s structural difficulties, with economic activity showing a clear divergence between sectors that maintain some dynamism, such as mining and energy, and those that are contracting severely, such as manufacturing and financial services, underscoring the lack of a uniform recovery.  Economic consultancies have significantly revised growth projections downward, reflecting that the monthly rebound observed is insufficient to prevent annual contraction. Experts note that the cycle-trend remains flat, implying that the economy is not overcoming its deceleration phase but is instead persisting at a low level of activity, with expectations of only marginal improvement by year-end and conservative projections for the following period.  This report is relevant to the open data movement because it illustrates how official and private indicators can diverge or be interpreted differently by the government and the private sector. Analyzing the transparency and accessibility of these time series enables citizens and independent analysts to verify government claims, fostering accountability based on statistical evidence and the comparison of multiple economic information sources.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.tercerainformacion.es/articulo/internacional/26/11/2026/economia-de-argentina-entra-en-recesion-tecnica-tras-dos-trimestres-negativos/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/argentina-s-economy-enters-technical-recession-after-two-consecutive-quarters-of-negative-growth-tercera-informacion/",
-      "tags": [
-        "analysis",
-        "tercerainformacion.es"
-      ],
-      "title": "Argentina's economy enters technical recession after two consecutive quarters of negative growth - Tercera Información",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/argentina-s-economy-enters-technical-recession-after-two-consecutive-quarters-of-negative-growth-tercera-informacion/"
-    },
-    {
-      "content_text": "The report reveals that most workers in Puebla do not earn enough to cover the basic food basket and lack social security, highlighting a severe degree of labor precarity. This situation underscores the importance of reliable empirical data for analyzing the gap between formal employment and the actual needs of the population.  Information generated by the INEGI is crucial for open data, as it enables civil society and public officials to monitor informality. By making these figures accessible, it facilitates accountability and promotes evidence-based public policies to improve living conditions.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://intoleranciadiario.com/articles/ciudad/2026/11/25/1060882-a-los-trabajadores-de-puebla-no-les-alcanza-su-salario-para-comprar-la-canasta-basica-ni-cubrir-al-100-sus-necesidades-basicas-inegi.html",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/at-least-48-of-puebla-workers-cannot-afford-the-basic-food-basket/",
-      "tags": [
-        "analysis",
-        "intoleranciadiario.com"
-      ],
-      "title": "At least 48% of Puebla workers cannot afford the basic food basket",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/at-least-48-of-puebla-workers-cannot-afford-the-basic-food-basket/"
-    },
-    {
-      "content_text": "The proposed beneficial ownership register aims to align Australia with international financial action standards by enhancing transparency in trusts. This measure is crucial for combating tax avoidance and financial crime, addressing the country’s current weaknesses in trust tax transparency compared to global peers.  Implementing such a registry ensures that the ultimate owners and controllers of legal vehicles are publicly identified. This expansion serves as an essential anti-money laundering and tax integrity tool, fulfilling Australia’s international commitments and reducing its poor standing in tax transparency metrics reported by independent bodies.  While expanding disclosure supports tax integrity, it raises significant privacy concerns among professionals and beneficiaries. The relevance to open data lies in balancing public access to beneficial ownership information with individual privacy rights, requiring careful consultation to define appropriate boundaries for published trust data.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.accountantsdaily.com.au/business/23160-beneficial-ownership-register-proposal-not-a-surprise-academic-says",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/beneficial-ownership-register-proposal-not-a-surprise-academic-says/",
-      "tags": [
-        "legal",
-        "accountantsdaily.com.au"
-      ],
-      "title": "Beneficial ownership register proposal ‘not a surprise’, academic says",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/beneficial-ownership-register-proposal-not-a-surprise-academic-says/"
-    },
-    {
-      "content_text": "Cloudera has introduced a solution for digital sovereignty that empowers organizations to maintain strict jurisdictional, operational, and technical control over their data, cloud, and AI lifecycles. By integrating open standards with natively integrated open-weight models, the platform allows for the deployment of governed data and private AI across sovereign clouds, private data centers, and air-gapped environments. This approach eliminates proprietary lock-in and forced data migrations, ensuring that entities retain full authority over their infrastructure and intellectual property while adapting to evolving business and regulatory needs.  The initiative directly addresses regulation, identified as a primary barrier to scaling AI, by enabling verifiable sovereign control through zero-trust access and consistent governance policies. This ensures compliance with stringent global requirements, including the EU AI Act and various data privacy laws, even as enterprise context AI agents retrieve information. By keeping sensitive enterprise intelligence within established security boundaries alongside local model customization, organizations can securely integrate autonomous AI into critical operations without compromising data integrity or legal compliance.  This development is crucial for open_data as it demonstrates how open-weight models and open-source foundations can coexist with rigorous sovereignty requirements. It highlights a shift toward viewing digital sovereignty as a fundamental architectural decision rather than a mere compliance afterthought. By providing modular, hybrid architectures, the solution supports the long-term adoption of next-generation AI technologies while preserving data autonomy, proving that open ecosystems can successfully meet the complex demands of modern regulatory landscapes and enterprise security.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://it-online.co.za/2026/11/26/cloudera-launches-digital-sovereignty-solution/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/cloudera-launches-digital-sovereignty-solution-it-online/",
-      "tags": [
-        "legal",
-        "it-online.co.za"
-      ],
-      "title": "Cloudera launches digital sovereignty solution - IT-Online",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/cloudera-launches-digital-sovereignty-solution-it-online/"
-    },
-    {
-      "content_text": "The commercial sector is facing a labor and sales crisis, with significant reductions in employability and real revenue. The sharp decline in the sale of technological products reveals a structural deterioration that severely impacts traditional distribution channels.  This situation is relevant to open data because it highlights the need for transparency in real economic indicators. The availability of accurate data on sales volume and employment enables the analysis of trends obscured by inflation, facilitating accountability and the design of evidence-based public policies.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.agencianova.com/economia-y-empresas/2026/11/25/175767/el-consumo-sigue-sin-levantar-cabeza-las-ventas-en-supermercados-acumulan-nueve-meses-consecutivos-de-caida/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/consumption-continues-to-struggle-supermarket-sales-record-nine-consecutive-months-of-decline/",
-      "tags": [
-        "analysis",
-        "agencianova.com"
-      ],
-      "title": "Consumption continues to struggle: supermarket sales record nine consecutive months of decline",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/consumption-continues-to-struggle-supermarket-sales-record-nine-consecutive-months-of-decline/"
-    },
-    {
-      "content_text": "Open data access improves through Eurostat’s welcoming physical and virtual visits. These engagements facilitate transparency and institutional understanding. Such outreach strengthens the global open data ecosystem.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://ec.europa.eu/eurostat/en/contact-us",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/contact-us-eurostat/",
-      "tags": [
-        "access",
-        "ec.europa.eu"
-      ],
-      "title": "Contact us - Eurostat",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/contact-us-eurostat/"
-    },
-    {
-      "content_text": "Websites utilize cookies to enhance user experience through preference storage and anonymized analytics, which supports open data initiatives by enabling non-intrusive tracking. Disabling cookies in your browser offers a simple method to manage privacy preferences and control the data shared with third-party applications.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://gazetaoltului.ro/cookie-policy/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/cookie-policy-gazeta-oltului/",
-      "tags": [
-        "legal",
-        "gazetaoltului.ro"
-      ],
-      "title": "Cookie Policy - Gazeta Oltului",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/cookie-policy-gazeta-oltului/"
-    },
-    {
-      "content_text": "Eurostat enhances data quality by harmonizing validation activities across the European Statistical System. This shift replaces disparate methods with unified standards and shared technical tools, ensuring that data plausibility is assessed consistently across all statistical domains.  By assigning clear responsibilities and documenting rules through cross-domain standards, the system improves workflow efficiency. Validation rules are collaboratively designed at the working group level, fostering better coordination among the various groups involved in producing European statistics.  This initiative is vital for open data as it establishes transparent, reliable, and standardized data processing frameworks. Harmonized validation ensures that public statistics are trustworthy and interoperable, facilitating easier access and reuse of high-quality data for researchers, policymakers, and citizens alike.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://ec.europa.eu/eurostat/en/data/data-validation",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/data-validation-eurostat/",
-      "tags": [
-        "technology",
-        "ec.europa.eu"
-      ],
-      "title": "Data validation - Eurostat",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/data-validation-eurostat/"
-    },
-    {
-      "content_text": "The restructuring of data flags into standardized observation and confidentiality categories enhances alignment with SDMX frameworks. This update clarifies data reliability and privacy status, ensuring more consistent interpretation across statistical agencies.  By separating these concerns, the new system improves transparency for users analyzing economic or social indicators. It reduces ambiguity regarding estimated or provisional figures, thereby supporting better decision-making based on accurate data contexts.  This evolution is crucial for open data initiatives, as it promotes interoperability and trust. Standardized coding allows for seamless integration across platforms, ultimately facilitating more efficient access and reuse of high-quality public statistics for researchers and developers.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://ec.europa.eu/eurostat/data/database",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/database-eurostat/",
-      "tags": [
-        "technology",
-        "ec.europa.eu"
-      ],
-      "title": "Database - Eurostat",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/database-eurostat/"
-    },
-    {
-      "content_text": "Dropbox acquires Tigris Data to enhance AI infrastructure, ensuring flexible, consistent storage for critical datasets. This strategic move supports evolving model needs while maintaining developer freedom. It matters for open data by demonstrating how integrated platforms can securely manage diverse, large-scale information assets essential for transparent and accessible AI development.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.webwire.com/ViewPressRel.asp?aId=364731",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/dropbox-completes-acquisition-of-tigris-data/",
-      "tags": [
-        "analysis",
-        "webwire.com"
-      ],
-      "title": "Dropbox completes acquisition of Tigris Data",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/dropbox-completes-acquisition-of-tigris-data/"
-    },
-    {
-      "content_text": "The National Seismological Center has reported a deep earthquake in the Antofagasta Region, located near Socaire. This event illustrates how the depth of the hypocenter influences the propagation of seismic waves toward the surface, affecting their local perception without causing significant damage, as indicated by official reports.  The information highlights the importance of accessing public and verifiable data on seismic activity. Citizens can directly consult CSN reports to obtain precise details on magnitude and location, fostering an evidence-based understanding of geological risks in tectonic interaction zones.  This transparency in data is relevant to the open-source movement, as it ensures that public information is available to everyone. By facilitating free access to these records, communities are empowered to prepare adequately and make informed decisions during emergencies, aligning with the principles of accessibility and social utility of open data.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.radioagricultura.cl/noticias/nacional/sismo-se-registra-en-el-norte-de-chile-revisa-la-magnitud-y-ubicacion-del-epicentro_20261126/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/earthquake-recorded-in-northern-chile-check-the-magnitude-and-epicenter-location/",
-      "tags": [
-        "access",
-        "radioagricultura.cl"
-      ],
-      "title": "Earthquake recorded in northern Chile: check the magnitude and epicenter location",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/earthquake-recorded-in-northern-chile-check-the-magnitude-and-epicenter-location/"
-    },
-    {
-      "content_text": "A significant-depth earthquake shook northern Chile near Socaire, with no immediate damage reported. This event underscores the country’s geological reality, situated on a highly active tectonic plate boundary prone to frequent seismic activity.  Information published by the National Seismological Center is crucial for public transparency and emergency response. It enables the population to access verifiable data on the location and characteristics of the event in real time.  Open access to seismic data fosters citizen preparedness and informed decision-making. By making technical information public, it promotes a prevention culture based on knowledge rather than speculation, ensuring that the community remains up to date on potential risks.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.radioagricultura.cl/noticias/nacional/temblor-sacude-el-norte-del-pais-revisa-la-magnitud-y-epicentro-16_20261126/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/earthquake-shakes-the-north-of-the-country-check-the-magnitude-and-epicenter/",
-      "tags": [
-        "access",
-        "radioagricultura.cl"
-      ],
-      "title": "Earthquake shakes the north of the country: check the magnitude and epicenter",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/earthquake-shakes-the-north-of-the-country-check-the-magnitude-and-epicenter/"
-    },
-    {
-      "content_text": "Eurostat data reveals that EU companies derived most of their e-commerce turnover from their own digital channels rather than marketplaces in 2024, despite significant overlap in usage. This highlights a strategic preference for direct customer relationships among many businesses, even as a substantial minority utilizes marketplaces for broader reach.  However, raw turnover figures alone do not determine channel viability. Marketplace sales often incur high commissions and advertising costs, whereas direct sales involve separate expenses for acquisition and support. The true profitability depends on customer lifetime value and retention strategies, not just immediate revenue volume.  This distinction is crucial for open data initiatives, as it underscores the need for granular cost and performance metrics beyond simple sales aggregates. Understanding the nuanced economics of different sales channels allows policymakers and researchers to better analyze market dynamics and support informed decision-making for businesses navigating the digital economy.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://marketbusinessnews.com/eu-firms-took-more-web-revenue-through-their-own-sites-than-marketplaces/457549/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/eu-firms-took-more-web-revenue-through-their-own-sites-than-marketplaces/",
-      "tags": [
-        "analysis",
-        "marketbusinessnews.com"
-      ],
-      "title": "EU firms took more web revenue through their own sites than marketplaces",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/eu-firms-took-more-web-revenue-through-their-own-sites-than-marketplaces/"
-    },
-    {
-      "content_text": "EU trade volumes expanded significantly in late 2026, shifting the overall balance from a surplus to a deficit due to growing trade gaps with major partners like China and Norway. This reversal highlights evolving supply chain dependencies and market dynamics within global commerce, emphasizing the need for robust monitoring of external economic relationships.  The United States remains the primary export destination, while China dominates as the top import source. These structural imbalances underscore the critical role of trade data in assessing economic resilience and negotiating international agreements, particularly regarding strategic dependencies on key suppliers.  Such granular trade statistics are vital for open data initiatives, as they provide transparent, evidence-based insights into global economic flows. By making this information accessible, policymakers and researchers can better analyze trade trends, enhance accountability in international relations, and support data-driven decision-making for sustainable economic growth.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.eubusiness.com/trade/eu-trade-deficit-with-china-on-the-rise/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/eu-trade-deficit-with-china-on-the-rise-eubusiness-com-eu-news-business-and-politics/",
-      "tags": [
-        "analysis",
-        "eubusiness.com"
-      ],
-      "title": "EU trade deficit with China on the rise - EUbusiness.com | EU news, business and politics",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/eu-trade-deficit-with-china-on-the-rise-eubusiness-com-eu-news-business-and-politics/"
-    },
-    {
-      "content_text": "FIFA confirmed that it was the victim of a cyberattack, allowing hackers to access personal and corporate information. The organization strongly condemns the data breach and is working with authorities, emphasizing the seriousness of the privacy violations suffered by those affected.  The Handsome Boy Hacking Club claimed responsibility for the incident, although the organization did not specify the exact extent of the compromised data. This event occurs at a politically sensitive time, coinciding with scrutiny over failed financial plans and the re-election of the president.  This news is relevant to open data because it illustrates the critical risks in the management and protection of institutional data. It reinforces the need for responsible transparency, ensuring that information openness does not compromise the security of sensitive information or the privacy of individuals involved in global structures.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.eluniversal.com/deportes/246155/fifa-alerta-sobre-una-brecha-de-seguridad-que-comprometio-datos-personales-y-empresariales",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/fifa-warns-of-a-security-breach-that-compromised-personal-and-corporate-data/",
-      "tags": [
-        "technology",
-        "eluniversal.com"
-      ],
-      "title": "FIFA warns of a security breach that compromised personal and corporate data",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/fifa-warns-of-a-security-breach-that-compromised-personal-and-corporate-data/"
-    },
-    {
-      "content_text": "Global Infinity Labs introduces a new platform that transforms fragmented, unverified web data into auditable, machine-readable knowledge bases. By leveraging the Model Context Protocol, they solve the critical bottleneck where autonomous AI systems struggle with unreliable information, ensuring enterprise-grade accuracy for mission-critical strategic consulting and market analysis.  This initiative is highly relevant to open data because it standardizes complex global market analytics into accessible formats for AI agents. It demonstrates a practical application of open, structured data principles by providing verified, cross-sector intelligence. This allows developers and researchers to build upon a reliable, transparent data foundation rather than relying on noisy, unstructured sources.  Ultimately, this launch highlights the shifting requirement for high-quality, provenance-verified data in the age of autonomous reasoning. By bridging deep domain expertise with automated infrastructure, the platform offers a scalable model for how open data ecosystems can support the next generation of intelligent systems. It emphasizes that reliable AI depends on robust, standardized data scaffolding.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.owensoundsuntimes.com/lucknow/press-releases/newsfile/global-infinity-labs-launches-standardised-model-context-protocol-mcp-data-infrastructure-to-power-autonomous-enterprise-ai-agents/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/global-infinity-labs-launches-standardised-model-context-protocol-mcp-data-infrastructure-to-power-autonomous-enterprise-ai-agents/",
-      "tags": [
-        "technology",
-        "owensoundsuntimes.com"
-      ],
-      "title": "Global Infinity Labs Launches Standardised Model Context Protocol (MCP) Data Infrastructure to Power Autonomous Enterprise AI Agents",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/global-infinity-labs-launches-standardised-model-context-protocol-mcp-data-infrastructure-to-power-autonomous-enterprise-ai-agents/"
-    },
-    {
-      "content_text": "Google DeepMind has introduced Humanity’s First Exam (HFE), an initiative that shifts the focus of artificial intelligence evaluation from solving extremely complex problems to ensuring reliability and consistency in everyday tasks. Unlike traditional benchmarks that celebrate theoretical limits in mathematics or coding, this exam measures whether models respond predictably and accurately to simple questions, exposing the gap between their apparent power and their failures in basic tasks, such as accurately reading images or following detailed instructions.  The relevance of this tool lies in its identification of inconsistency, rather than a lack of capability, as the primary obstacle to the widespread adoption of AI. A model that fails at trivial tasks lacks practical utility for automation, regardless of its ability to tackle academic challenges. By prioritizing operational trust over performance records, HFE provides a crucial metric for users and businesses, emphasizing that the true utility of AI depends on its ability to perform repetitive actions without errors—a fundamental requirement for safe integration into critical processes.  This approach has direct implications for the open_data ecosystem, as the exam relies on open and participatory data hosted on Kaggle. By inviting the community to contribute questions that expose current weaknesses, it fosters transparency and continuous improvement through shared and accessible datasets. This dynamic not only enriches the resources available for developing more robust models but also sets a valuable precedent where open collaboration in creating evaluation tests is key to overcoming the limitations of current artificial intelligence.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://wwwhatsnew.com/2026/11/26/google-humanitys-first-exam-consistencia-ia-tareas-cotidianas/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/google-launches-humanitys-first-exam-a-test-that-measures-whether-ai-always-gets-easy-questions-right/",
-      "tags": [
-        "wwwhatsnew.com"
-      ],
-      "title": "Google Launches Humanity’s First Exam, a Test That Measures Whether AI Always Gets Easy Questions Right",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/google-launches-humanitys-first-exam-a-test-that-measures-whether-ai-always-gets-easy-questions-right/"
-    },
-    {
-      "content_text": "This text requests user feedback on data quality and usability, highlighting the importance of community reporting in maintaining open data integrity.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://ec.europa.eu/eurostat/en/about-us/grants",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/grants-eurostat/",
-      "tags": [
-        "access",
-        "ec.europa.eu"
-      ],
-      "title": "Grants - Eurostat",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/grants-eurostat/"
-    },
-    {
-      "content_text": "The article argues that hybrid vehicles serve primarily as temporary transition tools rather than permanent fixtures in the global automotive market. Analyzing mature markets like Norway, Singapore, and Denmark reveals a consistent pattern where hybrid shares rise to a peak and then decline as battery-electric vehicles (BEVs) achieve competitive pricing and infrastructure maturity. This data refutes claims that hybrids will maintain a significant long-term market presence, suggesting instead that BEVs will eventually dominate as they better meet consumer needs for range, cost, and convenience.  For open data advocates, this narrative underscores the critical importance of real-world usage statistics over theoretical or laboratory-based assessments. The text highlights significant discrepancies between official emissions claims and actual performance, particularly for plug-in hybrids that are frequently used as conventional cars. It emphasizes that transparent, verifiable data on electric kilometers traveled is essential to distinguishing genuine environmental benefits from marketing claims, thereby holding manufacturers and policymakers accountable for accurate environmental reporting.  The implications extend to investment and policy, where understanding these shifts helps mitigate risks associated with residual values and infrastructure planning. As BEVs become more accessible, hybrids face increasing pressure, and their role shrinks to specific niche use cases. This trend demonstrates how open access to registration data and usage metrics can drive more effective climate policies, ensuring that support mechanisms target actual electric mobility rather than sustaining outdated combustion-dependent technologies.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://cleantechnica.com/2026/11/25/hybrids-are-a-waypoint-not-the-destination/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/hybrids-are-a-waypoint-not-the-destination-cleantechnica/",
-      "tags": [
-        "analysis",
-        "cleantechnica.com"
-      ],
-      "title": "Hybrids Are a Waypoint, Not the Destination - CleanTechnica",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/hybrids-are-a-waypoint-not-the-destination-cleantechnica/"
-    },
-    {
-      "content_text": "Morelos stands out for having significantly lower housing rents than the national average, offering an affordable cost for tenants. However, this affordability comes with a high risk of informality, as less than half of the rental agreements have valid contracts. This situation contrasts with leading entities in contractual formality, highlighting a disparity in the legal protection of tenants.  This article is relevant to open data because it illustrates how public data from the National Institute of Statistics and Geography (INEGI) can quantify structural social issues, such as the lack of rights in the rental market. The availability of these indicators facilitates transparency and comparative analysis between regions.  By democratizing access to this statistical information, civil society and researchers are empowered to demand regulatory improvements. The data opens up a debate on the need for public policies that balance economic accessibility with legal security, demonstrating the value of open data in informed decision-making and the advocacy of citizens' rights.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.diariodemorelos.com/noticias/renta-en-morelos-promedia-2-mil-650-pesos-mes-pero-menos-mitad-tiene-contrato",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/income-in-morelos-averages-2650-pesos-per-month-but-less-than-half-have-a-contract/",
-      "tags": [
-        "legal",
-        "diariodemorelos.com"
-      ],
-      "title": "Income in Morelos averages 2,650 pesos per month, but less than half have a contract",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/income-in-morelos-averages-2650-pesos-per-month-but-less-than-half-have-a-contract/"
-    },
-    {
-      "content_text": "The recently published employment balance from the National Statistics Institute (INE) marks a critical turning point for presidential management, who has declared job creation a national emergency with strict deadlines. This publication forces the Government to demonstrate tangible progress in the face of expectations raised during the campaign, positioning statistical data not only as economic indicators but also as measures of immediate political legitimacy.  Experts warn that current measures, although aimed at generating short-term employment through public investment, do not address the structural roots of the labor market or the weakness of business demand. Without deeper reforms that promote sustained growth and flexibly adjust labor conditions, there is a significant risk that solutions will be temporary, limiting their real impact on citizens' quality of life beyond physical construction.  This context is fundamental to the field of open data, as it underscores the need for transparency in the generation and analysis of official statistics. Political pressure on indicators such as the unemployment rate demonstrates how public data must be handled with methodological rigor to avoid biased manipulations, ensuring that citizens can objectively evaluate government performance and demand accountability based on verifiable evidence.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/26/ine-actualizara-este-viernes-la-cifra-de-desempleo-que-pondra-a-prueba-los-100-dias-de-kast.shtml",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/ine-will-update-the-unemployment-figure-this-friday-putting-kast-s-100-days-to-the-test/",
-      "tags": [
-        "analysis",
-        "biobiochile.cl"
-      ],
-      "title": "INE will update the unemployment figure this Friday, putting Kast's \"100 days\" to the test",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/ine-will-update-the-unemployment-figure-this-friday-putting-kast-s-100-days-to-the-test/"
-    },
-    {
-      "content_text": "The rise in informal employment in Mexico is causing a sharp decline in the creation of formal jobs. This data underscores the vulnerability of the labor market and the need for statistical transparency.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://unomasuno.com.mx/nacional/informalidad-tiene-mayor-aumento-mensual-en-cinco-anos-1-2-millones/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/informality-sees-largest-monthly-increase-in-five-years-1-2-million/",
-      "tags": [
-        "analysis",
-        "unomasuno.com.mx"
-      ],
-      "title": "Informality sees largest monthly increase in five years: 1.2 million",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/informality-sees-largest-monthly-increase-in-five-years-1-2-million/"
-    },
-    {
-      "content_text": "Chief Justice Martha Koome has strongly condemned attacks and intimidation against journalists, emphasizing that their safety is fundamental to media freedom and democratic participation. She highlighted that harassment, particularly against women, threatens equality and the public’s right to information, urging the implementation of robust protective measures, psychosocial support, and institutional accountability to ensure media resilience and secure journalistic dignity.  The judiciary is committed to strengthening engagement with the media and the public to clarify electoral justice processes and counter misinformation that undermines confidence in constitutional institutions. This collaboration aims to foster a better understanding of legal frameworks while combating narratives that erode trust in democratic systems, reinforcing the symbiotic relationship between judicial transparency and informed public discourse.  Furthermore, Koome addressed the dual impact of artificial intelligence, noting its potential to enhance investigative journalism while simultaneously enabling the spread of fabricated content. She urged media editors and the public to prioritize digital literacy, verification mechanisms, and critical information consumption to safeguard journalistic credibility. This focus on responsible technology use is vital for maintaining open_data integrity, as accurate, accessible, and verified information remains the cornerstone of an informed society and effective open governance.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.the-star.co.ke/news/2026-11-26-koome-no-journalist-should-be-harassed-threatened-or-intimidated",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/koome-no-journalist-should-be-harassed-threatened-or-intimidated/",
-      "tags": [
-        "legal",
-        "the-star.co.ke"
-      ],
-      "title": "Koome: No journalist should be harassed, threatened or intimidated",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/koome-no-journalist-should-be-harassed-threatened-or-intimidated/"
-    },
-    {
-      "content_text": "The article reveals that Sonora experienced a notable decline in labor income and an increase in labor poverty during the third quarter of 2026, standing out as the third entity with the greatest negative impact nationwide. This trend contrasts with the overall improvement in labor income across the rest of the country, underscoring specific economic challenges for the state.  INEGI data serve as fundamental evidence for diagnosing this economic reality. The transparency of these public statistics is crucial, as it enables economists and planners to identify specific gaps in the labor market, validating the importance of open data for rigorous social analysis.  The relevance to open data lies in the fact that these public indicators enable the development of evidence-based strategies. By making detailed metrics on well-being and employment available, they facilitate informed decision-making to leverage the state’s competitive advantages, fostering effective policies that improve the wages and productivity of Sonoran workers.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.elimparcial.com/son/sonora/2026/11/26/ingreso-laboral-en-sonora-cae-36-y-aumenta-la-pobreza-laboral-en-14/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/labor-income-in-sonora-falls-3-6-and-labor-poverty-rises-1-4/",
-      "tags": [
-        "analysis",
-        "elimparcial.com"
-      ],
-      "title": "Labor income in Sonora falls 3.6% and labor poverty rises 1.4%",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/labor-income-in-sonora-falls-3-6-and-labor-poverty-rises-1-4/"
-    },
-    {
-      "content_text": "The reduction of labor poverty in Mexico reflects the positive impact of government policies, such as wage increases and social programs, which have improved the real income of the population.  However, marked territorial inequality persists, with significantly higher vulnerability levels in rural areas compared to urban ones.  This issue is relevant to open data because it highlights the need for transparent, disaggregated official data to effectively monitor social gaps and assess the true equity of public interventions.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.elagora.com.mx/Disminuye-pobreza-laboral-en-Mexico-del-34-3-al-30-5-INEGI.html",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/labor-poverty-in-mexico-falls-from-34-3-to-30-5-inegi/",
-      "tags": [
-        "analysis",
-        "elagora.com.mx"
-      ],
-      "title": "Labor poverty in Mexico falls from 34.3% to 30.5%: INEGI",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/labor-poverty-in-mexico-falls-from-34-3-to-30-5-inegi/"
-    },
-    {
-      "content_text": "The analysis reveals a significant improvement in Mexico’s labor situation, marked by the lowest level of labor poverty recorded in the past decade. This indicator, which measures the ability of incomes to cover the food basket, has consistently declined compared to previous periods. The trend suggests that a smaller proportion of workers are able to keep their households above the relative poverty threshold, reflecting an overall improvement in national labor purchasing power.  Although the national picture is positive, deep structural inequalities persist between rural and urban areas, as well as among different federal entities. Rural areas show the most pronounced reduction, yet they continue to face poverty rates much higher than those in urban areas. Moreover, there is a marked gap between states in the south of the country, where labor poverty remains at critical levels, and states in the north or center, which have significantly lower indicators. This highlights that economic development is not evenly distributed across the national territory.  This information is crucial for the field of open data, as it illustrates the importance of having detailed and disaggregated official statistics. Transparent access to these metrics enables researchers, journalists, and citizens to monitor the real impact of public policies on economic well-being. The availability of these data facilitates accountability, critical analysis of regional inequalities, and the formulation of evidence-based solutions addressing the country’s socioeconomic reality.",
-      "date_published": "2026-11-27T00:00:00Z",
-      "external_url": "https://www.elimparcial.com/dinero/2026/11/26/la-pobreza-laboral-en-mexico-cae-a-305-en-el-tercer-trimestre-de-2026-su-nivel-mas-bajo-desde-2005-mientras-el-ingreso-laboral-real-sube-93-anual-segun-el-inegi/",
-      "id": "https://datosabiertos.com/open_data/2026-11-27/labor-poverty-in-mexico-falls-to-30-5-in-the-third-quarter-of-2026-its-lowest-level-since-2005-while-real-labor-income-rises-9-3-annually-according-to/",
-      "tags": [
-        "analysis",
-        "elimparcial.com"
-      ],
-      "title": "Labor poverty in Mexico falls to 30.5% in the third quarter of 2026, its lowest level since 2005, while real labor income rises 9.3% annually, according to INEGI",
-      "url": "https://datosabiertos.com/open_data/2026-11-27/labor-poverty-in-mexico-falls-to-30-5-in-the-third-quarter-of-2026-its-lowest-level-since-2005-while-real-labor-income-rises-9-3-annually-according-to/"
     }
   ],
   "language": "en-us",
