@@ -6,8 +6,267 @@
     <description>Recent content on Open Data</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://datosabiertos.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>15.72% of Chihuahua&#39;s population has a disability or limitation</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/15-72-of-chihuahua-s-population-has-a-disability-or-limitation/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/15-72-of-chihuahua-s-population-has-a-disability-or-limitation/</guid>
+      <description>The 2025 Intercensal Survey conducted by Mexico’s National Institute of Statistics and Geography (INEGI) reveals that a significant portion of Chihuahua’s population lives with some form of disability, limitation, or mental health condition. This data not only quantifies the state’s health reality but also highlights the need for adapted infrastructure and services to ensure social inclusion. The information underscores that the prevalence of these conditions increases notably with age, with the highest proportion concentrated among older adults, thereby emphasizing the urgency of policies focused on active aging and geriatric support.  Disaggregation of the data by sex and geography reveals important structural disparities, with women showing a higher proportion of such conditions compared to men. Furthermore, the municipal distribution exposes stark contrasts between localities with high percentage rates but low population density, and large urban centers with higher absolute numbers. This distinction between rate and volume is crucial for understanding that municipalities with the highest proportions do not necessarily account for the largest number of affected individuals, complicating resource allocation if only a single indicator is considered.  This article is relevant to the field of open data because it exemplifies how statistical transparency enables the cross-referencing of demographic variables to generate insights for public policy. By providing disaggregated details, it facilitates researchers and public officials in identifying patterns that are not immediately apparent, such as the intersection of gender, age, and territorial location. The availability of these data series allows for monitoring the effectiveness of social programs and planning health services based on concrete evidence, promoting more inclusive and fact-based public management.</description>
+    </item>
+    <item>
+      <title>Accessibility - Eurostat</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/accessibility-eurostat/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/accessibility-eurostat/</guid>
+      <description>The Eurostat website demonstrates a significant commitment to digital inclusion by aligning its infrastructure with international accessibility standards, specifically EN 301 549 and WCAG 2.1 Level AA. While the platform is designed to support users with disabilities through keyboard navigation and screen reader compatibility, it currently holds a status of partial compliance. This distinction highlights an ongoing effort to balance rapid data dissemination with rigorous usability requirements for diverse user groups.  A critical implication for open data accessibility is the current limitation in presenting complex statistical information, particularly through interactive visualizations, maps, and older infographics. Although Eurostat provides direct links to source datasets in table formats as a workaround, the lack of text alternatives for dynamic tools remains a barrier for screen reader users. This situation underscores the challenge of making non-textual data representations accessible without compromising the rich analytical capabilities expected from modern statistical portals.  This statement is highly relevant to the open data community as it illustrates the practical gaps between publishing raw data and ensuring its usability for all citizens. It emphasizes that open data initiatives must extend beyond simple availability to include comprehensive accessibility audits, especially for graphical and interactive elements. By acknowledging these shortcomings and outlining remediation plans, Eurostat sets a precedent for statistical agencies to prioritize inclusive design, ensuring that statistical insights are truly accessible to people with disabilities.</description>
+    </item>
+    <item>
+      <title>Alert raised in Hidalgo over frauds involving social programs; no open records</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/alert-raised-in-hidalgo-over-frauds-involving-social-programs-no-open-records/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/alert-raised-in-hidalgo-over-frauds-involving-social-programs-no-open-records/</guid>
+      <description>The management of government support services is strictly free of charge. Public officials are prohibited from charging commissions or deposits. This transparency is crucial for fostering trust in the open data provided by institutions.</description>
+    </item>
+    <item>
+      <title>Bill Gates says open-source AI can now break the software that runs hospitals, banks and power grids; warns: You&#39;re going to see a dramatic increase in...</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/bill-gates-says-open-source-ai-can-now-break-the-software-that-runs-hospitals-banks-and-power-grids-warns-you-re-going-to-see-a-dramatic-increase-in/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/bill-gates-says-open-source-ai-can-now-break-the-software-that-runs-hospitals-banks-and-power-grids-warns-you-re-going-to-see-a-dramatic-increase-in/</guid>
+      <description>Bill Gates warns that open-source AI models, particularly those with removed safety guards, pose a severe threat to critical infrastructure like hospitals, banks, and power grids. These tools possess the capability to exploit complex software vulnerabilities, potentially disabling essential digital systems without detection. The core concern is that the ease of access to open-weight models allows malicious actors to orchestrate sophisticated attacks that could cripple society before society even realizes the breach has occurred.  The challenge of mitigating these risks is compounded by the sheer volume of legacy code that remains vulnerable. Even if securing this software becomes an immediate global priority, remediation is projected to take years. The current pace of AI-generated cyberattacks already outstrips the ability of security teams to patch and test fixes, creating a dangerous lag where exploited bugs exist in production environments long before defenses are updated. This dynamic, fueled by ransomware incentives, is expected to lead to a dramatic rise in cyber incidents.  This situation is highly relevant to open data because it highlights the inherent tension between the benefits of open-source transparency and the necessity of security safeguards. Gates argues that self-regulation by AI companies is insufficient due to competitive pressures, urging governments to establish mandatory review processes and security benchmarks for open models. The article underscores that without robust, externally enforced governance frameworks, the openness of data and code can be weaponized, necessitating a shift toward stricter policy oversight to protect public safety in an increasingly automated digital landscape.</description>
+    </item>
+    <item>
+      <title>BYD&#39;s Sales Abroad Up 103% in October - CleanTechnica</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/byd-s-sales-abroad-up-103-in-october-cleantechnica/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/byd-s-sales-abroad-up-103-in-october-cleantechnica/</guid>
+      <description>BYD has demonstrated an unprecedented acceleration in its global electric vehicle expansion, more than doubling its international sales within a single year. This rapid growth highlights how the manufacturer is successfully penetrating diverse markets beyond its domestic stronghold, effectively challenging established industry leaders and reshaping the competitive landscape of the automotive sector.  The company’s international performance now rivals the total monthly output of nearly every other automaker, with only one major competitor matching its volume. This surge is driven by strategic infrastructure investments, including overseas factories and expanded shipping capabilities, which allow BYD to capitalize on slower domestic growth by aggressively pursuing opportunities abroad.  This article is relevant to open_data as it showcases the increasing transparency and availability of granular sales metrics from major manufacturers. By making such detailed performance data accessible, it enables researchers and analysts to track global trends, compare market shares accurately, and understand the real-time impact of policy and infrastructure changes on the global transition to sustainable transportation.</description>
+    </item>
+    <item>
+      <title>China Is Winning The Open-Weight AI War As US Firms Flock To Models Up To 30x Cheaper</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/china-is-winning-the-open-weight-ai-war-as-us-firms-flock-to-models-up-to-30x-cheaper/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/china-is-winning-the-open-weight-ai-war-as-us-firms-flock-to-models-up-to-30x-cheaper/</guid>
+      <description>The United States is becoming significantly dependent on Chinese open-weight AI models due to their superior cost-efficiency and flexibility compared to American alternatives. This reliance is widespread across major tech firms, driven by the ability to fine-tune these models and run them privately without recurring API fees. The article argues that merely attempting to restrict Chinese technology is insufficient; instead, the U.S. must cultivate a robust domestic ecosystem to prevent long-term strategic vulnerability and economic dominance by Beijing.  To address this imbalance, the report recommends launching a national American open-weight AI initiative. This strategy would combine public computing resources, shared evaluation infrastructure, and guaranteed federal procurement demand to accelerate development. By providing American developers with access to frontier model training data and compute power, the government can help local firms compete on performance and price. This approach shifts the focus from containment to innovation, aiming to create a viable, high-quality alternative that matches the capabilities of Chinese models.  This issue is critical to the open_data community because it highlights the tension between open-source collaboration and geopolitical security. As open-weight models become the backbone of global AI infrastructure, ensuring that open data and model weights are not monopolized by adversarial nations is essential for maintaining ethical standards and technological sovereignty. The proposed solution underscores the need for public investment in open ecosystems to preserve competitive integrity and ensure that open technology remains a tool for broad, trusted innovation rather than a mechanism for foreign dependence.</description>
+    </item>
+    <item>
+      <title>Dominican Republic to host meeting of the Steering Committee of the Open Government Partnership</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/dominican-republic-to-host-meeting-of-the-steering-committee-of-the-open-government-partnership/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/dominican-republic-to-host-meeting-of-the-steering-committee-of-the-open-government-partnership/</guid>
+      <description>The Dominican Republic will host the in-person meeting of the Steering Committee of the Open Government Alliance during the 2026 International Anti-Corruption Conference. Under the new co-presidency led by the United Kingdom and civil society, this event will prioritize the fight against corruption and illicit financial flows as strategic pillars of open government.  The initiative aims to strengthen international cooperation through the exchange of experiences among committee representatives. As the only in-person gathering of the year and the first under the new leadership, it will consolidate global commitment to institutional integrity, providing a key space to align policies and enhance administrative transparency across multiple jurisdictions.  This meeting is crucial for open data, as it directly links open governance with the prevention of financial crimes. By prioritizing institutional transparency and accountability, it reinforces the need for public access to robust financial information, demonstrating how multinational collaboration drives standards of integrity and the availability of essential data for anti-corruption efforts.</description>
+    </item>
+    <item>
+      <title>Dr Madabhushi Sridhar Acharyulu | Countercurrents</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/dr-madabhushi-sridhar-acharyulu-countercurrents/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/dr-madabhushi-sridhar-acharyulu-countercurrents/</guid>
+      <description>This article links journalism&amp;rsquo;s traditional role of holding power accountable to the urgent need for open data. It argues that transparent information systems are essential for democratic integrity in an era of disinformation.</description>
+    </item>
+    <item>
+      <title>Dr Omer Javed - Author - Pakistan Today</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/dr-omer-javed-author-pakistan-today/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/dr-omer-javed-author-pakistan-today/</guid>
+      <description>The author’s IMF experience and Springer-published book highlight the critical role of institutional quality in economic stabilization, linking rigorous data analysis to policy outcomes. This expertise underscores how open data and transparent economic metrics are essential for evaluating the impact of international financial programs on growth and governance.</description>
+    </item>
+    <item>
+      <title>Election Day Verifications: Has There Been a Leak of the Electoral Roll? Has the INE Website Crashed?</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/election-day-verifications-has-there-been-a-leak-of-the-electoral-roll-has-the-ine-website-crashed/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/election-day-verifications-has-there-been-a-leak-of-the-electoral-roll-has-the-ine-website-crashed/</guid>
+      <description>Joint verification debunks misinformation, highlighting the need for transparency and accuracy in electoral data within today’s digital ecosystem.</description>
+    </item>
+    <item>
+      <title>EU&#39;s Tesla Self-Driving Vote Postponed - CleanTechnica</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/eu-s-tesla-self-driving-vote-postponed-cleantechnica/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/eu-s-tesla-self-driving-vote-postponed-cleantechnica/</guid>
+      <description>The upcoming EU vote on Tesla’s assisted driving technology carries significant regulatory weight. A positive outcome would establish a unified framework for autonomous vehicle deployment across member states, while a rejection would overturn existing national approvals and halt further adoption, highlighting the tension between local innovation and centralized harmonization.  This regulatory uncertainty is crucial for open data advocates, as autonomous vehicle systems rely heavily on the continuous exchange of operational data. Standardized approval mechanisms can dictate how safety and performance metrics are shared, influencing the transparency and accessibility of critical machine learning datasets that drive public trust and technical advancement in the sector.  Ultimately, the delay reflects the complex coordination required among diverse member states to establish consistent safety standards. For open data enthusiasts, this process underscores the necessity of clear, interoperable data governance frameworks that support both regulatory compliance and the ethical sharing of mobility data across borders.</description>
+    </item>
+    <item>
+      <title>Families cut food, bills and recreation to survive: Makes no sense to buy chicken for $80 anymore - CNC3</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/families-cut-food-bills-and-recreation-to-survive-makes-no-sense-to-buy-chicken-for-80-anymore-cnc3/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/families-cut-food-bills-and-recreation-to-survive-makes-no-sense-to-buy-chicken-for-80-anymore-cnc3/</guid>
+      <description>The article illustrates a stark disconnect between official low inflation statistics and the severe cost-of-living crisis experienced by everyday citizens in Trinidad and Tobago. Despite a reported inflation rate of 0.3 percent, households report that prices for essential goods and utilities remain prohibitively high, eroding purchasing power and forcing families to drastically alter their consumption habits. This narrative highlights how macroeconomic data often fails to capture the granular reality of household survival, where even marginal price increases can push vulnerable populations into financial precarity.  Families across different socioeconomic brackets, from single mothers on social assistance to dual-income middle-class households, are struggling to make ends meet without savings or discretionary spending. The reliance on fixed government benefits and shrinking wages means that any additional financial aid is immediately absorbed by rising grocery and utility bills, leaving living standards stagnant. Consumers are responding by cutting out meat, freezing cheap vegetables, and eliminating recreational activities, demonstrating a fundamental shift from convenience-driven consumption to necessity-based survival.  This situation is highly relevant to open_data initiatives because it underscores the critical need for transparent, disaggregated data that reflects actual consumer experiences rather than aggregated averages. Open data platforms can help bridge the gap between official statistics and lived reality by aggregating consumer price reports, tracking specific commodity costs, and highlighting regional disparities. By making this detailed economic data accessible, policymakers and citizens can better understand the true impact of inflation, advocate for targeted interventions, and hold institutions accountable for the widening gap between economic indicators and household financial health.</description>
+    </item>
+    <item>
+      <title>First Look: Can the Fanttik CAFEIN 11 Bring Real Espresso to Off-Grid Road Trips? - CleanTechnica</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/first-look-can-the-fanttik-cafein-11-bring-real-espresso-to-off-grid-road-trips-cleantechnica/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/first-look-can-the-fanttik-cafein-11-bring-real-espresso-to-off-grid-road-trips-cleantechnica/</guid>
+      <description>The article reviews the Fanttik CAFEIN 11, a portable, battery-powered coffee machine designed for travelers who need a self-contained solution for making espresso or hot cocoa without access to external power or traditional kitchen appliances. This device represents a significant shift in convenience for off-grid enthusiasts, as it combines water heating and pressure pumping into a compact, thermos-sized unit that operates independently of fixed infrastructure.  Key features include the ability to use either ground coffee or Nespresso-compatible capsules, with a built-in battery that heats water and forces it through the coffee grounds to produce a drink directly into an attached cup. While the unit offers legitimate espresso quality comparable to standard machines, users face practical limitations regarding capacity and energy efficiency, typically yielding only a few shots per charge from cold water and requiring careful cleaning of multiple small parts after each use.  This content is relevant to the open_data community as it highlights the growing ecosystem of IoT-enabled portable hardware and the importance of transparent, real-world performance data over marketing specifications. It underscores the value of user-generated reviews and empirical testing in evaluating new technology, providing insights into how such devices integrate with renewable energy sources like vehicle ports and power stations, which is crucial for assessing sustainability and practical utility in mobile environments.</description>
+    </item>
+    <item>
+      <title>Gas Cars Suck. People Just Don&#39;t Realize It Yet. - CleanTechnica</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/gas-cars-suck-people-just-don-t-realize-it-yet-cleantechnica/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/gas-cars-suck-people-just-don-t-realize-it-yet-cleantechnica/</guid>
+      <description>The article highlights a global shift where battery-electric vehicles are rapidly displacing internal combustion engines, with adoption rates soaring in markets like Norway and China. This trend suggests that while plug-in hybrids may see temporary growth, pure electric models are ultimately capturing the majority of the market. The narrative emphasizes that this transition is driven by superior consumer experience rather than just environmental policy, as drivers increasingly prefer the refinement and performance of electric cars over traditional gas-powered ones.  In contrast to leading markets, the United States remains a significant outlier with extremely low EV adoption. The author attributes this lag not to technological limitations, but to persistent psychological barriers and misconceptions about range and utility. While some argue that electric vehicles are impractical for specific needs, the widespread success in other regions demonstrates that these concerns are largely overcome by actual user satisfaction. The text argues that once consumers experience the benefits, they rarely return to gas vehicles, indicating that the US market is simply lagging in consumer perception rather than technical readiness.  This transition is highly relevant to open data because tracking these disparate global trends requires transparent, accessible, and comparable statistics. Analyzing the drivers behind adoption disparities relies on publicly available data to debunk myths and inform policy. By examining real-world usage and sales figures, open data initiatives can help clarify the tangible benefits of electric vehicles, supporting a more informed public discourse and encouraging the necessary infrastructure and policy changes to accelerate the global shift away from fossil-fuelled transportation.</description>
+    </item>
+    <item>
+      <title>Karthigan Vijey Archives</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/karthigan-vijey-archives/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/karthigan-vijey-archives/</guid>
+      <description>Open-weight models and local cloud deployment ensure data sovereignty for AI applications. This approach supports transparency and user control in open data ecosystems.</description>
+    </item>
+    <item>
+      <title>Less and less is enough to eat › San Luis Hoy</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/less-and-less-is-enough-to-eat-san-luis-hoy/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/less-and-less-is-enough-to-eat-san-luis-hoy/</guid>
+      <description>Closure</description>
+    </item>
+    <item>
+      <title>Maintenance information - Eurostat</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/maintenance-information-eurostat/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/maintenance-information-eurostat/</guid>
+      <description>Eurostat maintains a log of data service disruptions. This resource aids open data transparency. Users should check it regularly.</description>
+    </item>
+    <item>
+      <title>Media and fact-checkers - Eurostat</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/media-and-fact-checkers-eurostat/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/media-and-fact-checkers-eurostat/</guid>
+      <description>This feedback interface highlights data accessibility barriers, emphasizing the importance of transparent error reporting mechanisms for maintaining high-quality open datasets.</description>
+    </item>
+    <item>
+      <title>New housing: 20.6 million Mexicans seek housing</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/new-housing-20-6-million-mexicans-seek-housing/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/new-housing-20-6-million-mexicans-seek-housing/</guid>
+      <description>The 2026 National Housing Survey reveals that housing remains an unmet priority for a significant portion of the Mexican population, highlighting a gap between the aspiration for independence and actual economic capacity. The data show that housing demand is massive and concentrated among young adults and men, underscoring the urgency of public policies that facilitate access to housing during key stages of family life.  Strategies for achieving homeownership are diverse and often rely more on family self-sufficiency than on bank debt. Self-building and the use of personal resources dominate the landscape, while renting serves as a necessary but precarious alternative, characterized by the lack of formal contracts. This reality indicates that the traditional mortgage market does not cover the majority of the population, requiring alternative financing models and urban development approaches.  The relevance of this article to open data lies in how statistical transparency exposes critical structural inequalities. Detailed information on the physical condition of housing and its geographic distribution enables the identification of areas with housing vulnerability, such as states with the most severe structural problems. These open data are essential for designing effective interventions, prioritizing infrastructure resources, and creating technological or regulatory solutions that improve quality of life, demonstrating that the availability of high-quality information is the first step toward resolving complex social crises.</description>
+    </item>
+    <item>
+      <title>Open Data’s Double Edge: EVs, Safety, and Truth</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/</guid>
+      <description>&lt;p&gt;Open data helps people make better choices about electric vehicles (EVs). In Norway and China, high EV use comes from clear statistics. These numbers show that EVs are practical. In the US, people still have doubts. This is because it is harder to find good comparison data. Open data helps break down myths. It lets users make smart decisions about green transport. If you want to learn how to read these trends, see our guide on &lt;a href=&#34;https://datosabiertos.com/guides/read-a-statistic/&#34;&gt;how to read a statistic before you quote it&lt;/a&gt;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open-Source AI Hacking Tool ‘ARTEX’ Blamed in Global Breaches; FBI Issues Warning</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/open-source-ai-hacking-tool-artex-blamed-in-global-breaches-fbi-issues-warning/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/open-source-ai-hacking-tool-artex-blamed-in-global-breaches-fbi-issues-warning/</guid>
+      <description>The emergence of ARTEX, an open-source AI hacking framework, highlights a critical shift in cybersecurity where autonomous agents execute full intrusion cycles at machine speed. This capability allows malicious actors to bypass traditional defense timelines, compromising government and financial institutions within hours. The speed of these &amp;ldquo;agentic&amp;rdquo; attacks leaves defenders with minimal time to respond, fundamentally altering the risk landscape for high-value targets worldwide.  This incident is particularly relevant to the open data community because it demonstrates how open-source tools can be rapidly repurposed for malicious ends. Even after the original creator removed the code to prevent misuse, the open nature of the repository ensured widespread distribution and persistence through forks. This underscores the inherent challenge of controlling open data and software; once released, the potential for exploitation by state-sponsored groups or cybercriminals is immediate and irreversible, regardless of the author&amp;rsquo;s intent.  The broader implication is a surge in multi-agent AI frameworks that automate exploitation of familiar security flaws. Threat intelligence agencies warn that this trend crosses a significant threshold, normalizing AI-driven espionage and data theft. For organizations managing public or semi-public data assets, this necessitates a proactive approach to security, recognizing that open tools accelerate attack vectors and require continuous adaptation to mitigate the risks of automated, high-speed breaches.</description>
+    </item>
+    <item>
+      <title>Opinion: Put public records transparency before reform</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/opinion-put-public-records-transparency-before-reform/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/opinion-put-public-records-transparency-before-reform/</guid>
+      <description>The report titled “Safeguarding Sunshine” is critically flawed, lacking essential data on the challenges records custodians face and ignoring public frustrations regarding significant backlogs. Consequently, lawmakers should reject its current form as incomplete and demand a reconvened task force. This step is necessary to properly evaluate the real-world impact of the Inspection of Public Records Act and to develop practical administrative solutions that maintain strong public rights to know while addressing operational difficulties.  Enforcement of existing laws must be the primary focus before any legislative amendments are considered. The report failed to address this top public concern, neglecting input from the Attorney General, national experts, and commercial entities. This omission undermines the study’s credibility. Strengthening enforcement ensures that the current legal framework functions effectively, protecting transparency without needing premature structural changes that might dilute accountability or public access.  To resolve backlog issues, the state must adequately fund records custodians, treating them with the same priority as public safety agencies. The report appears biased, reflecting interests of municipal leagues seeking to limit liability rather than serving the public interest. Lawmakers must resist these influences and prioritize the public’s right to know. This approach ensures that government transparency remains robust, addressing the root causes of dissatisfaction rather than allowing custodians to set an agenda that potentially weakens open data protections.</description>
+    </item>
+    <item>
+      <title>Our history - Eurostat</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/our-history-eurostat/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/our-history-eurostat/</guid>
+      <description>Eurostat’s evolution from a post-war statistical division to the EU’s central office demonstrates the enduring role of reliable data in fostering European integration. This historical progression highlights how structured statistical cooperation serves as the foundational infrastructure for building trust and unity among member states.</description>
+    </item>
+    <item>
+      <title>Our mission and values - Eurostat</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/our-mission-and-values-eurostat/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/our-mission-and-values-eurostat/</guid>
+      <description>Eurostat delivers impartial, reliable, and comparable European statistics, ensuring data quality through strict adherence to EU legislation and the European Statistics Code of Practice. This commitment to professional independence and statistical confidentiality establishes a trusted foundation for evidence-based decision-making across the Union. Such standardized, open frameworks are vital for open data, as they guarantee that statistical information is accessible, consistent, and legally protected for global reuse.</description>
+    </item>
+    <item>
+      <title>Our organisation - Eurostat</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/our-organisation-eurostat/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/our-organisation-eurostat/</guid>
+      <description>Open data ensures transparency in essential public services.  Statistical coverage supports societal well-being and governance.  Accessibility empowers citizens and researchers with vital insights.</description>
+    </item>
+    <item>
+      <title>Producing statistics - Eurostat</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/producing-statistics-eurostat/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/producing-statistics-eurostat/</guid>
+      <description>Eurostat ensures reliable, comparable European statistics by coordinating national data collection and rigorous validation processes. This collaborative approach supports informed EU policy development through standardized, high-quality aggregated data.</description>
+    </item>
+    <item>
+      <title>Public consultations - Eurostat</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/public-consultations-eurostat/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/public-consultations-eurostat/</guid>
+      <description>European statistical consultations engage citizens and businesses directly, ensuring policies reflect real-world experiences and diverse perspectives. This open data approach fosters transparency and public trust by validating statistical frameworks through direct feedback. Consequently, such inclusive mechanisms strengthen the reliability and societal relevance of official European statistics.</description>
+    </item>
+    <item>
+      <title>Real estate investment – most profitable - Bulgaria Gazette - News from Bulgaria</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/real-estate-investment-most-profitable-bulgaria-gazette-news-from-bulgaria/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/real-estate-investment-most-profitable-bulgaria-gazette-news-from-bulgaria/</guid>
+      <description>Bulgarian residential property investments yield significantly higher returns than financial assets, despite low profitability, driving a 32 percent annual price surge. This dynamic highlights the sector&amp;rsquo;s resilience against negative financial market trends and fluctuating foreign direct investment.  The relevance to open data lies in how transparent statistical tracking reveals the critical role of emigrant money transfers. These transfers now exceed foreign real estate investment, meaning shifts in migrant preferences can substantially impact housing demand and prices, a trend visible through rigorous data analysis.  Mortgage loan growth is forecasted to stabilize, indicating a maturing market. This underscores the importance of accessible economic data for understanding how informal capital flows influence official market metrics. Such insights are vital for policymakers and analysts monitoring financial stability and investment trends.</description>
+    </item>
+    <item>
+      <title>RTÉ boss Bakhurst sought meeting with department in weeks before €20m cut to expected funding</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/rte-boss-bakhurst-sought-meeting-with-department-in-weeks-before-eur20m-cut-to-expected-funding/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/rte-boss-bakhurst-sought-meeting-with-department-in-weeks-before-eur20m-cut-to-expected-funding/</guid>
+      <description>Open data enables transparency.  It fosters public trust.  This benefits society greatly.</description>
+    </item>
+    <item>
+      <title>Spain holds an election day with record turnout and more than 24 million voters</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/spain-holds-an-election-day-with-record-turnout-and-more-than-24-million-voters/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/spain-holds-an-election-day-with-record-turnout-and-more-than-24-million-voters/</guid>
+      <description>The Spanish electoral process puts at stake the composition of the new Congress, where the success of the PSOE or the right-wing parties crucially depends on citizen turnout. This social factor not only determines the numerical results but also validates the democratic legitimacy of the incoming government.  The analysis of seat distribution reveals the fragility of absolute majorities, forcing the main parties to seek complex parliamentary agreements. The tension between the progressive bloc and right-wing forces will define the country’s political stability and legislative capacity in the long term.  This situation is relevant for open data because transparency in vote counting and public access to real-time electoral results are fundamental pillars. The availability of this data enables monitoring of the integrity of the process, fostering accountability and institutional trust in digital democratic systems.</description>
+    </item>
+    <item>
+      <title>Taiwan tourism grows 2.12% in first 10 months - Taipei Times</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/taiwan-tourism-grows-2-12-in-first-10-months-taipei-times/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/taiwan-tourism-grows-2-12-in-first-10-months-taipei-times/</guid>
+      <description>Taiwan’s tourism sector shows steady growth in inbound visits, with Japan leading international arrivals. This trend highlights the island’s continued appeal to global travelers and underscores the importance of accurate visitor data for industry analysis.  Concurrently, outbound travel by residents surged significantly, reflecting shifting mobility patterns. These figures illustrate the dynamic nature of cross-border movement, offering valuable insights for economic and social planning.  Such detailed statistics are vital for open data initiatives, as they enable transparent monitoring of tourism impacts. By providing accessible, high-quality metrics, these datasets support informed decision-making and foster broader public understanding of travel trends.</description>
+    </item>
+    <item>
+      <title>Tesla Self-Driving Visualization Now GTA 6 Live - CleanTechnica</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/tesla-self-driving-visualization-now-gta-6-live-cleantechnica/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/tesla-self-driving-visualization-now-gta-6-live-cleantechnica/</guid>
+      <description>Tesla’s latest software update marks a significant leap in autonomous driving visualization and capability. By replacing explicit model signals with a single, end-to-end visualization, the system now renders a hyper-realistic environment that closely mimics high-end video games. This technical shift not only enhances user immersion but also demonstrates a substantial reduction in computational requirements, allowing the vehicle to recreate complex surroundings with greater fidelity and efficiency.  The underlying technology has undergone comprehensive upgrades across the entire driving network, including the vision encoder shared with other AI projects. This integration has led to a dramatic improvement in the critical intervention rate, indicating that the system now requires far less human oversight to operate safely. Additionally, the update refines navigation, parking selection, and environmental detection, making the vehicle more responsive to road details, weather conditions, and specific driver profiles.  This progress is highly relevant to the open data community as it highlights the growing reliance on vast datasets for training autonomous systems. The update’s ability to generalize from millions of internet videos underscores the value of diverse, large-scale data in improving AI generalization and data efficiency. Furthermore, the continued reduction in human intervention suggests that as data quality and volume increase, autonomous systems inch closer to true reliability, offering valuable insights into the real-world performance and safety implications of data-driven AI development.</description>
+    </item>
+    <item>
+      <title>The Goods Balance of Trade Is Negative 149.5 Billion, Approaching Largest Ever - Investment Watch Blog</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/the-goods-balance-of-trade-is-negative-149-5-billion-approaching-largest-ever-investment-watch-blog/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/the-goods-balance-of-trade-is-negative-149-5-billion-approaching-largest-ever-investment-watch-blog/</guid>
+      <description>The recent advance trade data reveals a widening international trade deficit, driven primarily by a surge in imports that significantly outpaced export growth. This expansion contributes to the largest trade deficit in history, challenging the notion that protective tariffs effectively reduce such imbalances. Instead of curbing the deficit, the current economic landscape suggests that trade policies may have inadvertently encouraged front-running imports, further inflating the gap between what the nation sells abroad and what it purchases from other countries.  This trend highlights the persistent failure of tariff strategies to alter fundamental trade dynamics. Despite political rhetoric suggesting otherwise, the deficit continues to climb, accompanied by higher prices for businesses and consumers. The data implies that external interventions like Section 301 tariffs are unlikely to reverse these structural trends, potentially driving trade partners toward alternative economic alliances rather than fostering domestic manufacturing or reducing reliance on foreign goods.  This content is highly relevant to open data advocates because it underscores the critical importance of understanding data revisions and context. Comparing preliminary &amp;ldquo;advance&amp;rdquo; statistics without accounting for subsequent corrections can lead to misleading conclusions about economic health. By emphasizing the disparity between initial estimates and final figures, the article illustrates why transparent, accurate, and timely data publication is essential for policymakers and analysts to make informed decisions rather than reacting to potentially distorted early indicators.</description>
+    </item>
+    <item>
+      <title>Trump Labelled &#39;The Biggest Loser Of Any President&#39; By Peter Schiff As US Trade Deficit Hits $149.5B</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/trump-labelled-the-biggest-loser-of-any-president-by-peter-schiff-as-us-trade-deficit-hits-149-5b/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/trump-labelled-the-biggest-loser-of-any-president-by-peter-schiff-as-us-trade-deficit-hits-149-5b/</guid>
+      <description>Recent data reveals a significant widening of the US trade deficit, challenging the efficacy of President Trump’s tariff-centric economic strategy. Despite the administration’s argument that higher import taxes will revive American manufacturing and reduce foreign reliance, the latest figures show imports surging while exports lag, resulting in a historically large monthly gap. This outcome contradicts earlier claims that tariffs successfully narrowed the deficit, suggesting instead that the policy has failed to meet its core objectives.  Economists like Peter Schiff argue that these results demonstrate a fundamental flaw in the administration’s approach, asserting that tariffs are increasing US reliance on foreign goods rather than fostering domestic production. The persistent trade imbalance indicates that the signature policy is not delivering the promised economic benefits. Consequently, critics view the widening deficit as proof that the strategy is counterproductive, undermining the president’s narrative of economic success through protectionist measures.  This development is highly relevant to open_data initiatives, as it highlights the critical importance of transparent, timely, and accurate government statistics in holding policymakers accountable. Reliable trade data allows independent analysts and the public to verify claims made by officials, fostering informed debate on economic policy. Without such accessible data, it becomes difficult to assess the real-world impact of legislation, emphasizing the need for robust open_data frameworks to support democratic oversight and evidence-based decision-making.</description>
+    </item>
+    <item>
+      <title>User support - Eurostat</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/user-support-eurostat/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/user-support-eurostat/</guid>
+      <description>Eurostat’s contact guidelines distinguish between complex data inquiries and simple technical support. Users are advised to use the interactive web system for methodological questions or data verification, as these require precise written documentation. This approach ensures accuracy and provides a traceable record for statistical clarifications, which cannot be adequately addressed through verbal communication.  For immediate technical issues or straightforward data searches, telephone support remains available across numerous languages and regions. This dual-channel strategy allows the institution to efficiently route simple queries away from specialized analysts, thereby optimizing resource allocation. The extensive list of contact numbers reflects a commitment to accessibility, accommodating diverse linguistic needs within the European Union and neighboring countries.  This structure is relevant to open data because it emphasizes the importance of clear, standardized communication channels for data interpretation. By directing complex conceptual questions to written platforms, Eurostat encourages deeper engagement with metadata and methodological notes. This promotes transparency and helps users better understand the context and limitations of the open data they utilize, ultimately enhancing the quality of data-driven decisions.</description>
+    </item>
+    <item>
+      <title>Web services - Eurostat</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/web-services-eurostat/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/web-services-eurostat/</guid>
+      <description>Eurostat ensures immediate access to the latest statistical data through frequent updates, though it lacks historical versioning. This approach simplifies retrieval for open data applications by providing a single, authoritative source for real-time analysis.</description>
+    </item>
+    <item>
+      <title>What is London’s quietest tube station?</title>
+      <link>https://datosabiertos.com/open_data/2026-11-30/what-is-londons-quietest-tube-station/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://datosabiertos.com/open_data/2026-11-30/what-is-londons-quietest-tube-station/</guid>
+      <description>An FOI request reveals stark contrasts in London Underground usage, highlighting Roding Valley as the least busy station due to infrequent service and alternative transport options. This data underscores how transit efficiency and connectivity significantly influence passenger volume across different network segments.  The findings illustrate the disparity between high-frequency hubs and isolated stops, demonstrating how infrastructure design shapes commuter behavior. Such insights are crucial for urban planners seeking to balance resource allocation and improve service reliability across diverse travel corridors.  This article is relevant to open_data as it exemplifies the power of Freedom of Information requests in accessing and scrutinizing public transit metrics. By making usage statistics transparent, authorities enable public oversight and informed debate regarding the effectiveness and equity of London’s extensive transport network.</description>
+    </item>
     <item>
       <title>‘Hackers’ allegedly attacked the U.S. Air Force’s cloud: confidential information at risk</title>
       <link>https://datosabiertos.com/open_data/2026-11-29/hackers-allegedly-attacked-the-u-s-air-forces-cloud-confidential-information-at-risk/</link>
