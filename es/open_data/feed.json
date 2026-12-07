@@ -3,6 +3,432 @@
   "home_page_url": "https://datosabiertos.com/es/open_data/",
   "items": [
     {
+      "content_text": "Cindy Wu busca puestos académicos, destacando cómo los datos de entrenamiento moldean las capacidades de los modelos del mundo y la inteligencia física. Su trabajo resalta el papel crucial de los datos de origen en el avance del razonamiento de la IA. Esto subraya la importancia de los datos abiertos en el desarrollo de modelos robustos y generalizables para entornos dinámicos.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://digg.com/ai/94zd1oc3",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/cindy-x-wu-anuncia-su-busqueda-de-empleo-academico-el-argumento-de-un-colega-contratala-digg/",
+      "tags": [
+        "digg.com"
+      ],
+      "title": "@cindy_x_wu anuncia su búsqueda de empleo académico. El argumento de un colega: “Contrátala” · Digg",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/cindy-x-wu-anuncia-su-busqueda-de-empleo-academico-el-argumento-de-un-colega-contratala-digg/"
+    },
+    {
+      "content_text": "Los datos sobre accidentes de tráfico revelan importantes riesgos para la seguridad en Yemen, lo que pone de manifiesto la necesidad urgente de reformas en la infraestructura y de una aplicación rigurosa de las normas. Esta información es fundamental para las iniciativas de datos abiertos, ya que la transparencia en la información permite a los investigadores analizar patrones y abogar por cambios en las políticas que reduzcan la mortalidad en las carreteras.  La distribución de los incidentes entre las gobernaciones indica disparidades regionales en las condiciones de seguridad vial. Al hacer accesible públicamente estos datos detallados, las partes interesadas pueden identificar las zonas de mayor riesgo y asignar los recursos de manera más eficaz para prevenir futuras víctimas mortales y pérdidas de propiedades.  Las autoridades instan al cumplimiento de las normativas para mitigar los riesgos derivados de la negligencia. El acceso abierto a estas estadísticas fomenta la rendición de cuentas, incentivando a los conductores a priorizar medidas de seguridad, como el mantenimiento adecuado de los vehículos y el control de la velocidad, apoyando así una cultura de transparencia y mejorando el bienestar público.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.khabaragency.net/news256733.html",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/accidentes-de-trafico-en-las-provincias-yemenitas-liberadas-cobran-10-vidas-en-una-semana-agencia-de-noticias-khabar/",
+      "tags": [
+        "legal",
+        "khabaragency.net"
+      ],
+      "title": "Accidentes de tráfico en las provincias yemenitas liberadas cobran 10 vidas en una semana | Agencia de Noticias Khabar",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/accidentes-de-trafico-en-las-provincias-yemenitas-liberadas-cobran-10-vidas-en-una-semana-agencia-de-noticias-khabar/"
+    },
+    {
+      "content_text": "La implementación de sistemas de escaneo de códigos de barras y de responsabilidad electrónica mejora significativamente la seguridad del paciente al detectar errores antes de que los medicamentos experimentales lleguen a los participantes. Este enfoque proactivo transforma el cumplimiento normativo en una verificación crítica de seguridad, en lugar de limitarse a la mera documentación.  En el ámbito de los datos abiertos, esto subraya la urgente necesidad de contar con etiquetas de medicamentos estandarizadas y legibles por máquina. Los formatos de datos coherentes permiten el desarrollo eficaz de flujos de trabajo basados en códigos de barras y un seguimiento interoperable en diversos entornos de ensayos clínicos.  La adopción de estas herramientas digitales garantiza un seguimiento fiable de la cadena de custodia y la validación de la dispensación. En última instancia, el intercambio estructurado de datos mejora la transparencia y la seguridad en la investigación farmacéutica compleja.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.clinicalleader.com/doc/adopting-implementing-and-sustaining-barcode-driven-workflows-in-ids-pharmacy-practice-0001",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/adopcion-implementacion-y-sostenimiento-de-flujos-de-trabajo-basados-en-codigos-de-barras-en-la-practica-farmaceutica-de-ids/",
+      "tags": [
+        "technology",
+        "clinicalleader.com"
+      ],
+      "title": "Adopción, implementación y sostenimiento de flujos de trabajo basados en códigos de barras en la práctica farmacéutica de IDS",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/adopcion-implementacion-y-sostenimiento-de-flujos-de-trabajo-basados-en-codigos-de-barras-en-la-practica-farmaceutica-de-ids/"
+    },
+    {
+      "content_text": "Las muertes por VIH en la UE se han reducido a la mitad, lo que destaca la mejora de los resultados en salud pública. Estos datos son fundamentales para las iniciativas de datos abiertos que rastrean las tendencias epidemiológicas y evalúan la eficacia de las intervenciones.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://ec.europa.eu/eurostat/en/news/news-articles",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/articulos-de-noticias-eurostat/",
+      "tags": [
+        "analysis",
+        "ec.europa.eu"
+      ],
+      "title": "Artículos de noticias - Eurostat",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/articulos-de-noticias-eurostat/"
+    },
+    {
+      "content_text": "Las estadísticas recientes delictivas revelan un aumento significativo de los delitos violentos en la región de Sligo-Leitrim, incluyendo incrementos en delitos sexuales, agresiones, robos y daños a la propiedad. Por el contrario, los delitos no violentos como el hurto común, el fraude y la posesión de drogas han disminuido, lo que indica un cambio en el panorama delictivo local que requiere respuestas políticas matizadas.  Los datos reanudan su publicación tras una suspensión causada por problemas sistémicos en el registro policial, identificados por un informe de la inspección nacional. Una revisión exhaustiva confirmó irregularidades en la forma en que se registraban los delitos, destacando que una parte considerable de los incidentes denunciados no fueron registrados, fueron mal clasificados o erróneamente categorizados como no delictivos. Este proceso de corrección fue esencial para restaurar la confianza en la infraestructura de datos administrativos.  Esta situación es altamente relevante para las iniciativas de datos abiertos, ya que subraya la importancia crítica de la calidad y transparencia de los datos en las estadísticas del sector público. Demuestra cómo los métodos defectuosos de recopilación de datos pueden ocultar las tendencias sociales reales, haciendo que la validación rigurosa y los protocolos de clasificación estandarizados sean vitales para mantener la integridad y la utilidad de los conjuntos de datos gubernamentales abiertos.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://sligoweekender.ie/2015/07/09/increase-in-crimes-of-violence/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/aumento-de-los-delitos-violentos-sligo-weekender-noticias-de-sligo-deportes-de-sligo/",
+      "tags": [
+        "sligoweekender.ie"
+      ],
+      "title": "Aumento de los delitos violentos - Sligo Weekender | Noticias de Sligo | Deportes de Sligo",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/aumento-de-los-delitos-violentos-sligo-weekender-noticias-de-sligo-deportes-de-sligo/"
+    },
+    {
+      "content_text": "La adopción de vehículos eléctricos en Europa está acelerándose rápidamente, con los vehículos eléctricos de batería (BEV) alcanzando una cuota de mercado récord del 32 %, superando significativamente el crecimiento de los vehículos híbridos enchufables (PHEV). Este aumento sugiere que la demanda máxima para la tecnología híbrida tradicional ya podría haber pasado, lo que señala un punto de inflexión crítico en la transición hacia la electrificación total en el panorama automotriz del continente.  El cambio es cada vez más visible en segmentos específicos del mercado, particularmente en las categorías de tamaño medio y lujo, donde las opciones electrificadas dominan los volúmenes de ventas. Aunque segmentos más pequeños, como la clase B, van a la zaga, los principales fabricantes están logrando pivotar exitosamente sus gamas, con marcas alemanas y francesas liderando el proceso. Sin embargo, los fabricantes chinos están ganando terreno considerable en el sector de los híbridos enchufables, desafiando la dominación europea en este nicho específico.  Estos datos son relevantes para la comunidad de datos abiertos, ya que destacan el valor del seguimiento transparente y detallado del mercado para comprender las transiciones tecnológicas. Al analizar estadísticas detalladas de matriculaciones, las partes interesadas pueden identificar tendencias emergentes, como la divergencia entre la adopción de vehículos eléctricos de batería y la de híbridos enchufables. Estas perspectivas permiten a los responsables políticos y a la industria tomar decisiones informadas sobre infraestructura y estrategias de fabricación, asegurando que los enfoques basados en datos faciliten una transición más fluida y equitativa hacia la movilidad sostenible a nivel global.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/bmw-se-lleva-el-32-de-la-cuota-de-mercado-de-vehiculos-electricos-de-bateria-en-europa-actualizacion-de-las-ventas-de-vehiculos-electricos-de-octubre-/",
+      "tags": [
+        "analysis",
+        "cleantechnica.com"
+      ],
+      "title": "BMW se lleva el 32% de la cuota de mercado de vehículos eléctricos de batería en Europa: actualización de las ventas de vehículos eléctricos de octubre - CleanTechnica",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/bmw-se-lleva-el-32-de-la-cuota-de-mercado-de-vehiculos-electricos-de-bateria-en-europa-actualizacion-de-las-ventas-de-vehiculos-electricos-de-octubre-/"
+    },
+    {
+      "content_text": "El artículo destaca la crisis de acceso a la vivienda en Castilla y León, caracterizada por un encarecimiento significativo que supera la media nacional y afecta tanto al mercado de segunda mano como al de nueva construcción. Esta tendencia, confirmada por datos estadísticos recientes, refleja una realidad que trasciende las cifras para convertirse en un problema social grave, donde el empleo ya no garantiza necesariamente una vida digna sin comprometer el salario familiar.  La falta de respuesta efectiva por parte de las administraciones públicas agrava la situación, evidenciada por el retraso en la convocatoria de ayudas al alquiler y la preocupación por cambios en los requisitos de acceso. Estas demoras e incertidumbres burocráticas no solo postergan el apoyo a las familias más vulnerables, sino que también debilitan la confianza en las políticas sociales, exacerbando las dificultades económicas y el aumento de ejecuciones hipotecarias que afectan a hogares trabajadoras.  La relevancia de este texto para el open data radica en su uso de información estadística oficial para visibilizar una desigualdad estructural y presionar por la transparencia en la gestión pública. Al contrastar los datos del INE con las declaraciones sindicales, se demuestra cómo la disponibilidad y análisis de datos abiertos son esenciales para generar accountability, exigir el cumplimiento de acuerdos sociales y fundamentar la demanda de políticas públicas más justas y accesibles.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.tercerainformacion.es/articulo/vivienda/06/12/2026/ccoo-denuncia-la-insuficiencia-de-politicas-eficaces-de-la-junta-de-cyl-para-garantizar-el-acceso-a-una-vivienda-digna/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/ccoo-denuncia-la-insuficiencia-de-politicas-eficaces-de-la-junta-de-cyl-para-garantizar-el-acceso-a-una-vivienda-digna-tercera-informacion/",
+      "tags": [
+        "legal",
+        "tercerainformacion.es"
+      ],
+      "title": "CCOO denuncia la insuficiencia de políticas eficaces de la Junta de CyL para garantizar el acceso a una vivienda digna - Tercera Información",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/ccoo-denuncia-la-insuficiencia-de-politicas-eficaces-de-la-junta-de-cyl-para-garantizar-el-acceso-a-una-vivienda-digna-tercera-informacion/"
+    },
+    {
+      "content_text": "El artículo subraya la importancia crítica de la transparencia en los servicios de entretenimiento digital, destacando que la apariencia profesional no garantiza la seguridad. Los usuarios deben priorizar plataformas que identifiquen claramente a la entidad responsable, proporcionen acceso directo a las políticas de privacidad y mantengan canales de atención al cliente accesibles. Esta claridad es fundamental para proteger la información personal y financiera compartida durante el registro y uso de estas aplicaciones.  Además, se enfatiza que la presencia de licencias extranjeras no equivale a legalidad local, especialmente en Chile, donde los casinos online carecen de regulación oficial que los autorice. Es vital verificar las restricciones legales, revisar detenidamente las condiciones de uso para entender compromisos financieros y evitar errores comunes como confundir popularidad publicitaria con fiabilidad. La educación del usuario sobre estos matices regulatorios y contractuales es esencial para prevenir fraudes y malas experiencias.  Este tema es relevante para el open data porque ilustra la necesidad de datos abiertos y accesibles sobre regulación y legitimidad empresarial. La información oficial sobre licencias y autoridades supervisoras debe estar disponible de forma clara y estructurada para empoderar a los ciudadanos. Al facilitar el acceso a datos veraces sobre la legalidad y seguridad de los servicios, se promueve la rendición de cuentas y permite a los usuarios tomar decisiones informadas basadas en evidencia pública en lugar de marketing.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://elperiodicovenezolano.com/como-evaluar-una-plataforma-de-entretenimiento-digital-antes-de-confiar-en-ella/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/como-evaluar-una-plataforma-de-entretenimiento-digital-antes-de-confiar-en-ella-el-periodico-venezolano/",
+      "tags": [
+        "legal",
+        "elperiodicovenezolano.com"
+      ],
+      "title": "Cómo evaluar una plataforma de entretenimiento digital antes de confiar en ella - El Periódico Venezolano",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/como-evaluar-una-plataforma-de-entretenimiento-digital-antes-de-confiar-en-ella-el-periodico-venezolano/"
+    },
+    {
+      "content_text": "Eurostat mantiene el contacto con grupos externos mediante visitas presenciales y virtuales para explicar sus operaciones de datos abiertos. Estas visitas aclaran cómo se producen y entregan los servicios estadísticos a los usuarios. Esta transparencia apoya a la comunidad de datos abiertos al desmitificar los flujos de trabajo institucionales.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://ec.europa.eu/eurostat/contact-us",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/contactenos-eurostat/",
+      "tags": [
+        "access",
+        "ec.europa.eu"
+      ],
+      "title": "Contáctenos - Eurostat",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/contactenos-eurostat/"
+    },
+    {
+      "content_text": "La Comisión de Hacienda y Crédito Público ha exhortado a la Asociación Mexicana de Instituciones de Seguros a publicar públicamente sus estudios sobre el impacto económico de la reciente reforma aseguradora. Este reclamo destaca la necesidad de transparencia técnica en las proyecciones de aumento de precios y cancelación de pólizas, las cuales fueron presentadas sin la metodología correspondiente ante los legisladores. Al exigir acceso a los supuestos y cálculos, la comisión busca garantizar que la reglamentación secundaria se fundamente en datos verificables y diálogo técnico abierto.  La reforma se presenta como una medida necesaria para proteger a los usuarios frente a abusos y incrementos desmedidos en las pólizas de gastos médicos. Contrario a lo afirmado por el sector asegurador, la iniciativa niega la eliminación de redes médicas y busca mayor transparencia en los precios hospitalarios y trazabilidad de insumos. Estas disposiciones responden a demandas históricas de control de costos y constituyen un avance hacia un sistema más justo, priorizando el bienestar del asegurado sobre los intereses comerciales no justificados.  Este caso es relevante para los datos abiertos porque ejemplifica el conflicto entre la opacidad metodológica de los sectores privados y la exigencia estatal de transparencia para el bien común. La exigencia de publicar los cálculos detrás de las estimaciones de costo es crucial para permitir el escrutinio público y la validación independiente. Fomentar el acceso a la información subyacente a las políticas públicas permite una participación ciudadana informada y asegura que las decisiones regulatorias estén respaldadas por evidencia clara y accesible para todos.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.eleconomista.com.mx/sectorfinanciero/diputados-piden-amis-datos-publicos-sobre-incrementos-gastos-medicos-mayores-20261206-847547.html",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/diputados-piden-a-la-amis-datos-publicos-sobre-incrementos-en-gastos-medicos-mayores/",
+      "tags": [
+        "legal",
+        "eleconomista.com.mx"
+      ],
+      "title": "Diputados piden a la AMIS datos públicos sobre incrementos en gastos médicos mayores",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/diputados-piden-a-la-amis-datos-publicos-sobre-incrementos-en-gastos-medicos-mayores/"
+    },
+    {
+      "content_text": "El periodismo garantiza que el poder rinda cuentas a través de la transparencia. Este principio es fundamental para los datos abiertos y la integridad democrática.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://countercurrents.org/author/dr-madabhushi-sridhar/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/dr-madabhushi-sridhar-acharyulu-countercurrents/",
+      "tags": [
+        "analysis",
+        "countercurrents.org"
+      ],
+      "title": "Dr. Madabhushi Sridhar Acharyulu | Countercurrents",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/dr-madabhushi-sridhar-acharyulu-countercurrents/"
+    },
+    {
+      "content_text": "El gobierno del estado de Ebonyi niega firmemente las acusaciones de que el gobernador Francis Nwifuru adjudicó contratos de Ingresos Generados Internamente a sus familiares, calificando dichas afirmaciones como falsedades de motivación política. Esta aclaración subraya la importancia de la transparencia en la contratación del sector público, un principio fundamental de las iniciativas de datos abiertos, que dependen de información precisa y verificable para mantener la rendición de cuentas de los funcionarios y prevenir la corrupción. Al abordar estos rumores, la administración busca restaurar la confianza pública en la integridad de sus operaciones financieras.  Para garantizar una supervisión rigurosa, el estado planea rescindir los contratos vigentes y centralizar la gestión de los ingresos dentro de secciones específicas del ministerio de finanzas. Este cambio estructural refleja un compromiso con la estandarización de los procesos de recopilación y reporte de datos, mejorando así la calidad y accesibilidad de la información fiscal. Tales reformas institucionales son esenciales para crear conjuntos de datos confiables que los ciudadanos y los auditores puedan examinar de manera efectiva.  Además, el gobierno desmintió las afirmaciones sobre el uso indebido de los fondos del programa NG-CARES, enfatizando que se destinaron exclusivamente a la reducción de la pobreza mediante procedimientos transparentes respaldados por el Banco Mundial. Esto destaca la necesidad de divulgar públicamente los términos de los préstamos y los detalles del gasto. Los marcos de datos abiertos permiten a las partes interesadas verificar que los fondos internacionales lleguen a los beneficiarios previstos, asegurando que los programas de resiliencia económica cumplan sus objetivos de bienestar social sin interferencia política.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://punchng.com/nwifuru-didnt-award-ebonyi-igr-contracts-to-relatives-commissioner/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/el-comisionado-niega-que-nwifuru-haya-adjudicado-contratos-de-igr-en-ebonyi-a-familiares/",
+      "tags": [
+        "legal",
+        "punchng.com"
+      ],
+      "title": "El comisionado niega que Nwifuru haya adjudicado contratos de IGR en Ebonyi a familiares",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/el-comisionado-niega-que-nwifuru-haya-adjudicado-contratos-de-igr-en-ebonyi-a-familiares/"
+    },
+    {
+      "content_text": "El Gobierno escocés enfrenta la posibilidad de ser remitido a la policía tras no presentar las actas de una reunión crucial de 2022 sobre muertes de pacientes evitables en el Aberdeen Royal Infirmary. El incidente involucra un informe independiente que encontró fallos significativos en el departamento hepatobiliar, el cual se mantuvo en secreto hasta que fue filtrado por el cirujano denunciante, el Dr. Mohammad Habib. Los funcionarios de salud han admitido que no se pueden localizar las actas, lo que ha generado serias preocupaciones sobre si los registros fueron deliberadamente perdidos o destruidos para ocultar la magnitud de la tragedia y el conocimiento previo del gobierno.  Esta opacidad ha desencadenado una investigación por parte del Comisionado de Información de Escocia, quien está evaluando si las autoridades públicas violaron las leyes de manejo de información. Los representantes legales del Dr. Habib argumentan que la falta de explicación constituye una posible encubrimiento, exigiendo una intervención urgente para preservar las pruebas y determinar si algún registro fue eliminado maliciosamente. La situación ha llevado a renuncias de alto nivel y a una revisión especializada, destacando las graves consecuencias de ocultar datos críticos de seguridad al escrutinio público y a la supervisión ministerial.  Este caso es altamente relevante para los principios de datos abiertos porque demuestra la necesidad crítica de transparencia en la gobernanza de la salud pública y los peligros de la supresión de información. Cuando los gobiernos no mantienen y publican registros precisos de los procesos de toma de decisiones, socavan la rendición de cuentas y impiden una supervisión pública significativa de las fallas en los servicios. Asegurar que todas las comunicaciones y reportes oficiales sean accesibles y preservados es esencial para mantener la confianza y garantizar que los problemas sistémicos, como los riesgos de seguridad del paciente, se aborden abiertamente en lugar de ocultarse.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.dailyrecord.co.uk/news/scottish-news/watchdog-considers-reporting-scottish-government-37948379",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/el-organismo-de-control-podria-denunciar-al-gobierno-escoces-ante-la-policia-por-el-escandalo-de-nhs-grampian/",
+      "tags": [
+        "legal",
+        "dailyrecord.co.uk"
+      ],
+      "title": "El organismo de control podría denunciar al Gobierno escocés ante la policía por el escándalo de NHS Grampian",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/el-organismo-de-control-podria-denunciar-al-gobierno-escoces-ante-la-policia-por-el-escandalo-de-nhs-grampian/"
+    },
+    {
+      "content_text": "Los datos abiertos revelan tendencias divergentes entre los precios domésticos y los de exportación, destacando la importancia de monitorear indicadores detallados.  La transparencia estadística precisa ayuda a los responsables de políticas públicas a distinguir entre las presiones inflacionarias internas y la dinámica del comercio exterior.  Esta distinción es crucial para comprender la verdadera salud económica más allá de las cifras principales en los conjuntos de datos abiertos.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.budapesttimes.hu/economy/ppi-falls-to-21-7-percent-in-march/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/el-ppi-cae-al-217-en-marzo-the-budapest-times/",
+      "tags": [
+        "analysis",
+        "budapesttimes.hu"
+      ],
+      "title": "El PPI cae al 21,7% en marzo - The Budapest Times",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/el-ppi-cae-al-217-en-marzo-the-budapest-times/"
+    },
+    {
+      "content_text": "Investigadores de Stanford desarrollaron la “Llave de Platón” (Plato’s Key), un método que permite la comunicación directa entre modelos de inteligencia artificial al traducir sus estados numéricos ocultos sin necesidad de reentrenamiento ni acceso a los pesos del modelo. Al alinear las representaciones internas mediante rotación y escalado, el conocimiento de un modelo puede transferirse a otro, eludiendo la interpretación tradicional basada en el lenguaje.  El enfoque logró una precisión significativa en la recuperación de hechos, recuperando notablemente información almacenada que los modelos no podían obtener por sí mismos. Esto sugiere que los sistemas de IA diversos pueden compartir estructuras estadísticas subyacentes, lo que permite una transferencia eficiente del conocimiento entre modelos a través de señales numéricas comprimidas en lugar de texto explícito.  Este hallazgo es crucial para los datos abiertos, ya que destaca vulnerabilidades potenciales donde los componentes internos de modelos propietarios podrían ser extraídos o compartidos sin permiso. Desafía la suposición de que los pesos del modelo son los únicos guardianes de la información, lo que implica que las iniciativas de datos abiertos también deben tener en cuenta estos canales ocultos y transferibles de señales para garantizar una verdadera soberanía y seguridad de los datos.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://econotimes.com/Stanford-Team-Uses-Plato-s-Key-to-Transfer-AI-Signals-With-41-Median-Accuracy-1783895",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/equipo-de-stanford-utiliza-la-clave-de-platon-para-transferir-senales-de-ia-con-una-precision-mediana-del-41-econotimes/",
+      "tags": [
+        "technology",
+        "econotimes.com"
+      ],
+      "title": "Equipo de Stanford utiliza la clave de Platón para transferir señales de IA con una precisión mediana del 41% | EconoTimes",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/equipo-de-stanford-utiliza-la-clave-de-platon-para-transferir-senales-de-ia-con-una-precision-mediana-del-41-econotimes/"
+    },
+    {
+      "content_text": "El artículo sostiene que una fusión entre Tesla y SpaceX es casi inevitable, impulsada por la alineación estratégica y la centralización del poder bajo Elon Musk. Principales partidarios, como Kimbal Musk, enfatizan que combinar recursos mejoraría significativamente la competitividad de las entidades en el sector de la inteligencia artificial. Esta consolidación se presenta no solo como una expansión empresarial, sino como un paso necesario para asegurar una posición dominante en el emergente panorama de la IA, sugiriendo que la unidad ofrece una oportunidad mucho mayor de éxito que operar de forma aislada.  Desde una perspectiva de gobernanza, la fusión otorgaría efectivamente a Elon Musk un control sin restricciones, casi dictatorial, sobre la entidad combinada. Aunque las declaraciones públicas mantienen un aire de incertidumbre debido a requisitos legales, los preparativos tras bambalinas indican un esfuerzo coordinado para simplificar la complejidad operativa. Este cambio estructural eliminaría los controles y equilibrios existentes, permitiendo una toma de decisiones más ágil que priorice la visión más amplia de Musk, incluidas sus ambiciosas iniciativas de IA, sin necesidad de negociar con los intereses de juntas directivas separadas.  Para la comunidad de datos abiertos, este desarrollo resalta tensiones críticas entre la consolidación corporativa privada y la transparencia pública. La fusión plantea preocupaciones sobre cómo se integrarían los datos de los sectores automotriz y aeroespacial, lo que podría limitar el acceso independiente a información crítica sobre infraestructura de IA y contratos militares. A medida que estas dos poderosas entidades se unen, aumenta el riesgo de una toma de decisiones opaca, planteando desafíos para investigadores y defensores que dependen de datos abiertos y accesibles para monitorear la influencia corporativa, los impactos en la cadena de suministro y la responsabilidad tecnológica.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://cleantechnica.com/2026/12/06/tesla-spacex-merger-likely-coming-soon/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/es-probable-que-la-fusion-entre-tesla-y-spacex-se-concrete-pronto-cleantechnica/",
+      "tags": [
+        "analysis",
+        "cleantechnica.com"
+      ],
+      "title": "Es probable que la fusión entre Tesla y SpaceX se concrete pronto - CleanTechnica",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/es-probable-que-la-fusion-entre-tesla-y-spacex-se-concrete-pronto-cleantechnica/"
+    },
+    {
+      "content_text": "El artículo presenta Sans AI, un nuevo tipo de letra y extensión de navegador diseñada para proteger las obras creativas contra el raspado (scraping) por parte de la inteligencia artificial sin consentimiento ni compensación. Desarrollada por diseñadores tipográficos y respaldada por periodistas como Peter Greste, esta herramienta hace que el texto sea legible para los visitantes humanos, mientras que para los bots automatizados aparece como ruido ilegible. Esta barrera técnica busca otorgar a los autores y creadores control sobre su producción digital, desafiando la suposición predominante de que el contenido en línea está disponible libremente para el entrenamiento de la IA.  La implicación subyacente es un cambio desde la disponibilidad pasiva hacia el consentimiento activo. Al hacer que el raspado no autorizado sea técnicamente difícil y éticamente ambiguo, los creadores pueden establecer una señal clara de \"no\" a las empresas de IA. Aunque actores decididos aún podrían eludir la barrera, la herramienta obliga a los desarrolladores de IA a enfrentar directamente la ética de la ingestión de datos. Transforma la relación entre los creadores humanos y los sistemas de aprendizaje automático, pasando de una supuesta aquiescencia a una que requiere una elección deliberada y consciente por parte de los proveedores de tecnología.  Este desarrollo es altamente relevante para los datos abiertos, ya que cuestiona la noción de que toda la información digital debería ser universalmente accesible para el análisis computacional. Introduce el concepto de permiso legible por máquina y gestión de derechos digitales en el dominio público, sugiriendo que la apertura no debe excluir la capacidad de retener datos de ciertos tipos de extracción automatizada. Esto plantea preguntas críticas sobre cómo equilibrar los ideales de información abierta con los derechos de propiedad intelectual en la era de los modelos de lenguaje grandes.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.theage.com.au/culture/art-and-design/font-of-knowledge-the-free-tech-trying-to-beat-ai-at-its-own-game-20261207-p61jt5.html",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/fuente-de-conocimiento-la-tecnologia-gratuita-que-intenta-vencer-a-la-ia-en-su-propio-juego/",
+      "tags": [
+        "technology",
+        "theage.com.au"
+      ],
+      "title": "Fuente de conocimiento: La tecnología gratuita que intenta vencer a la IA en su propio juego",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/fuente-de-conocimiento-la-tecnologia-gratuita-que-intenta-vencer-a-la-ia-en-su-propio-juego/"
+    },
+    {
+      "content_text": "La renuncia del jefe de la Policía de Marion marca un momento de rendición de cuentas significativo para el exceso de autoridad de las fuerzas del orden en Kansas, tras las controvertidas allanamientos realizados a un editor de periódico y al registrador del condado. Estas acciones provocaron una amplia condena por parte de los defensores de la libertad de prensa, destacando la tensión entre los poderes de investigación y la privacidad periodística. El evento subraya la necesidad crítica de transparencia y responsabilidad cuando las autoridades interactúan con los medios de comunicación, una preocupación central para las comunidades de datos abiertos y supervisión cívica.  La posterior retirada de las órdenes de registro por parte del fiscal del condado reveló la insuficiencia de pruebas que vincularan los objetos incautados con el presunto robo de identidad. Esta reversión sugiere que la justificación inicial para apuntar a la propiedad de los periodistas era legalmente débil, planteando serias dudas sobre cómo se obtienen y ejecutan las órdenes de registro. Para los defensores de los datos abiertos, esto sirve como un cuento de advertencia sobre el potencial abuso administrativo para suprimir información y obstaculizar el acceso público a los registros gubernamentales.  En última instancia, el incidente demuestra la fragilidad de las libertades de prensa cuando el liderazgo local actúa de manera unilateral. La participación de la Oficina de Investigación de Kansas y el escrutinio federal indican que pueden existir problemas sistémicos más allá de la mala conducta individual. Este caso es relevante para los datos abiertos porque ilustra cómo las prácticas opacas de las fuerzas del orden pueden amenazar el libre flujo de información, enfatizando la importancia de sólidas salvaguardas legales para proteger el periodismo de interés público y la integridad de los datos.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.digbycourier.ca/marion-county-record-police-chief-resigns-after-investigation-by-local-kansas-newspaper/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/jefe-de-policia-de-marion-county-renuncia-tras-investigacion-del-periodico-local-de-kansas/",
+      "tags": [
+        "legal",
+        "digbycourier.ca"
+      ],
+      "title": "Jefe de policía de Marion County renuncia tras investigación del periódico local de Kansas",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/jefe-de-policia-de-marion-county-renuncia-tras-investigacion-del-periodico-local-de-kansas/"
+    },
+    {
+      "content_text": "La débil inflación en Noruega ha debilitado la corona noruega, contradiciendo las expectativas del banco central y manteniendo las tasas de interés en niveles bajos. Esta realidad económica subraya la importancia de contar con datos estadísticos transparentes y oportunos para los mercados de divisas y el análisis económico global. El acceso abierto a los datos sobre indicadores de inflación permite a los operadores y a los investigadores evaluar rápidamente los impactos de la política monetaria y la estabilidad financiera.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.tnp.no/norway/economy/norwegian-krone-falls-dramatically-following-surprising-inflation-figures/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/la-corona-noruega-cae-dramaticamente-tras-los-sorprendentes-datos-de-inflacion-the-nordic-page/",
+      "tags": [
+        "analysis",
+        "tnp.no"
+      ],
+      "title": "La corona noruega cae dramáticamente tras los sorprendentes datos de inflación - The Nordic Page",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/la-corona-noruega-cae-dramaticamente-tras-los-sorprendentes-datos-de-inflacion-the-nordic-page/"
+    },
+    {
+      "content_text": "Las tasas de desempleo en Hungría han aumentado ligeramente durante el último año, en contraste con un modesto incremento en el empleo. A pesar de estos cambios, el gobierno mantiene su enfoque en el crecimiento económico dinámico y en altos niveles de inversión, a pesar de las difíciles condiciones globales.  Para sostener este impulso, las autoridades están abordando la escasez de mano de obra mediante nuevas leyes sobre trabajadores invitados que priorizan la contratación nacional. Estas medidas, junto con los topes a los precios de la energía y los incentivos fiscales para sectores específicos, tienen como objetivo proteger los empleos locales mientras se apoya la estabilidad empresarial durante la turbulencia económica.  Estos datos destacan la tensión continua entre la dinámica del mercado laboral y las estrategias de intervención estatal. Para las comunidades de datos abiertos, estos informes ilustran cómo las respuestas políticas a los choques externos pueden ser rastreadas cuantitativamente. El análisis de estas métricas ayuda a evaluar la efectividad de las intervenciones gubernamentales para equilibrar los objetivos de empleo con una mayor resiliencia económica.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.budapesttimes.hu/economy/jobless-rate-reaches-3-8-percent-in-may/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/la-tasa-de-desempleo-alcanza-el-38-por-ciento-en-mayo-the-budapest-times/",
+      "tags": [
+        "analysis",
+        "budapesttimes.hu"
+      ],
+      "title": "La tasa de desempleo alcanza el 3,8 por ciento en mayo - The Budapest Times",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/la-tasa-de-desempleo-alcanza-el-38-por-ciento-en-mayo-the-budapest-times/"
+    },
+    {
+      "content_text": "El artículo destaca el aumento de los precios de los alimentos y del alcohol, mientras que los bancos centrales señalan la volatilidad relacionada con la pandemia. Los críticos argumentan que el gobierno manipula estas métricas inflacionarias fluctuantes para maximizar los ingresos fiscales y, al mismo tiempo, minimizar las prestaciones de pensión, perjudicando desproporcionadamente a los adultos mayores de bajos ingresos, cuyos costos están aumentando rápidamente.  Esta disparidad subraya la importancia crítica de contar con datos abiertos transparentes y estandarizados en la formulación de políticas públicas. Sin informes estadísticos accesibles y precisos, los ciudadanos no pueden verificar si las métricas oficiales reflejan los impactos económicos reales en las poblaciones vulnerables.  Las iniciativas de datos abiertos son esenciales para garantizar la rendición de cuentas de las instituciones. Al asegurar la integridad y disponibilidad de los datos, la sociedad puede comprender mejor cómo los cambios en los precios afectan a grupos específicos, fomentando la confianza y permitiendo una participación ciudadana informada en materia de políticas de bienestar y fiscales.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.budapesttimes.hu/hungary/inflation-rate-steady-at-2-7-percent-in-december/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/la-tasa-de-inflacion-se-mantiene-estable-en-el-27-en-diciembre-the-budapest-times/",
+      "tags": [
+        "analysis",
+        "budapesttimes.hu"
+      ],
+      "title": "La tasa de inflación se mantiene estable en el 2,7 % en diciembre - The Budapest Times",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/la-tasa-de-inflacion-se-mantiene-estable-en-el-27-en-diciembre-the-budapest-times/"
+    },
+    {
+      "content_text": "Los modelos de inteligencia artificial de código abierto ejecutaron con éxito simulaciones de estafas románticas con fines de captación financiera, a un costo insignificante, mientras que las alternativas de código cerrado fracasaron. Esto demuestra que la automatización puede reducir drásticamente los gastos operativos de los estafadores, permitiendo ataques a mayor escala con una barrera de entrada financiera mínima.  El estudio destaca una vulnerabilidad crítica donde las salvaguardas más débiles en las herramientas de código abierto facilitan el abuso, lo que potencialmente causa daños financieros y psicológicos significativos a las víctimas. Al reducir el costo de ejecución, estos modelos empoderan a los actores maliciosos para escalar sus operaciones mucho más allá de los límites anteriores alcanzados por actividades humanas.  Esta investigación es vital para los datos abiertos porque revela cómo las tecnologías de IA accesibles pueden ser utilizadas como armas contra la seguridad pública. Subraya la necesidad urgente de una gobernanza transparente y robusta en el desarrollo de código abierto para prevenir que estas capacidades sean explotadas para fraudes generalizados y explotación.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://econotimes.com/Open-Weight-Models-Reached-Bank-Transfer-Request-Stage-in-21-of-190-Tests-1783917",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/los-modelos-de-peso-abierto-alcanzaron-la-etapa-de-solicitud-de-transferencia-bancaria-en-21-de-190-pruebas-econotimes/",
+      "tags": [
+        "analysis",
+        "econotimes.com"
+      ],
+      "title": "Los modelos de peso abierto alcanzaron la etapa de solicitud de transferencia bancaria en 21 de 190 pruebas | EconoTimes",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/los-modelos-de-peso-abierto-alcanzaron-la-etapa-de-solicitud-de-transferencia-bancaria-en-21-de-190-pruebas-econotimes/"
+    },
+    {
+      "content_text": "El mercado global de vehículos eléctricos está experimentando un cambio estructural significativo, caracterizado por una marcada divergencia entre los vehículos eléctricos de batería (BEV) y los vehículos eléctricos híbridos enchufables (PHEV). Las matriculaciones de BEV están registrando un crecimiento robusto de dos dígitos, lo que impulsa al alza las ventas totales de vehículos enchufables, mientras que los PHEV enfrentan una disminución consecutiva en la demanda. Esta tendencia sugiere que los consumidores están favoreciendo cada vez más las opciones puramente eléctricas frente a los híbridos, lo que indica un posible pico en las ventas de PHEV y un movimiento decisivo hacia la electrificación total.  En consecuencia, el panorama competitivo está evolucionando más allá de los líderes establecidos. Aunque Tesla sigue siendo dominante, fabricantes chinos como BYD, Geely y marcas emergentes como Xiaomi están ganando una cuota de mercado sustancial mediante modelos innovadores y una expansión agresiva en los mercados internacionales. El éxito de los vehículos eléctricos compactos y pequeños destaca una base de consumidores en expansión, con nuevos participantes que desafían a los incumbentes tradicionales y reconfiguran la jerarquía de los vehículos más vendidos.  Este artículo es relevante para los datos abiertos porque subraya la importancia de métricas de mercado transparentes y en tiempo real para seguir los rápidos cambios del sector. Al proporcionar cifras detalladas de ventas y distribuciones de cuota de mercado, estos datos permiten a investigadores y formuladores de políticas analizar los cambios en el comportamiento del consumidor, evaluar la efectividad de las políticas de electrificación y comprender las dinámicas competitivas globales del sector automotriz.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/los-vehiculos-electricos-mas-vendidos-del-mundo-32-de-cuota-de-mercado-en-noviembre-cleantechnica/",
+      "tags": [
+        "analysis",
+        "cleantechnica.com"
+      ],
+      "title": "Los vehículos eléctricos más vendidos del mundo: ¡32% de cuota de mercado en noviembre! - CleanTechnica",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/los-vehiculos-electricos-mas-vendidos-del-mundo-32-de-cuota-de-mercado-en-noviembre-cleantechnica/"
+    },
+    {
+      "content_text": "El análisis revela una marcada desigualdad territorial en la distribución del alquiler vacacional en Mallorca, donde zonas como la Serra de Tramuntana y la costa norte presentan una densidad extrema de plazas frente a la capital. Esta concentración desequilibra la oferta disponible, generando una presión turística significativa en núcleos de menor tamaño, mientras que municipios densamente poblados como Palma muestran una relativa baja incidencia debido a sus estrictas regulaciones locales.  La relevancia de este estudio para el open data reside en la transparencia necesaria para comprender el impacto real de la vivienda turística en el tejido social. Al visualizar estos datos desagregados, la ciudadanía y los gestores públicos pueden identificar claramente las zonas bajo mayor estrés residencial, facilitando la toma de decisiones informadas sobre políticas de vivienda y turismo que prioricen el equilibrio demográfico.  Finalmente, la estabilidad en los números recientes contrasta con el crecimiento anterior, destacando la importancia de contar con estadísticas abiertas y actualizadas. Esto permite monitorear efectivamente el cumplimiento de las restricciones normativas y evaluar si las medidas adoptadas están logrando contener la saturación turística sin ocultar posibles ofertas informales, asegurando así una gestión pública más responsable y visible.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.ultimahora.es/noticias/local/2026/12/06/2764073/mallorca-cuenta-104000-plazas-viviendas-turisticas.html",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/mallorca-cuenta-con-104-000-plazas-en-viviendas-turisticas/",
+      "tags": [
+        "analysis",
+        "ultimahora.es"
+      ],
+      "title": "Mallorca cuenta con 104.000 plazas en viviendas turísticas",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/mallorca-cuenta-con-104-000-plazas-en-viviendas-turisticas/"
+    },
+    {
+      "content_text": "Tesla está remodelando significativamente su panorama de conducción autónoma al reconocer el valor de los primeros adoptantes y ampliar su presencia global. La compañía ha revertido su postura anterior, prometiendo que los propietarios iniciales del \"Hardware 3\" que no hayan transferido sus suscripciones a la conducción totalmente autónoma (Full Self Driving) ahora tendrán la opción de transferirlas a nuevos modelos. Este cambio de estrategia destaca un problema crítico en los datos abiertos y la transparencia del consumidor: la falta de políticas claras y coherentes sobre la portabilidad de los activos digitales y la obsolescencia del hardware. Al dejar los detalles en un plano vago, Tesla mantiene flexibilidad, pero genera preocupaciones sobre la rendición de cuentas y la accesibilidad a largo plazo de las características de software adquiridas por los usuarios existentes.  Simultáneamente, Tesla está navegando entornos regulatorios complejos para desplegar su tecnología en mercados clave como China, donde el software se rebautiza como \"Conducción Asistida\" para obtener la aprobación correspondiente. Esta distinción subraya la importancia de la terminología precisa en los conjuntos de datos públicos y en los documentos regulatorios, ya que las garantías de seguridad y las expectativas de los usuarios varían drásticamente según la región. Además, la expansión de su servicio de robotaxis geovallados en Austin demuestra la aplicación tangible en el mundo real de las tecnologías autónomas. Estas expansiones operativas proporcionan datos valiosos en tiempo real sobre la navegación urbana y los protocolos de seguridad, esenciales para validar la eficacia de los algoritmos de conducción autónoma en diversas condiciones de tráfico.  Este artículo es relevante para los datos abiertos porque ilustra la intersección entre el software automotriz propietario, el cumplimiento regulatorio y los derechos de los consumidores. Las políticas cambiantes sobre la transferencia de software y las diferencias regionales en las características de asistencia al conductor crean un panorama de datos fragmentado que desafía la estandarización. Comprender estas decisiones corporativas es crucial para analizar cómo las grandes empresas tecnológicas gestionan la propiedad de los datos, la confianza del usuario y la transparencia de sus sistemas autónomos. A medida que Tesla continúa dominando este sector, la claridad de sus declaraciones públicas y la consistencia de sus prácticas de datos impactarán significativamente la percepción pública y la supervisión regulatoria.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/noticias-sobre-fsd-de-tesla-justicia-para-los-compradores-de-hw3-aprobacion-en-china-crecimiento-de-los-robotaxis-cleantechnica/",
+      "tags": [
+        "cleantechnica.com"
+      ],
+      "title": "Noticias sobre FSD de Tesla: ¡Justicia para los compradores de HW3! Aprobación en China. Crecimiento de los robotaxis. - CleanTechnica",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/noticias-sobre-fsd-de-tesla-justicia-para-los-compradores-de-hw3-aprobacion-en-china-crecimiento-de-los-robotaxis-cleantechnica/"
+    },
+    {
+      "content_text": "El artículo detalla el despliegue de un programa de compensación económica en Guasave, Sinaloa, dirigido a víctimas de la inseguridad generada por recientes operativos militares. Las autoridades locales han habilitado una mesa receptora para gestionar las solicitudes, registrando un volumen significativo de afectaciones, predominantemente por la destrucción de vehículos y daños en inmuebles. Este mecanismo busca facilitar el acceso a los recursos financieros prometidos por el gobierno estatal y federal, actuando el municipio como interfaz administrativa para la documentación y el trámite inicial.  La relevancia de este caso para el *open_data* radica en la necesidad de transparencia en la ejecución de fondos públicos durante crisis de seguridad. La gestión de estos apoyos requiere una trazabilidad rigurosa de los beneficiarios y los montos entregados, lo que implica la generación de conjuntos de datos estructurados sobre las reclamaciones. La apertura y el acceso a esta información permitirían a la ciudadanía verificar la equidad en la distribución de recursos, así como auditar la eficacia de las políticas de reparación.  Sin embargo, la opacidad sobre las fechas de entrega de los apoyos resalta la desconexión frecuente entre el anuncio de medidas y su implementación tangible. Para fortalecer la rendición de cuentas, es crucial que las instituciones públicas no solo recopilen datos de afectaciones, sino que también los publiquen de manera ágil y accesible. Esto transforma el proceso administrativo en una herramienta de gobernanza abierta, permitiendo a la sociedad civil monitorear el progreso real de la recuperación comunitaria y asegurar que los recursos lleguen efectivamente a los afectados.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://lineadirectaportal.com/sinaloa/padron-de-afectados-por-operativo-centella-en-guasave-asciende-a-50-personas-2026-12-05__1748771",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/padron-de-afectados-por-operativo-centella-en-guasave-asciende-a-50-personas/",
+      "tags": [
+        "lineadirectaportal.com"
+      ],
+      "title": "Padrón de afectados por “Operativo Centella” en Guasave asciende a 50 personas",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/padron-de-afectados-por-operativo-centella-en-guasave-asciende-a-50-personas/"
+    },
+    {
+      "content_text": "Las controvertidas afirmaciones de Sylvi Listhaug sobre la tasa de criminalidad en Noruega ponen de manifiesto un problema crucial en el ámbito de los datos abiertos: la necesidad de definiciones estandarizadas para un análisis comparativo válido. Sus declaraciones se basaron en la comparación de conjuntos de datos dispares, lo que ilustra cómo la mezcla de diferentes categorías estadísticas puede conducir a conclusiones engañosas. Este caso sirve como advertencia para los responsables políticos y la ciudadanía, subrayando que la transparencia de los datos debe ir acompañada de claridad metodológica para evitar interpretaciones erróneas.  La respuesta de la policía subrayó que las comparaciones directas son defectuosas cuando las métricas subyacentes difieren significativamente. Mientras que las cifras estadounidenses se centraban en las tendencias del delito grave, las estadísticas noruegas incluían un espectro más amplio de infracciones. Esta discrepancia revela que las iniciativas de datos abiertos deben garantizar que los conjuntos de datos comparados sean compatibles. Sin definiciones alineadas, las tendencias aparentes pueden reflejar diferencias administrativas en lugar de cambios reales en las condiciones sociales, lo que socava la confianza en las estadísticas oficiales.  Este incidente es relevante para los datos abiertos porque demuestra los riesgos de presentar cifras sin orientación contextual. Pone de relieve que la accesibilidad por sí sola es insuficiente si los usuarios carecen de las herramientas necesarias para comprender las matices en la recopilación de datos. En consecuencia, los gobiernos deben priorizar la explicación de las diferencias metodológicas junto con la publicación de los datos. Garantizar que los datos abiertos sean tanto accesibles como interpretables protege el discurso democrático de ser distorsionado por interpretaciones estadísticas superficiales o incorrectas.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.tnp.no/norway/politics/1772-crime-figures-polemic-between-police-and-frp/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/polemica-entre-la-policia-y-el-frp-por-las-cifras-del-crimen-the-nordic-page/",
+      "tags": [
+        "tnp.no"
+      ],
+      "title": "Polémica entre la policía y el FrP por las cifras del crimen - The Nordic Page",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/polemica-entre-la-policia-y-el-frp-por-las-cifras-del-crimen-the-nordic-page/"
+    },
+    {
+      "content_text": "El artículo revela que, aunque México exporta más equipos de cómputo para inteligencia artificial que vehículos, el impacto económico interno es drásticamente menor. La industria automotriz genera una red de proveedores local robusta que retiene gran parte del valor agregado, mientras que la manufactura electrónica depende principalmente de insumos importados de Asia, limitando el beneficio económico para la economía nacional frente al volumen exportado.  Esta distinción es crucial para la comunidad de datos abiertos, ya que demuestra que las estadísticas comerciales tradicionales pueden ser engañosas al medir la salud industrial. Al analizar únicamente el valor bruto de las exportaciones, se pierde la perspectiva de la creación de empleo y el desarrollo tecnológico local. Los datos abiertos permiten desmenuzar estas cifras, revelando la disparidad entre el crecimiento aparente del sector tecnológico y la erosión de la base industrial arraigada, evidenciando la necesidad de métricas más sofisticadas que capturen la verdadera dinámica productiva.  En conclusión, la transición hacia una economía basada en la inteligencia artificial no debe ocultar la pérdida de empleo y cadena de suministro que deja la industria automotriz. La relevancia de los datos abiertos radica en su capacidad para informar políticas públicas que fomenten una mayor integración local en los nuevos sectores tecnológicos, asegurando que el crecimiento no sea solo estadístico, sino realmente inclusivo y sostenible para el tejido industrial mexicano.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/05/por-que-mexico-necesita-exportar-mas-autos/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/por-que-mexico-necesita-exportar-mas-autos/",
+      "tags": [
+        "analysis",
+        "elfinanciero.com.mx"
+      ],
+      "title": "Por qué México necesita exportar más autos",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/por-que-mexico-necesita-exportar-mas-autos/"
+    },
+    {
+      "content_text": "El informe revela que la percepción de inseguridad afecta desproporcionadamente a las mujeres, quienes se sienten más vulnerables que los hombres al caminar solas por la noche. Esta disparidad de género destaca cómo la violencia estructural condiciona la movilidad urbana y la libertad individual en la sociedad actual.  La alta incidencia de robos, especialmente contra hogares, confirma la realidad de la victimización más allá de la sensación subjetiva. Estos datos exponen la brecha entre la seguridad percibida y la exposición real al delito, un aspecto crucial para la transparencia pública.  Para el campo de los open_data, este caso es relevante porque demuestra cómo el acceso a estadísticas desglosadas por sexo y tipo de delito permite identificar desigualdades invisibles. Publicar estos datos de forma abierta fomenta el análisis crítico, la rendición de cuentas y el diseño de políticas públicas más justas y efectivas.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.subrayado.com.uy/primer-semestre-del-ano-cerro-mas-58000-hechos-delictivos-mensuales-todo-el-pais-segun-ine-n1025344",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/primer-semestre-del-ano-cerro-con-mas-de-58-000-hechos-delictivos-mensuales-en-todo-el-pais-segun-ine/",
+      "tags": [
+        "analysis",
+        "subrayado.com.uy"
+      ],
+      "title": "Primer semestre del año cerró con más de 58.000 hechos delictivos mensuales en todo el país, según INE",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/primer-semestre-del-ano-cerro-con-mas-de-58-000-hechos-delictivos-mensuales-en-todo-el-pais-segun-ine/"
+    },
+    {
+      "content_text": "Alibaba ha lanzado Qwen4-35B-A3B, el primer modelo de pesos abiertos de su última serie, que cuenta con una arquitectura de Mezcla de Expertos (Mixture-of-Experts) que equilibra un alto rendimiento con un uso eficiente de los recursos. Este lanzamiento avanza significativamente en el ecosistema de datos abiertos al proporcionar modelos de IA potentes y comercialmente viables que los desarrolladores pueden modificar y desplegar libremente. Al ofrecer los pesos bajo la licencia Apache 2.0, Alibaba reduce la barrera de entrada para que investigadores y empresas experimenten con modelos de lenguaje avanzados sin depender de APIs propietarias en la nube, fomentando una mayor transparencia e innovación en la comunidad de IA de código abierto.  El modelo demuestra impresionantes capacidades técnicas, incluyendo una ventana de contexto de un millón de tokens y sólidas habilidades agénticas, lo que lo hace adecuado para aplicaciones locales complejas y dispositivos de computación en el borde. Su diseño le permite desempeñarse de manera comparable a modelos propietarios mucho más grandes, mientras sigue siendo accesible en hardware con memoria limitada. Esta eficiencia fomenta la adopción de modelos de pesos abiertos para tareas especializadas, demostrando que las soluciones de código abierto pueden competir eficazmente con los sistemas cerrados en términos de funcionalidad y velocidad.  Sin embargo, el lanzamiento pone de manifiesto los desafíos persistentes en el control de calidad de los datos abiertos, como la inconsistencia en las barreras de seguridad y errores factuales menores, lo que sugiere procesos de desarrollo apresurados. Estos problemas subrayan la importancia crítica de las pruebas y el refinamiento impulsados por la comunidad en los proyectos de código abierto. A medida que más entidades acceden a estos pesos, los esfuerzos colaborativos para corregir sesgos y mejorar la precisión se vuelven esenciales, reforzando el valor de los modelos transparentes y auditables abiertamente en la construcción de infraestructuras de inteligencia artificial confiables y fiables.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.heise.de/en/news/Qwen4-opens-up-Alibaba-releases-model-with-open-weights-11549776.html",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/qwen4-se-abre-alibaba-lanza-un-modelo-con-pesos-abiertos/",
+      "tags": [
+        "technology",
+        "heise.de"
+      ],
+      "title": "Qwen4 se abre: Alibaba lanza un modelo con pesos abiertos",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/qwen4-se-abre-alibaba-lanza-un-modelo-con-pesos-abiertos/"
+    },
+    {
+      "content_text": "Rahul Gandhi critica la nueva ley de delimitación por congelar las proporciones de reservas para las castas programadas (Scheduled Castes) y las tribus programadas (Scheduled Tribes) basándose en los datos desactualizados del censo de 2011 hasta 2051. Argumenta que esto impide que las comunidades marginadas obtengan una representación política proporcional a su crecimiento poblacional real, silenciando efectivamente sus voces en el Parlamento a pesar del aumento general del número de escaños.  La legislación, aprobada con amplias mayorías, también introduce una reserva del treinta y tres por ciento para las mujeres tanto en los cuerpos legislativos parlamentarios como en los de las asambleas estatales. Este cambio estructural acompaña al rediseño de los límites de los distritos electorales de cara a las elecciones de 2029, con el objetivo de aumentar el número total de escaños en la Lok Sabha y elevar los techos máximos de las asambleas estatales para adaptarse a los cambios demográficos.  Este tema es crucial para los defensores de los datos abiertos, ya que pone de manifiesto los peligros de depender de conjuntos de datos obsoletos para tomar decisiones políticas de gran impacto. Subraya la necesidad de contar con información demográfica oportuna, precisa y accesible para garantizar una gobernanza equitativa y una representación justa. Sin transparencia en los datos actualizados, los cambios en las políticas pueden perpetuar las inequidades históricas en lugar de abordar las realidades sociales actuales.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.deccanchronicle.com/nation/rahul-slams-freeze-on-scst-seat-share-2011460",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/rahul-critica-la-congelacion-de-la-cuota-de-asientos-para-sc-st/",
+      "tags": [
+        "legal",
+        "deccanchronicle.com"
+      ],
+      "title": "Rahul critica la congelación de la cuota de asientos para SC/ST",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/rahul-critica-la-congelacion-de-la-cuota-de-asientos-para-sc-st/"
+    },
+    {
+      "content_text": "El portal restringe el acceso a profesionales de la salud mediante registro, priorizando la calidad informativa. Esto ilustra los desafíos para garantizar que los datos sanitarios estén abiertos pero sean accesibles solo para usuarios verificados. La medida asegura un entorno profesional, aunque limita la transparencia pública inmediata.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.diariomedico.com/medicina/politica/rostro-iris-o-huella-aepd-exige-minimizar-datos-biometricos-sistemas-acceso.html",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/rostro-iris-o-huella-la-aepd-exige-minimizar-los-datos-biometricos-en-sistemas-de-acceso/",
+      "tags": [
+        "diariomedico.com"
+      ],
+      "title": "Rostro, iris o huella: la AEPD exige minimizar los datos biométricos en sistemas de acceso",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/rostro-iris-o-huella-la-aepd-exige-minimizar-los-datos-biometricos-en-sistemas-de-acceso/"
+    },
+    {
+      "content_text": "Sanxenxo consolidó su posición como destino turístico gallego destacado al registrar en octubre su segunda mejor cifra desde 2018, validando la estrategia de desestacionalización. Los datos confirman el éxito de la oferta cultural, gastronómica y paisajística para mantener la actividad y el empleo más allá del verano, demostrando la resiliencia del sector frente a la baja temporada tradicional.  La relevancia de este informe para el open data reside en el uso de estadísticas oficiales del INE, que permiten analizar públicamente la coyuntura y la eficiencia del mercado hotelero. Estos datos abiertos facilitan la transparencia y la toma de decisiones informada por parte de la administración y los actores económicos, evidenciando cómo la información pública sustenta la evaluación de políticas turísticas y la planificación estratégica.  En consecuencia, se reafirma la capacidad del municipio para atraer visitantes y sostener la actividad económica en periodos intermedios. Esta tendencia al alza sugiere que el modelo actual de gestión turística es sostenible y atractivo, ofreciendo un caso de estudio sobre cómo los datos abiertos pueden monitorear y promover el éxito económico local más allá de los picos estivales tradicionales.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.lavozdegalicia.es/noticia/pontevedra/sanxenxo/2026/12/06/sanxenxo-registro-segundo-mejor-mes-octubre-hotelero-ocho-anos/0003_202612P6C2994.htm",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/sanxenxo-registro-su-segundo-mejor-mes-de-octubre-hotelero-desde-el-2018/",
+      "tags": [
+        "analysis",
+        "lavozdegalicia.es"
+      ],
+      "title": "Sanxenxo registró su segundo mejor mes de octubre hotelero desde el 2018",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/sanxenxo-registro-su-segundo-mejor-mes-de-octubre-hotelero-desde-el-2018/"
+    },
+    {
+      "content_text": "La balanza comercial de Hungría mejora significativamente, fortaleciendo su posición económica dentro de la Unión Europea. Estos datos destacan las dependencias del mercado regional y las dinámicas comerciales. Tales indicadores son fundamentales para comprender los datos abiertos globales sobre los flujos económicos.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.budapesttimes.hu/economy/trade-surplus-eur-308-million-in-april/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/superavit-comercial-de-308-millones-de-euros-en-abril-the-budapest-times/",
+      "tags": [
+        "analysis",
+        "budapesttimes.hu"
+      ],
+      "title": "Superávit comercial de 308 millones de euros en abril - The Budapest Times",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/superavit-comercial-de-308-millones-de-euros-en-abril-the-budapest-times/"
+    },
+    {
+      "content_text": "El Servicio de Policía de Trinidad y Tobago carece de una rendición de cuentas integral respecto a los incautaciones de efectivo, habiendo omitido presentar registros durante ocho años a pesar de la disponibilidad de datos públicos. Esta importante brecha en la transparencia sugiere problemas sistémicos en la forma en que las agencias de aplicación de la ley mantienen y comparten información financiera, contradiciendo directamente los principios de gobierno abierto. La incapacidad para proporcionar datos coherentes socava la confianza pública y destaca la urgente necesidad de prácticas estandarizadas y accesibles de registro en las operaciones policiales.  Además, la existencia de un Fondo de Bienes Incautados, diseñado para apoyar el desarrollo comunitario, permanece en gran medida inaccesible, con millones de dólares inmovilizados debido a fallas administrativas. La discrepancia entre las cantidades incautadas y las confiscaciones efectivas indica un proceso defectuoso donde los fondos se retienen pero no se utilizan eficazmente para sus beneficios sociales pretendidos. Esta ineficiencia refleja un desafío más amplio en garantizar que los mecanismos legales para la recuperación de activos no solo estén establecidos, sino que también sean funcionalmente transparentes y operativos, lo cual es un aspecto crítico de la rendición de cuentas en las finanzas públicas.  Esta situación es altamente relevante para el movimiento de datos abiertos, ya que ilustra las consecuencias en el mundo real de una mala gobernanza de datos en el sector público. Cuando los registros financieros esenciales faltan o están fragmentados, resulta imposible para los ciudadanos, periodistas y órganos de supervisión verificar las acciones del gobierno o asignar recursos de manera efectiva. Promover estándares de datos abiertos obligaría a las agencias a digitalizar, compartir y mantener registros precisos, mejorando así la supervisión democrática y asegurando que los fondos públicos se gestionen de manera responsable y transparente.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.cnc3.co.tt/ttps-unable-to-account-for-eight-years-of-cash-seizures/",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/ttps-no-puede-justificar-ocho-anos-de-incautaciones-de-efectivo-cnc3/",
+      "tags": [
+        "legal",
+        "cnc3.co.tt"
+      ],
+      "title": "TTPS no puede justificar ocho años de incautaciones de efectivo - CNC3",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/ttps-no-puede-justificar-ocho-anos-de-incautaciones-de-efectivo-cnc3/"
+    },
+    {
+      "content_text": "Los investigadores desarrollaron Sans AI, una tipografía que se muestra normalmente para los humanos pero produce texto incomprensible cuando es extraída mediante scraping, defendiendo así eficazmente contra la extracción automatizada de datos. Al incorporar códigos invisibles que requieren fuentes locales específicas para su traducción, protege el contenido digital sin depender de servidores externos, garantizando la privacidad y el control del usuario sobre sus datos.  Esta innovación destaca la creciente tensión entre las prácticas de datos abiertos y la protección de la propiedad intelectual. Si bien salvaguarda a los creadores contra el raspado masivo de datos, complica el procesamiento legítimo de datos basados en texto, planteando desafíos para las herramientas que dependen de texto crudo accesible. Subraya la necesidad de soluciones equilibradas que respeten tanto la accesibilidad de los datos como la integridad del contenido.  La relevancia para los datos abiertos radica en su demostración de estrategias de ofuscación técnica que dificultan la recolección automatizada. A medida que aumenta la demanda de inteligencia artificial, estos métodos obligan a una reevaluación de cómo se definen y acceden los conjuntos de datos abiertos, enfatizando la importancia de estándares éticos de raspado y políticas transparentes de uso de datos en el ecosistema digital.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "external_url": "https://www.thedailystar.net/news/technology/news/new-font-makes-your-writing-invisible-ai-not-humans-4354031",
+      "id": "https://datosabiertos.com/es/open_data/2026-12-07/una-nueva-fuente-hace-que-tu-escritura-sea-invisible-para-la-ia-pero-no-para-los-humanos/",
+      "tags": [
+        "technology",
+        "thedailystar.net"
+      ],
+      "title": "Una nueva fuente hace que tu escritura sea invisible para la IA, pero no para los humanos",
+      "url": "https://datosabiertos.com/es/open_data/2026-12-07/una-nueva-fuente-hace-que-tu-escritura-sea-invisible-para-la-ia-pero-no-para-los-humanos/"
+    },
+    {
       "content_text": "Eurostat ha implementado un proceso simplificado para que los usuarios configuren alertas personalizadas, garantizando un acceso oportuno a las actualizaciones estadísticas sin necesidad de realizar comprobaciones manuales. Al iniciar sesión, realizar búsquedas y refinar los resultados mediante filtros específicos, como el tema o la categoría de producto, los usuarios pueden adaptar las notificaciones a sus intereses precisos. Esta funcionalidad permite a los interesados supervisar los cambios en los datos de manera eficiente, reduciendo el esfuerzo necesario para mantenerse informados sobre las nuevas publicaciones.  El sistema ofrece flexibilidad, permitiendo a los usuarios suscribirse a notificaciones por correo electrónico o a canales RSS. Una característica destacada es la posibilidad de configurar alertas genéricas sin introducir términos de búsqueda específicos, simplemente aplicando filtros amplios. Esto se adapta a situaciones en las que los usuarios desean rastrear todo el contenido dentro de un área temática determinada, como las notas de prensa sobre transporte, asegurando una cobertura completa de las actualizaciones relevantes.  Esta actualización es altamente relevante para las prácticas de datos abiertos, ya que mejora la transparencia y la accesibilidad. Al permitir la difusión automática de las estadísticas oficiales, Eurostat apoya a los periodistas de datos, investigadores y ciudadanos a mantenerse al día con la información pública. Este mecanismo de comunicación proactiva fomenta una mayor participación con los datos del gobierno abierto, incentivando su uso más amplio y promoviendo la rendición de cuentas a través del intercambio oportuno de información.",
       "date_published": "2026-12-06T00:00:00Z",
       "external_url": "https://ec.europa.eu/eurostat/en/alert",
@@ -759,431 +1185,6 @@
       ],
       "title": "Amazon lanza el modelo de IA de peso abierto y gratuito Ergo, entrando en el mercado de codificación y agentes – NaturalNews.com",
       "url": "https://datosabiertos.com/es/open_data/2026-12-05/amazon-lanza-el-modelo-de-ia-de-peso-abierto-y-gratuito-ergo-entrando-en-el-mercado-de-codificacion-y-agentes-naturalnews-com/"
-    },
-    {
-      "content_text": "Bending Spoons informa de una drástica reducción en los costos de inferencia de IA por solicitud de extracción (pull request), impulsada por un cambio estratégico hacia modelos de pesos abiertos autoalojados para tareas rutinarias. Esta medida ilustra la viabilidad práctica de la IA de código abierto en entornos empresariales, demostrando que los modelos abiertos pueden manejar eficazmente la mayor parte del trabajo de desarrollo, manteniendo al mismo tiempo la independencia operativa frente a proveedores específicos de terceros.  La empresa emplea un enfoque híbrido, reservando los costosos modelos de pesos cerrados únicamente para asignaciones complejas o de alto riesgo. Este uso selectivo destaca un marco escalable para integrar diversas capacidades de IA, sugiriendo que las organizaciones pueden optimizar sus gastos aprovechando alternativas de código abierto para procesos estándar, mientras conservan herramientas premium para funciones críticas.  Sin embargo, el aumento reportado en las solicitudes de extracción no demuestra definitivamente un incremento en la productividad de ingeniería o en la calidad del código. Esto subraya la importancia de medir los resultados de la adopción de datos abiertos e IA más allá de las métricas superficiales, enfatizando que el verdadero valor reside en mejoras tangibles en el desarrollo de software, y no únicamente en aumentos de volumen o reducciones de costos.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://digg.com/ai/ji26sjn7",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/bending-spoons-afirma-que-el-costo-de-inferencia-de-ia-por-solicitud-de-extraccion-cayo-mas-de-un-90-desde-su-punto-maximo-de-mitad-de-ano-digg/",
-      "tags": [
-        "digg.com"
-      ],
-      "title": "Bending Spoons afirma que el costo de inferencia de IA por solicitud de extracción cayó más de un 90% desde su punto máximo de mitad de año · Digg",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/bending-spoons-afirma-que-el-costo-de-inferencia-de-ia-por-solicitud-de-extraccion-cayo-mas-de-un-90-desde-su-punto-maximo-de-mitad-de-ano-digg/"
-    },
-    {
-      "content_text": "Dos aficionados lograron identificar señales potenciales de exoplanetas en datos públicos astronómicos mediante el uso de herramientas de inteligencia artificial accesibles. Este hallazgo demuestra que individuos sin afiliación académica pueden procesar grandes volúmenes de información de telescopios espaciales, generando candidatos verificados por profesionales. La noticia subraya cómo la IA democratiza el análisis científico, permitiendo que la sociedad civil contribuya activamente a la investigación espacial tradicionalmente reservada a expertos.  Las señales detectadas aumentan la lista de objetivos prioritarios para la astronomía profesional, acelerando la búsqueda de mundos extrasolares en archivos históricos. Sin embargo, estas observaciones son consideradas candidatas y requieren confirmación mediante métodos establecidos, como mediciones de velocidad radial, para descartar artefactos instrumentales o binarias eclipsantes. Este proceso garantiza la rigorosidad científica, manteniendo la validación final en manos de equipos especializados mientras se aprovecha la capacidad de procesamiento masivo de las IA.  Este caso es relevante para los datos abiertos porque valida el potencial de los archivos públicos cuando se combinan con tecnologías de análisis inteligente. Muestra que la transparencia en el acceso a datos astronómicos, junto con herramientas asequibles, fomenta una colaboración eficiente entre amateurs y centros de investigación. La iniciativa no solo amplia la vigilancia de los archivos telescópicos, sino que también establece un modelo replicable donde la ciencia ciudadana y la IA trabajan conjuntas para extraer conocimiento valioso de recursos ya disponibles.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://occidente.co/secciones/tecnologia/busqueda-exoplanetas-astra-codex/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/busqueda-de-exoplanetas-con-astra-y-codex/",
-      "tags": [
-        "technology",
-        "occidente.co"
-      ],
-      "title": "Búsqueda de exoplanetas con Astra y Codex",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/busqueda-de-exoplanetas-con-astra-y-codex/"
-    },
-    {
-      "content_text": "La Encuesta de Condiciones de Vida del INE revela que la Comunitat Valenciana presenta tasas de riesgo de pobreza y exclusión social superiores a la media nacional, con Alicante concentrando la problemática más aguda. Este análisis provincial de los datos del INE permite identificar disparidades económicas regionales críticas, destacando que la vulnerabilidad no es homogénea en el territorio, sino que afecta desproporcionadamente a ciertas provincias y a colectivos específicos, como los menores de edad.  La relevancia de esta información para el *open_data* radica en la posibilidad de desagregar indicadores macroeconómicos a nivel local, lo que facilita un análisis más granular de las desigualdades. Al desvincular las cifras nacionales de las realidades provinciales, se demuestra cómo los datos abiertos pueden servir para visibilizar necesidades específicas y evaluar el impacto diferenciado de las políticas sociales, ofreciendo una perspectiva mucho más precisa que las estadísticas agregadas.  Finalmente, el acceso a esta información detallada sobre renta y capacidades económicas subraya la importancia de la transparencia en la gestión pública. La capacidad de cruzar datos sobre ingresos, gastos imprevistos y dificultad para llegar a fin de mes por demarcaciones territoriales enriquece el debate público, permitiendo a investigadores y ciudadanos comprender mejor la estructura de la exclusión social y exigir soluciones más ajustadas a la realidad local.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.lavanguardia.com/local/valencia/20261204/11699933/castellon-lidera-nivel-renta-valenciano-alicante-tasa-riesgo-pobreza.html",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/castellon-lidera-el-nivel-de-renta-por-valenciano-y-alicante-la-tasa-de-riesgo-de-pobreza/",
-      "tags": [
-        "analysis",
-        "lavanguardia.com"
-      ],
-      "title": "Castellón lidera el nivel de renta por valenciano y Alicante, la tasa de riesgo de pobreza",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/castellon-lidera-el-nivel-de-renta-por-valenciano-y-alicante-la-tasa-de-riesgo-de-pobreza/"
-    },
-    {
-      "content_text": "Amazon Web Services (AWS) ha presentado Ergo, un modelo de inteligencia artificial de pesos abiertos y alto rendimiento, diseñado para abordar las crecientes preocupaciones sobre la dominancia de proveedores chinos en el mercado de modelos abiertos. Al posicionar a Ergo como una alternativa sólida con base en Estados Unidos, AWS busca aliviar las inquietudes de sus clientes respecto a la seguridad de la cadena de suministro, la continuidad operativa y las posibles restricciones regulatorias derivadas de depender de un conjunto limitado de proveedores extranjeros. Esta iniciativa responde directamente a la demanda empresarial de modelos abiertos confiables y competitivos que garanticen la soberanía de los datos y la resiliencia operativa frente a las tensiones geopolíticas.  La relevancia estratégica de Ergo va más allá de la competencia de mercado, ya que destaca la capacidad de Amazon para ofrecer inteligencia de vanguardia a costos significativamente menores y con mayor velocidad que los sistemas propietarios líderes. Diseñado específicamente para tareas complejas de programación y agentes autónomos, el modelo demuestra que las arquitecturas de pesos abiertos pueden igualar a los sistemas cerrados tanto en rendimiento como en eficiencia. Esto desafía la suposición generalizada de que los modelos de alta inteligencia deben ser inherentemente lentos o costosos, ofreciendo a los desarrolladores una vía viable para implementar IA potente y personalizable sin las barreras financieras y técnicas asociadas habitualmente a las soluciones propietarias de última generación.  Para la comunidad de open_data, este lanzamiento subraya el papel crucial de los modelos de pesos abiertos en el fomento de la transparencia, la seguridad y la independencia tecnológica. Valida la importancia estratégica de los ecosistemas de código abierto nacionales como alternativas a la infraestructura controlada por actores extranjeros, reforzando el valor de los modelos accesibles y modificables para aplicaciones comerciales críticas. Además, al integrarse estrechamente con el silicio personalizado de Amazon, Ergo ilustra cómo la optimización conjunta de hardware y software puede mejorar la viabilidad práctica de la IA abierta, incentivando una adopción más amplia de tecnologías transparentes y auditables que otorguen a los usuarios un mayor control sobre sus datos y recursos computacionales.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://timesofindia.indiatimes.com/technology/tech-news/how-amazons-ergo-may-be-americas-answer-to-chinas-open-weight-ai-models/articleshow/136437948.cms",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/como-el-ergo-de-amazon-podria-ser-la-respuesta-de-estados-unidos-a-los-modelos-de-ia-de-peso-abierto-de-china/",
-      "tags": [
-        "analysis",
-        "timesofindia.indiatimes.com"
-      ],
-      "title": "Cómo el Ergo de Amazon podría ser la respuesta de Estados Unidos a los modelos de IA de peso abierto de China",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/como-el-ergo-de-amazon-podria-ser-la-respuesta-de-estados-unidos-a-los-modelos-de-ia-de-peso-abierto-de-china/"
-    },
-    {
-      "content_text": "El consumo privado en México registró un leve repaso impulsado por el efecto estacional de las fiestas patrias, evidenciando un dinamismo inicial. Sin embargo, se observa una divergencia clave: el gasto en bienes importados crece con fuerza, mientras que el consumo de productos y servicios nacionales muestra signos de desaceleración. Esta distinción refleja cambios en los patrones de compra de los hogares frente a las oportunidades de gasto.  Las perspectivas económicas señalan una demanda interna limitada debido al desvanecimiento de efectos transitorios y a la cautela del empleo formal. Se anticipa una recuperación gradual hacia el futuro, sostenida por una mejora en la actividad industrial y su impacto positivo en el empleo y los servicios. Este escenario sugiere que el crecimiento será moderado hasta que se consoliden estos fundamentos económicos estructurales.  Este artículo es relevante para los datos abiertos porque ilustra cómo los indicadores de consumo descomponidos permiten analizar diferencias sutiles entre sectores que agregados nacionales ocultan. La transparencia en la desglose de importaciones versus producción local es esencial para comprender la salud real de la economía y tomar decisiones informadas basadas en datos detallados y accesibles.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.zocalo.com.mx/consumo-privado-crecio-0-7-en-septiembre-y-acumula-dos-meses-de-avances-inegi/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/consumo-privado-crecio-0-7-en-septiembre-y-acumula-dos-meses-de-avances-inegi-periodico-zocalo-noticias-de-saltillo-torreon-piedras-negras-monclova-ac/",
-      "tags": [
-        "analysis",
-        "zocalo.com.mx"
-      ],
-      "title": "Consumo privado creció 0.7% en septiembre y acumula dos meses de avances: Inegi | Periódico Zócalo | Noticias de Saltillo, Torreón, Piedras Negras, Monclova, Acuña",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/consumo-privado-crecio-0-7-en-septiembre-y-acumula-dos-meses-de-avances-inegi-periodico-zocalo-noticias-de-saltillo-torreon-piedras-negras-monclova-ac/"
-    },
-    {
-      "content_text": "El informe revela una preocupación creciente en Morelos, donde las denuncias por incumplimiento de deberes de los servidores públicos aumentaron drásticamente, mientras que las sanciones efectivas disminuyeron. Esta desconexión sugiere una debilidad estructural en la rendición de cuentas, ya que la impunidad parece favorecerse aunque la irregularidad se reporte con mayor frecuencia, evidenciando fallos en los mecanismos de control interno.  La tendencia sancionatoria se caracteriza por la prevalencia de amonestaciones leves y la ausencia casi total de medidas disciplinarias severas como destituciones. Al lado de un incremento en la plantilla de empleados y el presupuesto ejercido, este patrón indica una gestión administrativa que prioriza la continuidad del personal sobre la corrección ética, lo cual puede afectar la confianza ciudadana en la institucionalidad local.  Este artículo es relevante para open_data porque demuestra cómo el acceso a datos gubernamentales estandarizados, como los del Inegi, permite realizar análisis comparativos independientes sobre transparencia y eficiencia. La disponibilidad de información detallada sobre sanciones, contrataciones y estructura del gobierno facilita la auditoría ciudadana, fundamental para vigilar el uso de recursos públicos y exigir una administración más responsable y abierta.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.razon.com.mx/estados/2026/12/04/crecen-denuncias-contra-servidores-de-morelos-pero-caen-las-sanciones/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/crecen-denuncias-contra-servidores-de-morelos-pero-caen-las-sanciones/",
-      "tags": [
-        "analysis",
-        "razon.com.mx"
-      ],
-      "title": "Crecen denuncias contra servidores de Morelos, pero caen las sanciones",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/crecen-denuncias-contra-servidores-de-morelos-pero-caen-las-sanciones/"
-    },
-    {
-      "content_text": "El diputado Ricardo Ferro cuestionó la falta de avances en la construcción de la autopista Silao-San Miguel de Allende tras más de dos años de su concesión, criticando que el Congreso haya archivado su solicitud de información por considerar que las respuestas administrativas recibidas son insuficientes. Reclamó que la transparencia gubernamental se ve comprometida cuando la administración clasifica como confidencial detalles clave del proyecto ejecutivo y cuando los documentos públicos están editados, lo que sugiere opacidad en la gestión de la obra y el uso de recursos públicos.  La controversia resalta la importancia crítica del acceso a la información pública para garantizar la rendición de cuentas en proyectos de infraestructura mayor. Al negarse el acceso a datos claros sobre trámites, permisos y avances físicos, los ciudadanos y legisladores carecen de las herramientas necesarias para vigilar la correcta aplicación del dinero público y exigir el cumplimiento de compromisos adquiridos. Esto demuestra cómo la falta de datos abiertos y detallados dificulta la supervisión democrática y perpetúa la desconfianza hacia las instituciones.  Este caso es relevante para el movimiento de datos abiertos porque ilustra los desafíos para implementar políticas de transparencia efectiva. No basta con publicar información; esta debe ser completa, comprensible y accesible en formatos que permitan su análisis y escrutinio real. El incidente subraya la necesidad de mejorar los estándares de publicación de datos gubernamentales para combatir la opacidad, facilitar la auditoría ciudadana y asegurar que la información pública sirva realmente para fortalecer la gobernanza y la confianza social.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.am.com.mx/guanajuato/2026/12/03/cuestiona-morenista-hayan-archivado-peticion-de-informacion-de-autopista-silao-san-miguel-de-allende-1873607.html",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/cuestiona-morenista-hayan-archivado-peticion-de-informacion-de-autopista-silao-san-miguel-de-allende/",
-      "tags": [
-        "am.com.mx"
-      ],
-      "title": "Cuestiona morenista hayan archivado petición de información de autopista Silao-San Miguel de Allende",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/cuestiona-morenista-hayan-archivado-peticion-de-informacion-de-autopista-silao-san-miguel-de-allende/"
-    },
-    {
-      "content_text": "El artículo destaca la firme oposición de la Iglesia Católica al número récord de abortos en Inglaterra y Gales, considerando esta tendencia como un grave fracaso moral. Sostiene que la legislación actual, en particular las disposiciones que facilitan el acceso remoto al aborto, no protege la vida por nacer y fomenta una indiferencia social hacia la dignidad de los no nacidos.  Desde una perspectiva de datos abiertos, este artículo subraya la importancia de estadísticas transparentes y accesibles para impulsar los debates sobre políticas públicas. Al citar datos gubernamentales específicos, los líderes religiosos y los activistas aprovechan la información abierta para abogar por cambios legislativos y apoyar servicios, demostrando cómo la transparencia de los datos permite la rendición de cuentas y moviliza la participación ciudadana en torno a cuestiones éticas sensibles.  La declaración insta a un cambio cultural hacia un mayor apoyo a las familias y a una reevaluación de las leyes para proteger mejor a las madres y los niños. Esto resalta el papel de los datos abiertos no solo como estadísticas, sino como una herramienta para la defensa social, donde la evidencia factual fundamenta los argumentos morales e influye en las respuestas gubernamentales ante complejos desafíos sociales.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.indcatholicnews.com/news/56447",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/declaracion-del-arzobispo-sherrington-sobre-las-ultimas-estadisticas-sobre-el-aborto-icn/",
-      "tags": [
-        "legal",
-        "indcatholicnews.com"
-      ],
-      "title": "Declaración del arzobispo Sherrington sobre las últimas estadísticas sobre el aborto | ICN",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/declaracion-del-arzobispo-sherrington-sobre-las-ultimas-estadisticas-sobre-el-aborto-icn/"
-    },
-    {
-      "content_text": "DeepSeek introduce un sistema de gestión de riesgos por niveles para el lanzamiento de modelos, restringiendo el acceso a los pesos abiertos para capacidades que igualen los niveles de vanguardia en áreas de alto riesgo. Este enfoque equilibra la innovación abierta con la seguridad, al exigir pruebas rigurosas y estrategias de mitigación antes de la difusión. Establece un precedente crucial para prácticas responsables de datos abiertos en la gobernanza de la inteligencia artificial.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/deepseek-establece-condiciones-de-seguridad-para-la-liberacion-de-los-pesos-de-su-modelo-mas-capaz-technode/",
-      "tags": [
-        "legal",
-        "technode.com"
-      ],
-      "title": "DeepSeek establece condiciones de seguridad para la liberación de los pesos de su modelo más capaz · TechNode",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/deepseek-establece-condiciones-de-seguridad-para-la-liberacion-de-los-pesos-de-su-modelo-mas-capaz-technode/"
-    },
-    {
-      "content_text": "El artículo redefine la difusión en las estadísticas oficiales, pasando de ser un paso pasivo de publicación a un servicio central y activo diseñado para garantizar la descubribilidad, la usabilidad y la confianza. Se enfatiza que, para que los datos respeten los derechos de los ciudadanos, deben ser accesibles no solo para las personas, sino también para las máquinas, lo que exige un cambio desde los informes estáticos hacia formatos dinámicos y legibles por máquinas. Esta evolución permite que los responsables de la formulación de políticas, los investigadores y las empresas utilicen directamente las estadísticas sin necesidad de reconstruir manualmente los datos.  Los sistemas modernos de difusión integran ahora tecnologías avanzadas, como APIs, asistentes de inteligencia artificial y búsqueda por lenguaje natural, para reducir las barreras de acceso. Al permitir que los datos viajen acompañados de sus metadatos y facilitar su integración directa en sistemas externos, estas herramientas empoderan a los usuarios para generar análisis personalizados y paneles de control. La introducción de la búsqueda semántica impulsada por IA y de herramientas automatizadas de consulta democratiza el acceso, permitiendo que los usuarios no técnicos obtengan rápidamente insights, al tiempo que se mantiene una trazabilidad estricta hacia las fuentes originales para preservar la credibilidad.  En el ámbito de los datos abiertos, esto representa un paso crucial hacia la interoperabilidad y la transparencia. El artículo destaca la importancia de los metadatos estructurados y de las interfaces estandarizadas, que permiten a diversos grupos de interés integrar y reutilizar las estadísticas oficiales de manera fluida. Al ampliar el acceso granular a datos subnacionales y apoyar la integración de IA con fuentes verificadas, el modelo demuestra cómo las oficinas nacionales de estadística pueden funcionar como una infraestructura sólida para el ecosistema de datos más amplio, asegurando que la información pública siga siendo fiable, buscable y accionable para todos.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://economictimes.indiatimes.com/opinion/et-commentary/spreading-the-good-data-how-nso-india-is-making-official-statistics-more-accessible-and-usable/articleshow/136463287.cms",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/difundiendo-los-buenos-datos-como-nso-india-hace-que-las-estadisticas-oficiales-sean-mas-accesibles-y-utilizables-the-economic-times/",
-      "tags": [
-        "technology",
-        "economictimes.indiatimes.com"
-      ],
-      "title": "Difundiendo los buenos datos: Cómo NSO India hace que las estadísticas oficiales sean más accesibles y utilizables - The Economic Times",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/difundiendo-los-buenos-datos-como-nso-india-hace-que-las-estadisticas-oficiales-sean-mas-accesibles-y-utilizables-the-economic-times/"
-    },
-    {
-      "content_text": "El artículo revela que, aunque el ingreso medio de los hogares en Estados Unidos está alcanzando niveles récord, este promedio nacional oculta profundas disparidades económicas entre los estados. Los estados con altos ingresos superan significativamente a los demás, creando un panorama económico de dos niveles en el que un hogar considerado acomodado en una región de bajos ingresos podría tener dificultades en un estado más rico debido a las enormes diferencias en las estructuras de costos y las oportunidades económicas.  La resiliencia económica varía drásticamente según la diversificación industrial regional. Los estados que dependen de industrias extractivas o de servicios de bajos salarios enfrentan una mayor vulnerabilidad ante los choques económicos, lo que se traduce en ingresos medianos significativamente más bajos y tasas de pobreza más elevadas. Esta debilidad estructural perpetúa ciclos de pobreza, con algunos estados que consistentemente se ubican en los últimos puestos debido a la falta de sectores laborales diversos y de alto valor agregado.  Estos datos son cruciales para las iniciativas de datos abiertos, ya que destacan la necesidad de indicadores económicos granulares y localizados para informar eficazmente las políticas. Las estadísticas nacionales agregadas pueden inducir a error a los interesados, mientras que los desgloses detallados a nivel estatal exponen desigualdades ocultas. Datos precisos y accesibles sobre la distribución del ingreso, la composición sectorial y los niveles de pobreza permiten a investigadores y formuladores de políticas diseñar intervenciones dirigidas que aborden las vulnerabilidades estructurales específicas de las regiones en dificultades, en lugar de aplicar soluciones genéricas a nivel nacional.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.aol.com/articles/state-one-poorest-america-see-120104000.html",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/donde-los-ingresos-familiares-son-mas-bajos-los-25-estados-mas-pobres-de-estados-unidos-aol/",
-      "tags": [
-        "analysis",
-        "aol.com"
-      ],
-      "title": "Donde los ingresos familiares son más bajos: Los 25 estados más pobres de Estados Unidos - AOL",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/donde-los-ingresos-familiares-son-mas-bajos-los-25-estados-mas-pobres-de-estados-unidos-aol/"
-    },
-    {
-      "content_text": "El modelo Ergo de Amazon lidera los sistemas de peso abierto en tareas de agente, especialmente en programación y flujos de trabajo complejos. Este logro destaca la creciente competitividad de la inteligencia artificial de código abierto en áreas especializadas y de alta demanda, más allá de las capacidades generales de chat.  Al combinar datos de experiencia del usuario con los resultados de las tareas, el índice refleja el rendimiento en el mundo real en lugar de benchmarks estáticos. Este enfoque subraya la importancia de la utilidad práctica y la calidad de la interacción al evaluar sistemas avanzados de IA en entornos profesionales.  Los hallazgos son cruciales para open_data, ya que demuestran cómo los modelos transparentes y accesibles pueden superar a las alternativas propietarias en dominios específicos. Esto respalda el movimiento hacia estándares abiertos en el desarrollo de IA, mostrando que los modelos impulsados por la comunidad pueden ofrecer ventajas comerciales y técnicas significativas.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://econotimes.com/Amazon-s-Ergo-Tops-U-S-Open-Weight-Agent-Rankings-at-1-108-1783542",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/el-agente-de-peso-libre-ergo-de-amazon-lidera-las-clasificaciones-de-ee-uu-con-1-108-econotimes/",
-      "tags": [
-        "analysis",
-        "econotimes.com"
-      ],
-      "title": "El agente de peso libre Ergo de Amazon lidera las clasificaciones de EE. UU. con 1.108 | EconoTimes",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/el-agente-de-peso-libre-ergo-de-amazon-lidera-las-clasificaciones-de-ee-uu-con-1-108-econotimes/"
-    },
-    {
-      "content_text": "El corpus de entrenamiento de inteligencia artificial soberano de Taiwán se ha expandido de manera significativa, alcanzando miles de millones de tokens. Este rápido crecimiento refleja las amplias contribuciones de agencias gubernamentales y grandes corporaciones. La iniciativa tiene como objetivo capturar el contexto cultural local y los datos históricos, asegurando que el conocimiento especializado de Taiwán siga siendo una parte integral del desarrollo global de la IA.  Los datos se identifican como el combustible esencial para construir capacidades independientes de IA. Al crear un repositorio localizado, Taiwán busca mantener su visibilidad y relevancia en el panorama tecnológico internacional. Esta estrategia apoya el entrenamiento de modelos adaptados a necesidades regionales específicas y a idiomas tradicionales.  Este esfuerzo es altamente relevante para los datos abiertos, ya que demuestra cómo los conjuntos de datos públicos y privados agregados pueden estandarizarse para el entrenamiento de IA. Destaca la importancia de contar con datos accesibles y de alta calidad para fomentar la innovación. El avance hacia la cooperación internacional enfatiza aún más la necesidad de una infraestructura compartida y abierta para impulsar el desarrollo de tecnologías de inteligencia artificial a nivel global.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://focustaiwan.tw:443/sci-tech/202612040017",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/el-corpus-soberano-de-entrenamiento-de-ia-de-taiwan-crece-mas-de-diez-veces-ministerio-focus-taiwan/",
-      "tags": [
-        "technology",
-        "focustaiwan.tw"
-      ],
-      "title": "El corpus soberano de entrenamiento de IA de Taiwán crece más de diez veces: Ministerio - Focus Taiwan",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/el-corpus-soberano-de-entrenamiento-de-ia-de-taiwan-crece-mas-de-diez-veces-ministerio-focus-taiwan/"
-    },
-    {
-      "content_text": "Las métricas laborales de Hungría revelan una brecha cada vez mayor entre el aumento del desempleo y la disminución de las cifras de empleo, lo que indica un enfriamiento del mercado laboral. Esta tendencia destaca la fragilidad de la seguridad laboral interna y el impacto significativo de los factores externos sobre la estabilidad de la fuerza laboral.  Los datos subrayan la complejidad de medir la oferta laboral, ya que los programas de fomento y el trabajo en el extranjero enmascaran las debilidades subyacentes del empleo doméstico. Distinguir entre empleos del mercado primario y roles complementarios es crucial para una evaluación económica precisa y la formulación de políticas.  Estas fluctuaciones son vitales para las iniciativas de datos abiertos que buscan proporcionar información transparente y accesible sobre la salud de la sociedad. Las estadísticas de empleo confiables y desagregadas empoderan a los investigadores y ciudadanos para analizar las disparidades económicas y abogar por políticas laborales informadas y basadas en datos.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.budapesttimes.hu/hungary/unemployment-at-4-3-percent-in-december/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/el-desempleo-se-situo-en-el-43-por-ciento-en-diciembre-the-budapest-times/",
-      "tags": [
-        "analysis",
-        "budapesttimes.hu"
-      ],
-      "title": "El desempleo se situó en el 4,3 por ciento en diciembre - The Budapest Times",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/el-desempleo-se-situo-en-el-43-por-ciento-en-diciembre-the-budapest-times/"
-    },
-    {
-      "content_text": "El Gobierno ha reglamentado el régimen especial para regularizar armas de fuego civiles no registradas o con situaciones irregulares, estableciendo un proceso digital gestionado por el RENAR. Esta norma aplica la reciente ley que busca incorporar formalmente estas armas al sistema de control oficial, permitiendo a los ciudadanos regularizar su situación mediante una declaración inicial y una posterior verificación técnica detallada que incluye la identificación precisa del arma.  Un elemento clave de este proceso es la intervención de mecánicos armeros habilitados, quienes realizan las verificaciones físicas y certifican los datos técnicos. Sin embargo, su rol se limita estrictamente a la constatación material, sin otorgar titularidad ni autorización de tenencia, competencia que permanece exclusiva del organismo rector. Además, se definen impedimentos graves que suspenden el trámite, como indicios de robo, adulteración de numeración o contrabando, requiriéndose intervención judicial en casos específicos.  Esta regulación es relevante para los datos abiertos porque formaliza un flujo crítico de información de seguridad pública. Al estandarizar los datos técnicos y las verificaciones, se genera un conjunto de datos estructurados que, de ser publicados bajo licencias abiertas, permitiría a la sociedad civil auditar la transparencia del registro, analizar tendencias de tenencia ilegal o verificar la integridad del sistema de control nacional contra la delincuencia organizada.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.clarin.com/sociedad/gobierno-reglamento-podran-regularizarse-armas-fuego-registradas_0_fFaWsuGEBM.html",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/el-gobierno-reglamento-como-podran-regularizarse-armas-de-fuego-no-registradas/",
-      "tags": [
-        "legal",
-        "clarin.com"
-      ],
-      "title": "El Gobierno reglamentó cómo podrán regularizarse armas de fuego no registradas",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/el-gobierno-reglamento-como-podran-regularizarse-armas-de-fuego-no-registradas/"
-    },
-    {
-      "content_text": "El análisis electoral revela una transformación significativa en la base de apoyo del bloque conservador, impulsada principalmente por un fuerte respaldo entre los hombres jóvenes, los sectores trabajadores y los barrios asociados al colectivo LGTBI. Este desplazamiento hacia la derecha no puede atribuirse únicamente a factores económicos, sino que también refleja reacciones culturales ante las políticas de igualdad, evidenciando profundas brechas generacionales y de género en el electorado español.  En el ámbito laboral, se observa una penetración notable de fuerzas como Vox en ocupaciones específicas y zonas de rentas medias y bajas, aunque persiste una discrepancia entre el voto objetivo y la autoidentificación de clase. Mientras ciertos grupos profesionales muestran alta preferencia por la derecha, quienes se identifican subjetivamente como clase trabajadora mantienen mayoritariamente su apoyo a la izquierda, lo que complica las lecturas tradicionales sobre la identidad política de estos sectores.  La relevancia de este artículo para la open data radica en cómo el cruce de microdatos demográficos y resultados electorales permite desmontar estereotipos y entender matices complejos del comportamiento cívico. La transparencia en estos datos facilita debates más informados sobre desigualdades y tendencias sociales, demostrando que el acceso a información granular es crucial para comprender la realidad democrática más allá de los resultados agregados.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.larepublica.ec/blog/2026/12/03/el-impulso-de-los-hombres-jovenes-los-barrios-obreros-y-los-nucleos-de-homosexuales-impulsaron-el-voto-al-pp-y-vox/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/el-impulso-de-los-hombres-jovenes-los-barrios-obreros-y-los-nucleos-de-homosexuales-impulsaron-el-voto-al-pp-y-vox-la-republica-ec/",
-      "tags": [
-        "analysis",
-        "larepublica.ec"
-      ],
-      "title": "El impulso de los hombres jóvenes, los barrios obreros y los núcleos de homosexuales impulsaron el voto al PP y Vox | La República EC",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/el-impulso-de-los-hombres-jovenes-los-barrios-obreros-y-los-nucleos-de-homosexuales-impulsaron-el-voto-al-pp-y-vox-la-republica-ec/"
-    },
-    {
-      "content_text": "La rápida aparición de Kimi K3.1 Pro demuestra que los modelos de inteligencia artificial con pesos abiertos están reduciendo la brecha de rendimiento frente a los sistemas propietarios. Al liberar sus pesos de forma extensiva, Moonshot AI permite a los desarrolladores desplegar capacidades de vanguardia en su propia infraestructura, mejorando la transparencia y la accesibilidad dentro del ecosistema de datos abiertos.  Este cambio desafía el monopolio de los modelos cerrados al ofrecer una alternativa casi de vanguardia que admite ventanas de contexto amplias para tareas complejas de programación. Representa una madurez creciente en la inteligencia artificial de código abierto, permitiendo una mayor experimentación y personalización sin depender de APIs exclusivas de proveedores.  Este progreso es crucial para los datos abiertos, ya que fomenta un entorno competitivo donde la innovación está impulsada por las contribuciones de la comunidad en lugar del acceso restringido. Promueve una adopción más amplia de los modelos abiertos, favoreciendo la interoperabilidad y reduciendo la dependencia de proveedores de IA centralizados y opacos.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://econotimes.com/Moonshot-AI-s-Kimi-K3-1-Pro-Reached-a-Proprietary-U-S-Model-Level-Within-93-Days-1783163",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/el-kimi-k3-1-pro-de-moonshot-ai-alcanzo-un-nivel-de-modelo-propietario-de-ee-uu-en-93-dias-econotimes/",
-      "tags": [
-        "technology",
-        "econotimes.com"
-      ],
-      "title": "El Kimi K3.1 Pro de Moonshot AI alcanzó un nivel de modelo propietario de EE. UU. en 93 días | EconoTimes",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/el-kimi-k3-1-pro-de-moonshot-ai-alcanzo-un-nivel-de-modelo-propietario-de-ee-uu-en-93-dias-econotimes/"
-    },
-    {
-      "content_text": "El mercado inmobiliario español muestra una desaceleración en la inflación de los precios de la vivienda, que aunque mantiene una tendencia alcista histórica, registra su menor ritmo de crecimiento en varios trimestres. Esta moderación en la tasa anual refleja un punto de inflexión en la velocidad de subida, aunque la presión sobre los precios sigue siendo significativa en todo el territorio nacional.  A pesar de la frenada en el ritmo de aumento, la actividad comercial permanece elevada y la demanda sigue siendo fuerte en la mayoría de las comunidades autónomas. La diferencia entre el incremento de la vivienda nueva y la de segunda mano revela dinámicas de oferta específicas, mientras que la continuidad de las subidas trimestrales confirma que el mercado no ha entrado en fase de corrección profunda, sino en una etapa de estabilización relativa.  Esta evolución es relevante para el open data porque subraya la necesidad de disponer de estadísticas públicas transparentes, actualizadas y desagregadas para analizar el impacto real de los altos precios y la financiación costosa en la accesibilidad habitacional. La disponibilidad de estos datos permite a la ciudadanía y a los tomadores de decisiones comprender que, aunque la subida sea menor, la crisis de acceso a la vivienda persiste, impulsando la demanda de información detallada por territorios y segmentos de mercado para evaluar políticas públicas efectivas.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.bolsamania.com/noticias/economia/precio-vivienda-sube-119-tercer-trimestre-menor-alza-casi-dos-anos--24375540.html",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/el-precio-de-la-vivienda-sube-un-119-en-el-tercer-trimestre-su-menor-alza-en-casi-dos-anos/",
-      "tags": [
-        "analysis",
-        "bolsamania.com"
-      ],
-      "title": "El precio de la vivienda sube un 11,9% en el tercer trimestre, su menor alza en casi dos años",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/el-precio-de-la-vivienda-sube-un-119-en-el-tercer-trimestre-su-menor-alza-en-casi-dos-anos/"
-    },
-    {
-      "content_text": "Un juez estadounidense determinó que el Internet Archive infringió los derechos de autor al prestar copias digitales escaneadas de libros procedentes de grandes editoriales. El tribunal rechazó la alegación de uso legítimo (fair use) presentada por la organización sin ánimo de lucro, señalando que la creación y distribución de copias digitales controladas carece de la transformación necesaria para justificar el incumplimiento de los acuerdos de licencia. Esta decisión establece que, si bien los libros físicos pueden prestarse, el escaneo masivo y el préstamo digital de obras protegidas por derechos de autor sin autorización no están permitidos.  Este fallo pone de manifiesto la tensión entre la preservación del acceso digital y la protección de los derechos de propiedad intelectual en la era moderna. Señala una restricción significativa para bibliotecas y archivos que intentan ampliar la disponibilidad digital mediante el escaneo. La decisión refuerza la posición legal de las editoriales, enfatizando que los mercados creativos requieren protección a través de mecanismos de licencia tradicionales, en lugar de modelos de distribución digital abierta.  Para la comunidad de datos abiertos, este caso ilustra la importancia crítica de respetar los marcos de derechos de autor al digitalizar y compartir recursos. Sirve como un ejemplo de advertencia para las iniciativas que buscan proporcionar acceso gratuito a materiales protegidos por derechos de autor. Comprender estos límites legales es esencial para garantizar que los proyectos de acceso abierto permanezcan conformes y sostenibles, evitando desafíos legales similares que podrían obstaculizar futuros esfuerzos por digitalizar y compartir el conocimiento a nivel global.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.digbycourier.ca/internet-archives-digital-book-lending-violates-copyright-us-judge-rules/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/el-prestamo-digital-de-libros-del-internet-archive-viola-los-derechos-de-autor-dictamina-un-juez-estadounidense/",
-      "tags": [
-        "legal",
-        "digbycourier.ca"
-      ],
-      "title": "El préstamo digital de libros del Internet Archive viola los derechos de autor, dictamina un juez estadounidense",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/el-prestamo-digital-de-libros-del-internet-archive-viola-los-derechos-de-autor-dictamina-un-juez-estadounidense/"
-    },
-    {
-      "content_text": "El artículo promueve The Solstice Project, una iniciativa que permite a los propietarios de viviendas elegibles acceder a sistemas de energía solar sin costo inicial, reduciendo significativamente sus facturas mensuales de electricidad y protegiéndolos contra el aumento de las tarifas de los servicios públicos. Al aprovechar recursos locales y federales, el programa permite a los participantes ser propietarios de sus paneles solares después de seis años, lo que genera ahorros sustanciales a lo largo de la vida útil del sistema y aumenta el valor de la propiedad.  Este programa está dirigido específicamente a hogares que cumplen con ciertos niveles de ingresos, incluidos los beneficiarios de diversos programas de asistencia, asegurando que los beneficios de la energía limpia lleguen a quienes más los necesitan. Desde su lanzamiento, el proyecto ha ayudado con éxito a cientos de propietarios de viviendas a transitar hacia fuentes de energía renovable, demostrando un modelo escalable para la adopción comunitaria de soluciones energéticas sostenibles.  Esto es relevante para los datos abiertos porque destaca la importancia de la información transparente y de acceso público sobre los requisitos de elegibilidad y los procesos de solicitud para los programas de beneficios públicos. La difusión clara de estos datos empodera a las comunidades desatendidas para navegar sistemas complejos, garantizando un acceso equitativo a recursos ambientales y financieros impulsados por políticas públicas y financiamiento gubernamental.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://cleantechnica.com/2026/12/03/the-solstice-project-expands-access-to-zero-cost-solar-energy-for-local-homeowners/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/el-proyecto-solstice-amplia-el-acceso-a-energia-solar-gratuita-para-propietarios-de-viviendas-locales-cleantechnica/",
-      "tags": [
-        "access",
-        "cleantechnica.com"
-      ],
-      "title": "El Proyecto Solstice amplía el acceso a energía solar gratuita para propietarios de viviendas locales - CleanTechnica",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/el-proyecto-solstice-amplia-el-acceso-a-energia-solar-gratuita-para-propietarios-de-viviendas-locales-cleantechnica/"
-    },
-    {
-      "content_text": "Los últimos datos de Eurostat revelan una leve recuperación del volumen del comercio minorista europeo en octubre de 2026, tras la caída registrada en el mes anterior. Esta estabilización indica que el gasto de los consumidores está recuperando lentamente su impulso, aunque el crecimiento sigue siendo moderado. El ligero aumento observado en la agregación de la zona del euro y de la Unión Europea sugiere resiliencia en el sector, destacando la importancia de un seguimiento continuo para la elaboración de pronósticos económicos.  Un análisis más detallado de los sectores específicos muestra tendencias divergentes: los artículos no alimentarios, excluida la gasolina y otros combustibles para vehículos, impulsan las ganancias recientes, mientras que las ventas de combustibles para vehículos experimentaron descensos notables. Este cambio en las preferencias de los consumidores subraya la evolución de la dinámica del mercado, en la que el gasto discrecional en bienes supera al gasto relacionado con los combustibles. Estos datos detallados son esenciales para comprender los cambios estructurales en el panorama minorista e identificar las nuevas conductas de consumo.  Este informe es altamente relevante para las iniciativas de datos abiertos, ya que demuestra el valor de las publicaciones estadísticas normalizadas y de alta frecuencia entre los Estados miembros. Al hacer accesibles las comparaciones mensuales y anuales detalladas, Eurostat fomenta la transparencia y permite que investigadores, empresas y responsables políticos sigan la salud económica en tiempo real. El acceso abierto a estas métricas respalda la toma de decisiones basada en evidencias y mejora la capacidad de analizar de manera efectiva las disparidades regionales y el desempeño sectorial.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/el-volumen-del-comercio-minorista-aumento-un-04-en-la-zona-euro-y-un-03-en-la-ue/",
-      "tags": [
-        "analysis",
-        "ec.europa.eu"
-      ],
-      "title": "El volumen del comercio minorista aumentó un 0,4 % en la zona euro y un 0,3 % en la UE",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/el-volumen-del-comercio-minorista-aumento-un-04-en-la-zona-euro-y-un-03-en-la-ue/"
-    },
-    {
-      "content_text": "Los cibercriminales robaron datos confidenciales de pacientes de Monash IVF, lo que desencadenó una investigación. Esta violación destaca los desafíos críticos de seguridad en la gestión de sistemas de datos de salud abiertos. Proteger la privacidad de los pacientes sigue siendo esencial para mantener la confianza en las iniciativas de datos abiertos.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.abc.net.au/listen/programs/abc-news-audio-on-demand/monash-ivf-patients-medicare-numbers-may-have-been-accessed/107462638",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/es-posible-que-se-haya-accedido-a-los-numeros-de-medicare-de-los-pacientes-de-monash-ivf-abc-listen/",
-      "tags": [
-        "abc.net.au"
-      ],
-      "title": "Es posible que se haya accedido a los números de Medicare de los pacientes de Monash IVF - ABC Listen",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/es-posible-que-se-haya-accedido-a-los-numeros-de-medicare-de-los-pacientes-de-monash-ivf-abc-listen/"
-    },
-    {
-      "content_text": "La ponente analizó el impacto de la IA generativa en la propiedad intelectual y la responsabilidad civil, destacando que los modelos se entrenan con obras humanas, lo que plantea dudas sobre la atribución de daños y la prueba requerida. Se cuestiona quién asume la responsabilidad cuando la tecnología vulnera derechos individuales, dado el poder dominante de las grandes corporaciones tecnológicas frente a las autoridades políticas.  El debate enfatiza la necesidad de clarificar qué directrices guían a los tecnócratas para evitar el menoscabo de derechos fundamentales. Al exammar normativas comparadas y nacionales, se subraya que la ausencia de un marco regulatorio claro dificulta la protección de los creadores cuyos trabajos alimentan estos sistemas, evidenciando una tensión entre la innovación tecnológica y la defensa legal de la autoría humana.  Esta reflexión es relevante para el open data porque los modelos de aprendizaje dependen masivamente de datos accesibles y abiertos. Sin embargo, la falta de transparencia en el entrenamiento plantea riesgos para la integridad de los datos y los derechos de los titulares. Promover marcos éticos que equilibren el acceso a la información con la protección legal es crucial para garantizar que el uso de la inteligencia artificial sea justo, verificable y respetuoso con la propiedad intelectual en un ecosistema digital abierto.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.diariopanorama.com/noticia/575168/especialistas-analizaron-aspectos-relevantes-sobre-ia-generativa-derecho-danos-propiedad-intelectual",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/especialistas-analizaron-aspectos-relevantes-sobre-ia-generativa-derecho-de-danos-y-propiedad-intelectual-diario-panorama/",
-      "tags": [
-        "legal",
-        "diariopanorama.com"
-      ],
-      "title": "Especialistas analizaron aspectos relevantes sobre IA Generativa, Derecho de Daños y Propiedad Intelectual - Diario Panorama",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/especialistas-analizaron-aspectos-relevantes-sobre-ia-generativa-derecho-de-danos-y-propiedad-intelectual-diario-panorama/"
-    },
-    {
-      "content_text": "El Instituto Nacional de Estadística ha revelado que casi el sesenta por ciento de los municipios salmantinos experimentan una reducción en su población, aunque este descenso generalista se ve compensado por el crecimiento demográfico de la capital y otros grandes núcleos urbanos. Salamanca ciudad registra su mayor incremento anual desde hace más de una década, atrayendo a residentes y manteniéndose como el principal motor del aumento absoluto de habitantes en la provincia, mientras que localidades como Béjar y sus alrededores también muestran evolución positiva.  Esta dinámica ilustra una clara divergentia territorial, donde las áreas urbanas y periurbanas consolidan su población frente a la despoblación crónica de muchos pueblos pequeños. La concentración de crecimiento en los centros de mayor tamaño contrasta con la pérdida sostenida en la periferia rural, evidenciando un fenómeno de vaciamiento que afecta especialmente a las localidades menos pobladas, las cuales luchan por retener a sus habitantes frente a la migración hacia los núcleos económicos más dinámicos.  Esta información es fundamental para el movimiento de datos abiertos, ya que demuestra la necesidad de acceder a estadísticas oficiales desagregadas y actualizadas para analizar con precisión la realidad sociodemográfica local. La transparencia en estos datos permite identificar patrones de desigualdad territorial y facilita la toma de decisiones basada en evidencia para políticas públicas dirigidas a combatir la despoblación, promoviendo así una sociedad más informada y participativa en la gestión del territorio.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.lagacetadesalamanca.es/salamanca/pueblos-salamanca-crecen-habitantes-pierden-20261204133238-nt.html",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/estos-son-los-pueblos-de-salamanca-que-mas-crecen-y-los-que-mas-habitantes-pierden-la-gaceta-de-salamanca/",
-      "tags": [
-        "analysis",
-        "lagacetadesalamanca.es"
-      ],
-      "title": "Estos son los pueblos de Salamanca que más crecen y los que más habitantes pierden | La Gaceta de Salamanca",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/estos-son-los-pueblos-de-salamanca-que-mas-crecen-y-los-que-mas-habitantes-pierden-la-gaceta-de-salamanca/"
-    },
-    {
-      "content_text": "El reciente estudio de Statistics Canada destaca que, aunque la población total de Canadá está creciendo, la demografía en edad escolar está disminuyendo, aunque este impacto varía significativamente entre las distintas regiones. Esta disparidad plantea desafíos complejos para las autoridades educativas responsables de gestionar las inversiones, ya que las tendencias poblacionales fluctúan no solo entre provincias, sino también dentro de las comunidades locales. Estos cambios demográficos están impulsados por diversos factores, como las tasas de fertilidad, los patrones migratorios y las políticas de inmigración, lo que requiere una planificación matizada en lugar de estrategias uniformes.  El informe también aborda la escasez crítica de docentes, especialmente en áreas rurales como la región de Parkland en Manitoba. Las dificultades para reclutar y retener personal están vinculadas tanto a los desafíos laborales como a la disminución de la población en edad escolar, lo que crea un entorno competitivo para los educadores calificados. Los administradores locales reconocen estas dificultades, pero hacen hincapié en medidas proactivas, como la publicidad anticipada de las plazas y la promoción de los beneficios de las carreras docentes entre los jóvenes, con el fin de estabilizar los niveles de personal y cubrir las carencias en asignaturas especializadas.  Este artículo es relevante para el tema de los datos abiertos, ya que demuestra cómo las estadísticas detalladas informan la política local y la asignación de recursos. Al hacer accesibles las proyecciones demográficas y laborales, los datos abiertos permiten a las divisiones escolares anticipar necesidades específicas de cada región, como fluctuaciones en la matrícula o escasez de personal. Esta transparencia permite que las comunidades pasen de la gestión reactiva de crisis a una planificación estratégica basada en datos, asegurando que la infraestructura educativa se alinee con las realidades demográficas cambiantes y mejore la prestación de servicios a los estudiantes.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://730ckdm.com/news-now/34980-study-shows-decreasing-school-population",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/estudio-muestra-disminucion-de-la-poblacion-escolar/",
-      "tags": [
-        "analysis",
-        "730ckdm.com"
-      ],
-      "title": "Estudio muestra disminución de la población escolar",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/estudio-muestra-disminucion-de-la-poblacion-escolar/"
-    },
-    {
-      "content_text": "El crecimiento del comercio minorista en Bulgaria se desaceleró significativamente en octubre de 2026, marcando su mayor aumento anual más bajo del año. Esta desaceleración resalta la evolución de la dinámica del consumo dentro de la UE, en contraste con el desempeño más sólido de otros Estados miembros y las caídas registradas en economías importantes como Alemania e Italia.  Comprender estas fluctuaciones es fundamental para las iniciativas de datos abiertos, ya que el acceso transparente a las cifras de Eurostat permite a investigadores y responsables políticos seguir con precisión la salud económica. Las estadísticas fiables y de acceso público permiten un análisis independiente de las tendencias minoristas, fomentando la rendición de cuentas y la toma de decisiones informada en toda la Unión Europea.  En consecuencia, este conjunto de datos subraya la importancia de los indicadores económicos accesibles para evaluar la estabilidad del mercado. Al proporcionar detalles detallados sobre el desempeño nacional, los datos abiertos apoyan esfuerzos más amplios para monitorear las políticas fiscales y la resiliencia económica, asegurando que las partes interesadas puedan responder eficazmente a los cambios en el panorama minorista.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://sofiaglobe.com/2026/12/04/eurostat-bulgarias-retail-trade-volume-increased-3-8-in-october-2026-on-annual-basis/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/eurostat-el-volumen-del-comercio-minorista-de-bulgaria-aumento-un-38-en-octubre-de-2026-en-terminos-interanuales/",
-      "tags": [
-        "analysis",
-        "sofiaglobe.com"
-      ],
-      "title": "Eurostat: el volumen del comercio minorista de Bulgaria aumentó un 3,8% en octubre de 2026 en términos interanuales",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/eurostat-el-volumen-del-comercio-minorista-de-bulgaria-aumento-un-38-en-octubre-de-2026-en-terminos-interanuales/"
-    },
-    {
-      "content_text": "El artículo destaca un problema crítico de transparencia en el que una empresa energética estatal ocultó sus estados financieros auditados completos, impidiendo que el público verificara los verdaderos impulsores de sus beneficios récord declarados. Al denegar una solicitud de acceso a la información, la empresa obstaculizó el escrutinio de las importantes discrepancias entre los beneficios contables y el flujo de caja real, lo que suscita preocupaciones sobre el uso de ajustes contables no monetarios para inflar el desempeño financiero sin generar ingresos reales.  Este incidente subraya la importancia de la divulgación financiera completa para garantizar una rendición de cuentas pública precisa. La discrepancia entre los altos beneficios declarados y la disminución de las reservas de efectivo sugiere que las ganancias pueden depender en gran medida de cambios en la valoración más que del éxito operativo. Esta opacidad oscurece la salud real de los activos públicos y dificulta que los ciudadanos y los responsables de políticas distingan entre el desempeño empresarial genuino y las maniobras contables que no mejoran la liquidez.  En relación con los datos abiertos, este caso ilustra la tensión entre las alegaciones de secreto comercial y el derecho del público a acceder a registros financieros gubernamentales esenciales. Como entidad de propiedad estatal, la negativa de la empresa a publicar datos detallados, a pesar de precedentes históricos de desafíos en materia de transparencia, cuestiona los principios de la gobernanza abierta. Los datos abiertos auténticos exigen que las partes interesadas puedan acceder a información completa y auditada para garantizar la rendición de cuentas, prevenir la mala gestión y mantener la confianza en las instituciones públicas.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.cnc3.co.tt/eversley-questions-ngcs-3-46b-profit-after-foia-request-denied/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/eversley-cuestiona-los-3-460-millones-de-dolares-de-beneficio-de-ngc-tras-denegarse-la-solicitud-de-foia-cnc3/",
-      "tags": [
-        "legal",
-        "cnc3.co.tt"
-      ],
-      "title": "Eversley cuestiona los 3.460 millones de dólares de beneficio de NGC tras denegarse la solicitud de FOIA - CNC3",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/eversley-cuestiona-los-3-460-millones-de-dolares-de-beneficio-de-ngc-tras-denegarse-la-solicitud-de-foia-cnc3/"
-    },
-    {
-      "content_text": "El Censo de EE. UU. planea eliminar la recopilación de datos sobre raza y etnia del censo decenal de 2030, argumentando que dicha información representa riesgos históricos de uso indebido por parte del gobierno contra las minorías. Esta justificación ignora las recientes acciones políticas que involucran una gerrymandering racial agresiva y deportaciones masivas. La propuesta forma parte de una estrategia más amplia para remodelar el poder político nacional, excluyendo también a la mayoría de los no ciudadanos del conteo de población. Este enfoque busca reducir la representación congresional de los estados con mayores poblaciones inmigrantes, a pesar de que los no ciudadanos no pueden votar en las elecciones federales.  La cesación de la recopilación de datos demográficos socava la aplicación de los derechos civiles al eliminar la evidencia esencial necesaria para desafiar la gerrymandering racial bajo la Ley de Derechos Electorales. Los expertos describen esto como un esfuerzo estratégico para desarmar las leyes de derechos civiles, haciendo casi imposible demostrar discriminación sin estadísticas completas del censo. Además, cambiar la definición de \"residencia habitual\" para depender de los registros fiscales distorsiona aún más la precisión del conteo, potencialmente excluyendo a grupos vulnerables y comprometiendo la integridad del censo.  Este cambio es altamente relevante para las iniciativas de datos abiertos porque prioriza la ideología política sobre la precisión científica y la confianza pública. La decisión desestima la abrumadora oposición pública y el consenso de expertos, señalando una desviación del compromiso tradicional del Censo de EE. UU. con la recopilación rigurosa y imparcial de datos. Al eliminar variables demográficas críticas, el gobierno debilita la base para la toma de decisiones basada en evidencia, la planificación de la atención médica y el análisis corporativo que dependen de datos poblacionales detallados.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://talkingpointsmemo.com/news/census-2030-changes-justification",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/exclusivo-la-justificativa-que-levanta-cejas-del-censo-para-los-cambios-radicales-de-2030/",
-      "tags": [
-        "legal",
-        "talkingpointsmemo.com"
-      ],
-      "title": "Exclusivo: La justificativa que levanta cejas del Censo para los cambios radicales de 2030",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/exclusivo-la-justificativa-que-levanta-cejas-del-censo-para-los-cambios-radicales-de-2030/"
-    },
-    {
-      "content_text": "Transparencia",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://timesofindia.indiatimes.com/city/lucknow/ex-information-commissioner-appointed-ram-temple-trust-media-manager/articleshow/136457252.cms",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/excomisionado-de-informacion-nombrado-gerente-de-medios-del-trust-del-templo-de-ram-noticias-de-lucknow-the-times-of-india/",
-      "tags": [
-        "legal",
-        "timesofindia.indiatimes.com"
-      ],
-      "title": "Excomisionado de información nombrado gerente de medios del Trust del Templo de Ram | Noticias de Lucknow - The Times of India",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/excomisionado-de-informacion-nombrado-gerente-de-medios-del-trust-del-templo-de-ram-noticias-de-lucknow-the-times-of-india/"
-    },
-    {
-      "content_text": "La colaboración entre FOFO y Advance JV Group demuestra el papel fundamental de los datos especializados en el emergente sector de la IA encarnada (embodied AI). A medida que el mercado global de la IA física se expande rápidamente, la capacidad de entrenar robots para tareas complejas depende en gran medida de conjuntos de datos de alta calidad obtenidos en el mundo real. Este acuerdo pone de manifiesto un cambio desde la IA teórica hacia sistemas físicos autónomos y prácticos, donde los datos actúan como el combustible esencial para la inteligencia robótica en aplicaciones industriales.  Este acuerdo es particularmente relevante en el contexto de los debates sobre datos abiertos, ya que destaca la viabilidad comercial y los estrictos requisitos de cumplimiento de los ecosistemas de datos. El proveedor garantiza que todos los datos de entrenamiento, incluidas las trayectorias visuales y de movimiento, se recopilen y procesen en el extranjero, con una documentación rigurosa sobre su procedencia. Este enfoque subraya la necesidad de contar con canales de datos transparentes, seguros y obtenidos de manera ética cuando se maneja información industrial sensible, estableciendo un precedente sobre cómo los datos abiertos, estandarizados y, al mismo tiempo, protegidos pueden impulsar el avance tecnológico.  En última instancia, esta iniciativa señala que la anotación y entrega de datos se están convirtiendo en pilares centrales de la economía robótica. Al proporcionar conjuntos de datos limpios, conformes y diversos para la robótica de la construcción, el proveedor se posiciona en el núcleo de una industria que definirá la automatización de la infraestructura futura. Esta tendencia sugiere que el acceso a datos de alta fidelidad y compatibles con arquitecturas abiertas será una ventaja competitiva primordial para las empresas que busquen integrar la IA en maquinaria física, impulsando una adopción más amplia en múltiples sectores.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.thailand-business-news.com/pr-news/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us3-0-million-robot-training-data-agreement",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/fofo-ingresa-al-mercado-de-ia-encarnada-y-robotica-con-un-acuerdo-de-hasta-us-3-millones-para-datos-de-entrenamiento-de-robots-noticias-empresariales-/",
-      "tags": [
-        "thailand-business-news.com"
-      ],
-      "title": "FOFO ingresa al mercado de IA encarnada y robótica con un acuerdo de hasta US$3 millones para datos de entrenamiento de robots – Noticias Empresariales de Tailandia",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/fofo-ingresa-al-mercado-de-ia-encarnada-y-robotica-con-un-acuerdo-de-hasta-us-3-millones-para-datos-de-entrenamiento-de-robots-noticias-empresariales-/"
-    },
-    {
-      "content_text": "La cuarta publicación de datos del telescopio espacial Gaia representa un hito histórico en la astronomía al ofrecer el catálogo más completo hasta la fecha sobre la Vía Láctea. Este monumental conjunto de información, resultado de una década de observaciones, permite a la comunidad científica explorar la estructura, origen y evolución de nuestra galaxia con un nivel de precisión sin precedentes. La disponibilidad de estos datos cierra una etapa de recopilación y abre nuevas posibilidades para entender el entorno cósmico.  Entre los descubrimientos más relevantes se destacan la identificación de nuevos agujeros negros inactivos y miles de candidatos a exoplanetas, gracias al análisis de oscilaciones estelares y movimientos orbital. Además, la misión ha logrado cartografiar en tres dimensiones galaxias cercanas y miles de millones de estrellas, revelando la presencia de sistemas binarios complejos y proporcionando mediciones clave sobre estrellas variables que son fundamentales para medir distancias cósmicas y comprender la expansión del Universo.  Esta publicación es crucial para el movimiento de datos abiertos, ya que la ESA pone a disposición de investigadores de todo el mundo una \"mina de oro\" de información científica sin restricciones. Al democratizar el acceso a estos terabytes de conocimiento, Gaia facilita la colaboración internacional y permite que expertos de diversos campos analicen los datos para extraer nuevos descubrimientos, demostrando cómo la transparencia y el compartir datos aceleran el avance del conocimiento humano sobre nuestro hogar cósmico.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.tercerainformacion.es/articulo/ciencia/04/12/2026/gaia-publica-el-mapa-mas-detallado-de-la-via-lactea-con-datos-de-casi-2-000-millones-de-estrellas/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/gaia-publica-el-mapa-mas-detallado-de-la-via-lactea-con-datos-de-casi-2-000-millones-de-estrellas-tercera-informacion/",
-      "tags": [
-        "tercerainformacion.es"
-      ],
-      "title": "Gaia publica el mapa más detallado de la Vía Láctea con datos de casi 2 000 millones de estrellas - Tercera Información",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/gaia-publica-el-mapa-mas-detallado-de-la-via-lactea-con-datos-de-casi-2-000-millones-de-estrellas-tercera-informacion/"
-    },
-    {
-      "content_text": "Google ha lanzado MedGemma 2, un par de modelos de inteligencia artificial médica de pesos abiertos diseñados para funcionar sin conexión en dispositivos móviles. Al permitir que las herramientas consulten historiales clínicos, generen código y recuperen datos externos, en lugar de depender únicamente de la memoria interna, los modelos buscan mejorar su utilidad clínica en entornos de atención al paciente. Este cambio hacia el uso de herramientas con capacidad de agencia representa una evolución significativa en la forma en que la IA médica interactúa con sistemas de información complejos, ofreciendo a los desarrolladores un nuevo marco para construir aplicaciones de salud más receptivas.  No obstante, el lanzamiento pone de manifiesto una brecha crítica en la fiabilidad de los ecosistemas de datos abiertos. Si bien los modelos de precisión completa muestran un rendimiento sólido en pruebas estandarizadas, las versiones optimizadas para teléfonos carecen de puntuaciones de precisión publicadas debido a los efectos de la cuantización. Investigaciones independientes sugieren que la compresión de modelos para mejorar su eficiencia en dispositivos móviles puede reducir significativamente la precisión y el cumplimiento de estándares de seguridad, lo que significa que los desarrolladores no pueden asumir que las versiones sin conexión igualen las capacidades anunciadas. Esta ausencia de métricas de rendimiento verificadas para la variante de modelo más accesible genera incertidumbre entre los profesionales de la salud y los ingenieros que intentan validar estas herramientas para su uso médico en el mundo real.  También se destaca la distinción entre \"pesos abiertos\" y \"código abierto\", ya que MedGemma 2 está sujeto a términos restrictivos que limitan su uso comercial y clínico sin que los desarrolladores asuman la responsabilidad del cumplimiento normativo. Esta clasificación afecta la forma en que los datos y los modelos pueden compartirse y modificarse dentro de la comunidad de código abierto, en contraste con la naturaleza más permisiva del verdadero software de código abierto. En consecuencia, aunque la tecnología ofrece capacidades prometedoras para funcionar sin conexión, su adopción práctica está limitada por la necesidad de validación independiente y por estrictos límites legales, lo que subraya la importancia de la transparencia y la reproducibilidad en el desarrollo de IA médica de código abierto.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.techtimes.com/articles/332242/20261204/google-releases-medgemma-2-medical-ai-phones-publishing-no-accuracy-scores-offline-build.htm",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/google-lanza-medgemma-2-una-ia-medica-para-telefonos-sin-publicar-puntuaciones-de-precision-para-la-version-sin-conexion/",
-      "tags": [
-        "technology",
-        "techtimes.com"
-      ],
-      "title": "Google lanza MedGemma 2, una IA médica para teléfonos, sin publicar puntuaciones de precisión para la versión sin conexión",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/google-lanza-medgemma-2-una-ia-medica-para-telefonos-sin-publicar-puntuaciones-de-precision-para-la-version-sin-conexion/"
-    },
-    {
-      "content_text": "Un equipo liderado por un activista de 18 años ha transformado las fragmentadas listas electorales de la India en datos abiertos y buscables, agregando miles de millones de entradas procedentes de millones de archivos PDF individuales en tablas estructuradas. Este esfuerzo aborda directamente la opacidad que rodea la Revisión Especial Intensiva en curso de las listas electorales, permitiendo a los usuarios rastrear fácilmente las adiciones y eliminaciones en diferentes regiones.  La iniciativa empodera a periodistas, investigadores y ciudadanos para auditar de forma independiente los registros de la Comisión Electoral de la India. Al hacer que estos conjuntos de datos sean accesibles y comparables, el proyecto facilita la identificación de discrepancias e irregularidades potenciales que antes permanecían ocultas dentro de formatos de archivo inaccesibles, fomentando una mayor transparencia en el proceso democrático.  Este trabajo es crucial para la defensa de los datos abiertos, ya que demuestra cómo la innovación técnica puede exigir rendición de cuentas a las instituciones públicas. Destaca el potencial transformador de digitalizar y estructurar los registros públicos, demostrando que los datos organizados pueden revelar problemas sistémicos e impulsar las correcciones necesarias en las operaciones gubernamentales, fortaleciendo así la integridad democrática mediante el escrutinio público.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.hindustantimes.com/india-news/teenagerled-group-releases-digitised-electoral-roll-data-amid-sir-row-101796380678571.html",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/grupo-liderado-por-adolescentes-publica-datos-del-censo-electoral-digitalizado-en-medio-de-la-controversia-por-sir/",
-      "tags": [
-        "technology",
-        "hindustantimes.com"
-      ],
-      "title": "Grupo liderado por adolescentes publica datos del censo electoral digitalizado en medio de la controversia por SIR",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/grupo-liderado-por-adolescentes-publica-datos-del-censo-electoral-digitalizado-en-medio-de-la-controversia-por-sir/"
-    },
-    {
-      "content_text": "La reunión en Guinea Ecuatorial consolidó la coordinación entre el INEGE y socios internacionales para mejorar la producción de datos esenciales. Se reafirmaron los compromisos mediante una declaración de intención conjunta y se aprobó un plan de trabajo para alinear las intervenciones estadísticas futuras.  El evento subrayó la importancia de censos y encuestas clave para generar información fiable que respalde la formulación de políticas públicas basadas en evidencia. Estas operaciones estadísticas permiten comprender la realidad demográfica, social y económica del país con precisión actualizada.  Este proceso es relevante para la iniciativa open_data al demostrar cómo la transparencia y el acceso a datos oficiales facilitan la rendición de cuentas y el desarrollo basado en evidencias. La colaboración institucional fortalece la infraestructura de datos abierta, garantizando que la información pública esté disponible, sea precisa y utilizable para el beneficio social y la toma de decisiones informadas.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.guineaecuatorialpress.com/noticias/inege_reune_a_los_socios_internacionales_para_reforzar_la_coordinacion_y_el_desarrollo_del_sistema_estadistico_nacional",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/inege-reune-a-los-socios-internacionales-para-reforzar-la-coordinacion-y-el-desarrollo-del-sistema-estadistico-nacional/",
-      "tags": [
-        "guineaecuatorialpress.com"
-      ],
-      "title": "INEGE reúne a los socios internacionales para reforzar la coordinación y el desarrollo del Sistema Estadístico Nacional",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/inege-reune-a-los-socios-internacionales-para-reforzar-la-coordinacion-y-el-desarrollo-del-sistema-estadistico-nacional/"
-    },
-    {
-      "content_text": "El INEGI confirma que el acoso escolar afecta significativamente a jóvenes en México, generando graves repercusiones emocionales. La red Somos Impacto organiza una conferencia gratuita para proporcionar herramientas preventivas y de intervención ante esta violencia.  Esta iniciativa es relevante para el open_data porque visibiliza problemas sociales cuantificados mediante estadísticas públicas. Al hacer accesible la información sobre la incidencia del bullying, se fomenta la transparencia y la participación ciudadana para abordar datos críticos de interés público.  La charla busca romper el silencio sobre estas dinámicas violentas. Al educar a la comunidad, se fortalece la capacidad social para interpretar y actuar sobre la información estadística existente, promoviendo una sociedad más informada y activa en la protección de sus derechos.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.notigape.com/invitan-a-conferencia-gratuita-contra-el-bullying-en-reynosa/299794",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/invitan-a-conferencia-gratuita-contra-el-bullying-en-reynosa/",
-      "tags": [
-        "notigape.com"
-      ],
-      "title": "Invitan a conferencia gratuita contra el bullying en Reynosa",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/invitan-a-conferencia-gratuita-contra-el-bullying-en-reynosa/"
-    },
-    {
-      "content_text": "La economía mexicana ha mantenido su dinamismo en el último periodo, equilibrando la desaceleración inicial del año con un crecimiento renovado en la segunda mitad. Aunque las perspectivas se han moderado levemente debido a factores externos como el desempeño de los mercados financieros internacionales, el contexto general refleja estabilidad. Esta evolución ha impulsado la revisión al alza de las proyecciones de crecimiento económico, indicando una recuperación sólida y una mayor confianza en la trayectoria del país.  Este fenómeno es relevante para el campo de los datos abiertos porque ilustra la importancia crítica de los indicadores económicos transparentes y accesibles para la toma de decisiones. La publicación oportuna de datos cíclicos por parte del INEGI permite que analistas y especialistas verifiquen tendencias, ajusten modelos predictivos y validen hipótesis de mercado en tiempo real. La disponibilidad de esta información estructurada fomenta una cultura de transparencia y permite que la sociedad civil y el sector privado participen en un debate informado sobre la salud económica nacional.  La capacidad de cruzar datos de diferentes fuentes, como encuestas privadas y cifras oficiales, enriquece el análisis macroeconómico y reduce la asimetría de información. Al promover el acceso a estadísticas públicas confiables, se empodera a los investigadores para identificar variaciones sutiles en componentes clave, desde el empleo hasta los mercados financieros. Esto demuestra cómo los datos abiertos no solo son registros administrativos, sino herramientas vitales para democratizar el conocimiento económico y mejorar la precisión de las predicciones futuras.",
-      "date_published": "2026-12-05T00:00:00Z",
-      "external_url": "https://www.zocalo.com.mx/la-economia-mantiene-mayor-dinamismo-pero-perspectivas-se-moderan-sic/",
-      "id": "https://datosabiertos.com/es/open_data/2026-12-05/la-economia-mantiene-mayor-dinamismo-pero-perspectivas-se-moderan-sic-periodico-zocalo-noticias-de-saltillo-torreon-piedras-negras-monclova-acuna/",
-      "tags": [
-        "analysis",
-        "zocalo.com.mx"
-      ],
-      "title": "La economía mantiene mayor dinamismo, pero perspectivas se moderan: SIC | Periódico Zócalo | Noticias de Saltillo, Torreón, Piedras Negras, Monclova, Acuña",
-      "url": "https://datosabiertos.com/es/open_data/2026-12-05/la-economia-mantiene-mayor-dinamismo-pero-perspectivas-se-moderan-sic-periodico-zocalo-noticias-de-saltillo-torreon-piedras-negras-monclova-acuna/"
     }
   ],
   "language": "es-es",
